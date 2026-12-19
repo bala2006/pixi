@@ -1,6 +1,6 @@
 # Pixi — current verified status
 
-Snapshot: 2026-12-09 IST. Canonical branch `master`. **Kaggle throughput benchmark V2 is CANCEL_ACKNOWLEDGED; keep it stopped until the owner authorizes restart.**
+Snapshot: 2026-12-20 IST (December 17 evidence recovered; prior rows are historical). Canonical branch `master`. **Kaggle throughput benchmark V2 is CANCEL_ACKNOWLEDGED; keep it stopped until the owner authorizes restart.**
 
 | Item | Verified state |
 |---|---|
@@ -25,3 +25,9 @@ This file is the current status index. Older snapshots are historical, not live 
 Pre-V11 archive audit: [evidence inventory and explicit gaps](research/pixel2/archive/pre-v11/README.md). Active V11 excluded from the completed-run audit.
 
 Guarded foundation V1 preregistered. Source: a19480d402be5adbc2044ead6240aad4074abe45. Rejected V11–V13 lineages remain diagnostic only. Eight-hour wall-clock budget includes initialization, evaluation, checkpoint publication and verification; not eight uninterrupted optimizer hours.
+
+## December 20 continuation
+
+The December 17 dataset `sekhar826/pixel-2-guarded-cont-12296-20261217/5` contains checkpoint step 12544, 48,750,546 cumulative supervised tokens. The evidence archive and extracted quality summaries were hash-verified on December 20. Segments 12370, 12433, 12481 and 12544 passed retention and exact replay. The full remote v5 checkpoint reconstruction is required before continuation; v4 has a prior FULL_BYTES_VERIFIED receipt.
+
+The private [production notebook](https://www.kaggle.com/code/sekhar826/pixi-2-guarded-production-12544-dec20) version 1 was submitted with a 28,800-second session timeout. Its pinned worker source is 150d15c89d711e5bf42d3fdd6bafedafd23f85dc. The [new orchestration runner](experiments/pixel2/pixi_8h_runner.py) uses B24 exact replay, dual T4, the original Flash/Pro quality gates, 115-second initial training segments with a bounded 180-second maximum, and at most three consecutive rejected attempts. It requires full-byte verified releases within the existing 900-second deadline. The runner and notebook compile locally; GPU execution and sustained training are pending provider confirmation. No throughput result is claimed for this run yet.
