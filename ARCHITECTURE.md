@@ -15,13 +15,13 @@ No registries, callback framework, nested config groups, telemetry package, dash
 
 Research motivates the experiments; it does not prove that a particular folder tree is optimal. The layout below is an engineering recommendation based on Pixi's scope.
 
-| Reference | Evidence | Consequence for Pixel |
+| Reference | Evidence | Consequence for Pixi |
 |---|---|---|
 | [nanoGPT][1], reference implementation | Demonstrates a readable model definition and training loop in a compact codebase. | Keep model and training logic easy to inspect. Borrow the separation, not its old dependencies or exact architecture. Its README now marks the repository deprecated. |
 | [TinyStories][2], Eldan & Li, 2023 | Reports coherent stories from models below 10M parameters using constrained synthetic data. | Establish a dense baseline and a controlled data pipeline before architectural complexity. This does not establish broad reasoning or assistant competence. |
 | [GQA][3], Ainslie et al., 2023 | Reports an attention quality/inference-efficiency tradeoff using grouped KV heads and checkpoint uptraining. | Implement MHA and GQA in the same attention class through `kv_heads`. Benefits for a from-scratch 10M model still need measurement. |
 | [DeepSeekMoE][4], Dai et al., 2024 | Studies fine-grained and shared experts, starting at 2B parameters and scaling upward. | Put routing, dispatch and experts in one later module. It does not establish that MoE beats dense at 10M. |
-| [Recurrent depth][5], Geiping et al., 2025 | Reports latent recurrent computation with a 3.5B model trained on 800B tokens. | Test weight reuse independently. More passes are not a guaranteed improvement for Pixel. |
+| [Recurrent depth][5], Geiping et al., 2025 | Reports latent recurrent computation with a 3.5B model trained on 800B tokens. | Test weight reuse independently. More passes are not a guaranteed improvement for Pixi. |
 
 ## 3. Initial directory structure
 
@@ -209,7 +209,7 @@ python -m pixel.generate --config configs/dense_10m.toml --chat
 pytest
 ```
 
-Pixel is a TinyStories model: it **continues text**, it does not answer questions.
+Pixi is a TinyStories model: it **continues text**, it does not answer questions.
 Story openings work ("Once upon a time", "The little girl was"); instructions and
 factual questions do not. `start.bat` states this up front so the behaviour is not
 mistaken for a bug.
@@ -235,4 +235,4 @@ Remaining order:
 [4]: https://arxiv.org/abs/2401.06066
 [5]: https://arxiv.org/abs/2502.05171
 
-Sources reviewed on 2026-09-14. Paper summaries above are scoped to the reported results; no Pixel experiments have been run.
+Sources reviewed on 2026-09-14. Paper summaries above are scoped to the reported results; no Pixi experiments have been run.
