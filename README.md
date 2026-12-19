@@ -26,3 +26,5 @@ tests/                     automated regression tests
 ```
 
 Install CPU development dependencies with `pip install -e ".[dev]"`. For Kaggle, see [environment instructions](docs/guides/environment.md). Historical snapshots can intentionally contain failures. Use the pinned revision and original paths to reproduce them; new training is gated. No Kaggle run is authorized by this reorganization.
+
+See [Pixi migration](docs/PIXI_MIGRATION.md) for compatibility and Kaggle URL changes.
