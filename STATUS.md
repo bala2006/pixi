@@ -1,4 +1,4 @@
-# Pixel — current verified status
+# Pixi — current verified status
 
 Snapshot: 2026-12-09 IST. Canonical branch `master`. **Kaggle throughput benchmark V2 is CANCEL_ACKNOWLEDGED; keep it stopped until the owner authorizes restart.**
 

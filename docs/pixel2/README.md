@@ -1,4 +1,4 @@
-# Pixel 2 research documentation
+# Pixi 2 research documentation
 
 [Architecture](architecture.md) · [Distillation](distillation.md) · [Training](training.md) · [Experiment reports](runs/README.md) · [Executable experiments](../../experiments/pixel2)
 
@@ -10,4 +10,4 @@ Compact nested Flash/Pro student research. Verified prototype: 162.18M parameter
 
 [Rules for every experiment and both variants](rules.md) — required evidence files, recording, reproducibility and GitHub archival protocol.
 
-[Research-paper readiness and evidence gates](research-paper-readiness.md) — Pixel 2 is complete for research purposes only when its selected scientific claims are supported by reproducible controlled experiments, independent benchmarks, transparent limitations and a manuscript-ready evidence bundle.
+[Research-paper readiness and evidence gates](research-paper-readiness.md) — Pixi 2 is complete for research purposes only when its selected scientific claims are supported by reproducible controlled experiments, independent benchmarks, transparent limitations and a manuscript-ready evidence bundle.

@@ -1,7 +1,7 @@
-# Pixel — Lean Research Architecture
+# Pixi — Lean Research Architecture
 
 **Status:** revised proposal; supersedes the earlier large directory design. No implementation scaffold has been created.
-**Scope:** repository architecture supporting `pixel_prd.md` and `plan.md`, not a claim that Pixel's final neural architecture is already known.
+**Scope:** repository architecture supporting `pixel_prd.md` and `plan.md`, not a claim that Pixi's final neural architecture is already known.
 
 ## 1. Decision
 
@@ -13,7 +13,7 @@ No registries, callback framework, nested config groups, telemetry package, dash
 
 ## 2. What the evidence supports
 
-Research motivates the experiments; it does not prove that a particular folder tree is optimal. The layout below is an engineering recommendation based on Pixel's scope.
+Research motivates the experiments; it does not prove that a particular folder tree is optimal. The layout below is an engineering recommendation based on Pixi's scope.
 
 | Reference | Evidence | Consequence for Pixel |
 |---|---|---|

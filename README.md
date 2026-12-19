@@ -1,20 +1,22 @@
-# Pixel
+# Pixi
 
-Compact language-model research for Android and local intelligence. `master` is the only canonical integration branch. Pixel 1 is a legacy TinyStories prototype; Pixel 2 Flash and Pro are nested modes of one research checkpoint, not released production models.
+**Pixi** is the model family's public name. Existing `pixel` and `pixel2` module paths, checkpoint keys and historical experiment identifiers remain available for reproducibility.
+
+Compact language-model research for Android and local intelligence. `master` is the only canonical integration branch. Pixi 1 is a legacy TinyStories prototype; Pixi 2 Flash and Pro are nested modes of one research checkpoint, not released production models.
 
 ## Start here
 
 - [Current verified state](STATUS.md)
 - [Repository architecture and migration decisions](docs/architecture/repository.md)
 - [Mandatory research rules](RULES.md) · [Contributing](CONTRIBUTING.md)
-- [Pixel 2 research index](research/pixel2/README.md) · [Paper readiness scope](docs/pixel2/research-paper-readiness.md)
-- [Historical source indexes](experiments/pixel2/README.md) · [Legacy Pixel 1](docs/legacy/pixel1-README.md)
+- [Pixi 2 research index](research/pixel2/README.md) · [Paper readiness scope](docs/pixel2/research-paper-readiness.md)
+- [Historical source indexes](experiments/pixel2/README.md) · [Legacy Pixi 1](docs/legacy/pixel1-README.md)
 
 ## Layout
 
 ```
-src/pixel/                 legacy Pixel 1
-src/pixel2/                Pixel 2 compatible core and shared modules
+src/pixel/                 legacy Pixi 1
+src/pixel2/                Pixi 2 compatible core and shared modules
 configs/pixel2/            effective configurations
 experiments/pixel2/        categorized experiment indexes and exact snapshots
 research/pixel2/           current evidence index, new attempts and paper

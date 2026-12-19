@@ -1,4 +1,4 @@
-# Pixel 2 research workspace
+# Pixi 2 research workspace
 
 New evidence is indexed here; historical evidence stays in [docs/pixel2/runs](../../docs/pixel2/runs/README.md) and [benchmarks](../../docs/pixel2/benchmarks). [Rules](../../RULES.md) · [Scope](../../docs/pixel2/research-paper-readiness.md) · [Optimization plan](../../docs/pixel2/throughput-optimization.md) · [Status](../../STATUS.md).
 

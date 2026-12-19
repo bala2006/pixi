@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pixel"
+name = "pixi-model"
 version = "2.0.0.dev0"
-description = "Pixel 2 nested model research and legacy Pixel 1"
+description = "Pixi 2 nested model research and legacy Pixi 1"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
