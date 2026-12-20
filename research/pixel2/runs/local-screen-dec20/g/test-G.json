@@ -1,0 +1,450 @@
+[
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Juniper Ledger app",
+    "expected": {
+      "action": "open_app",
+      "app": "Juniper Ledger"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Cobalt Radio app",
+    "expected": {
+      "action": "open_app",
+      "app": "Cobalt Radio"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Cricket Diary app",
+    "expected": {
+      "action": "open_app",
+      "app": "Cricket Diary"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Harbor Sketch app",
+    "expected": {
+      "action": "open_app",
+      "app": "Harbor Sketch"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the Copper price chip",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the Copper price chip"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Ember parcel icon",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Ember parcel icon"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Aspen playlist",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Aspen playlist"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Flint profile picture",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Flint profile picture"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Opal document",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Opal document"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Delta shortcut",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Delta shortcut"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Pine chat",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Pine chat"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Quartz pin",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Quartz pin"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Dune message history",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Dune message history",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Dune message history",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Dune message history",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Pin, Copy, Translate. Goal: Put this Birch address on the clipboard. Reply with only the button label to tap.",
+    "expected": "Copy"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Discard, Save, Preview. Goal: Keep my changes to the Eden draft. Reply with only the button label to tap.",
+    "expected": "Save"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Mute, Share, Forward. Goal: Silence notifications from the Amber channel. Reply with only the button label to tap.",
+    "expected": "Mute"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Send, Print, Close. Goal: Make a paper copy of the Oak receipt. Reply with only the button label to tap.",
+    "expected": "Print"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Home, Delete, Recover. Goal: Bring the erased Pearl photo back. Reply with only the button label to tap.",
+    "expected": "Recover"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Scan, Type, Paste. Goal: Read this barcode with the camera. Reply with only the button label to tap.",
+    "expected": "Scan"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Rename, Upload, Download. Goal: Store the online Cedar map locally. Reply with only the button label to tap.",
+    "expected": "Download"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Allow, Deny, Info. Goal: Block access to my microphone. Reply with only the button label to tap.",
+    "expected": "Deny"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Start, Finish, Pause. Goal: Temporarily halt this workout. Reply with only the button label to tap.",
+    "expected": "Pause"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Lock, Exit, Refresh. Goal: Fetch the latest bus times. Reply with only the button label to tap.",
+    "expected": "Refresh"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: More, Call, Message. Goal: Speak to Nika by phone. Reply with only the button label to tap.",
+    "expected": "Call"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Cancel, Install, Reviews. Goal: Add this new game to my device. Reply with only the button label to tap.",
+    "expected": "Install"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Shuffle, Repeat, Lyrics. Goal: Show the words of this song. Reply with only the button label to tap.",
+    "expected": "Lyrics"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Wi-Fi, Display, Battery. Goal: Change the screen brightness. Reply with only the button label to tap.",
+    "expected": "Display"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Share, Crop, Rotate. Goal: Trim the edges off my image. Reply with only the button label to tap.",
+    "expected": "Crop"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Alarm, Stopwatch, Timer. Goal: Measure elapsed time during my sprint. Reply with only the button label to tap.",
+    "expected": "Stopwatch"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Block / Camera / Privacy / Settings. Output the forward path separated by >.",
+    "expected": "Settings > Privacy > Camera > Block"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Save / Picnic / June / Journal. Output the forward path separated by >.",
+    "expected": "Journal > June > Picnic > Save"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Apply / Rotate / Forest / Gallery. Output the forward path separated by >.",
+    "expected": "Gallery > Forest > Rotate > Apply"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Start / Timer / Clock. Output the forward path separated by >.",
+    "expected": "Clock > Timer > Start"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Go / Walk / Lyon / Maps. Output the forward path separated by >.",
+    "expected": "Maps > Lyon > Walk > Go"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Forward / Trip / Sent / Mail. Output the forward path separated by >.",
+    "expected": "Mail > Sent > Trip > Forward"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Move / Rain / Audio / Storage. Output the forward path separated by >.",
+    "expected": "Storage > Audio > Rain > Move"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Message / Lara / People. Output the forward path separated by >.",
+    "expected": "People > Lara > Message"
+  },
+  {
+    "group": "reading",
+    "prompt": "Tara found a drum and Remy found a kite. Who found the drum?\nAnswer only, no explanation.",
+    "expected": "Tara"
+  },
+  {
+    "group": "reading",
+    "prompt": "The lime mug is by the door and the red mug by the oven. Which color mug is by the oven?\nAnswer only, no explanation.",
+    "expected": "red"
+  },
+  {
+    "group": "reading",
+    "prompt": "The ferry moved from Saturday to Tuesday. What is its new day?\nAnswer only, no explanation.",
+    "expected": "Tuesday"
+  },
+  {
+    "group": "reading",
+    "prompt": "From Cairo the flight went to Accra. Where did it land?\nAnswer only, no explanation.",
+    "expected": "Accra"
+  },
+  {
+    "group": "reading",
+    "prompt": "The race starts in April and finishes in July. Which month does it start?\nAnswer only, no explanation.",
+    "expected": "April"
+  },
+  {
+    "group": "reading",
+    "prompt": "The stamp is in box D and the ribbon is in box J. Which box has the ribbon?\nAnswer only, no explanation.",
+    "expected": "J"
+  },
+  {
+    "group": "reading",
+    "prompt": "Before lunch Vale bought tea and after lunch Vale bought jam. What was bought after lunch?\nAnswer only, no explanation.",
+    "expected": "jam"
+  },
+  {
+    "group": "reading",
+    "prompt": "Paz gave a brush to Lo and a comb to Fin. Who got the comb?\nAnswer only, no explanation.",
+    "expected": "Fin"
+  },
+  {
+    "group": "math",
+    "prompt": "Add 37 and 28.\nAnswer only, no explanation.",
+    "expected": "65"
+  },
+  {
+    "group": "math",
+    "prompt": "What is 91 minus 34?\nAnswer only, no explanation.",
+    "expected": "57"
+  },
+  {
+    "group": "math",
+    "prompt": "Six crates each contain eleven plums. How many plums altogether?\nAnswer only, no explanation.",
+    "expected": "66"
+  },
+  {
+    "group": "math",
+    "prompt": "Split 63 marbles evenly among 7 players. How many each?\nAnswer only, no explanation.",
+    "expected": "9"
+  },
+  {
+    "group": "math",
+    "prompt": "A train leaves at 16:38 and travels 37 minutes. Arrival in HH:MM?\nAnswer only, no explanation.",
+    "expected": "17:15"
+  },
+  {
+    "group": "math",
+    "prompt": "What is one third of 81?\nAnswer only, no explanation.",
+    "expected": "27"
+  },
+  {
+    "group": "math",
+    "prompt": "A rectangle measures 8 by 14 cm. Area in square cm?\nAnswer only, no explanation.",
+    "expected": "112"
+  },
+  {
+    "group": "math",
+    "prompt": "Mia has 45 pins, loses 16 then finds 4. How many now?\nAnswer only, no explanation.",
+    "expected": "33"
+  },
+  {
+    "group": "logic",
+    "prompt": "All zibs sing. Ketu is a zib. Does Ketu sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes"
+  },
+  {
+    "group": "logic",
+    "prompt": "No plins can read. Dara is a plin. Can Dara read? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no"
+  },
+  {
+    "group": "logic",
+    "prompt": "The gem is pink or grey. It is not pink. Which color is it?\nAnswer only, no explanation.",
+    "expected": "grey"
+  },
+  {
+    "group": "logic",
+    "prompt": "Evi is taller than Lio. Lio is taller than Fay. Who is shortest?\nAnswer only, no explanation.",
+    "expected": "Fay"
+  },
+  {
+    "group": "logic",
+    "prompt": "Which day is two days after Friday?\nAnswer only, no explanation.",
+    "expected": "Sunday"
+  },
+  {
+    "group": "logic",
+    "prompt": "If a bell rings the dog barks. The dog is silent. Is the bell ringing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no"
+  },
+  {
+    "group": "logic",
+    "prompt": "Nox finished before Iva and Iva before Sol. Who finished second?\nAnswer only, no explanation.",
+    "expected": "Iva"
+  },
+  {
+    "group": "logic",
+    "prompt": "Rin is east of Jo. Where is Jo relative to Rin, east or west?\nAnswer only, no explanation.",
+    "expected": "west"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('orchard'[1:4])\nAnswer only, no explanation.",
+    "expected": "rch"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(74 % 8)\nAnswer only, no explanation.",
+    "expected": "2"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([4,9,3,9,4])))\nAnswer only, no explanation.",
+    "expected": "3"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('sassafras'.count('s'))\nAnswer only, no explanation.",
+    "expected": "4"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(2, 10, 2)))\nAnswer only, no explanation.",
+    "expected": "20"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([38, 46, 82, 95][-2])\nAnswer only, no explanation.",
+    "expected": "82"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('cedar'.upper())\nAnswer only, no explanation.",
+    "expected": "CEDAR"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(37 // 6 + 8)\nAnswer only, no explanation.",
+    "expected": "14"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give only the second word of this phrase: silver canyon brook.",
+    "expected": "canyon"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Write RADISH in lowercase.",
+    "expected": "radish"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Reverse the letters in kavin.",
+    "expected": "nivak"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy the following code exactly: L8-VQ4.",
+    "expected": "L8-VQ4"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give uppercase initials of Cedar Lake View with no spaces.",
+    "expected": "CLV"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Join the pieces without spaces: ra po se.",
+    "expected": "rapose"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Return the last three digits of 1875096.",
+    "expected": "096"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Replace every t in ztfta with b.",
+    "expected": "zbfba"
+  }
+]
