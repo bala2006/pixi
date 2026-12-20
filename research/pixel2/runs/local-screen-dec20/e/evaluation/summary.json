@@ -3,7 +3,9 @@
     "e-Flash": 16,
     "e-Pro": 18,
     "f-Flash": 16,
-    "f-Pro": 18
+    "f-Pro": 18,
+    "g-Flash": 13,
+    "g-Pro": 12
   },
   "decoding": "greedy; 48/32/16 token caps for action/plan/other; exact scoring in score scripts",
   "uncertainty": "Single run. Repeated task templates. Same questions across modes."

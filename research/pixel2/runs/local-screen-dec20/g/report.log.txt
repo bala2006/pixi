@@ -1,0 +1,7 @@
+E Pro {'total': 12, 'android': 9, 'decision_plan': 2, 'general': 3, 'actions': 7, 'screen': 2, 'plan': 0, 'right_action_type': 15, 'click_prefix': 4, 'reading': 0, 'math': 0, 'logic': 2, 'code': 0, 'instruction': 1, 'truncated': 4}
+E Flash {'total': 13, 'android': 10, 'decision_plan': 3, 'general': 3, 'actions': 7, 'screen': 3, 'plan': 0, 'right_action_type': 16, 'click_prefix': 4, 'reading': 0, 'math': 0, 'logic': 2, 'code': 0, 'instruction': 1, 'truncated': 1}
+F Pro {'total': 15, 'android': 10, 'decision_plan': 7, 'general': 5, 'actions': 3, 'screen': 7, 'plan': 0, 'right_action_type': 13, 'click_prefix': 3, 'reading': 0, 'math': 0, 'logic': 3, 'code': 1, 'instruction': 1, 'truncated': 1}
+F Flash {'total': 15, 'android': 9, 'decision_plan': 6, 'general': 6, 'actions': 3, 'screen': 6, 'plan': 0, 'right_action_type': 12, 'click_prefix': 2, 'reading': 1, 'math': 0, 'logic': 3, 'code': 1, 'instruction': 1, 'truncated': 1}
+G Pro {'total': 15, 'android': 11, 'decision_plan': 5, 'general': 4, 'actions': 6, 'screen': 5, 'plan': 0, 'right_action_type': 16, 'click_prefix': 4, 'reading': 0, 'math': 0, 'logic': 3, 'code': 0, 'instruction': 1, 'truncated': 1}
+G Flash {'total': 16, 'android': 12, 'decision_plan': 5, 'general': 4, 'actions': 7, 'screen': 5, 'plan': 0, 'right_action_type': 16, 'click_prefix': 4, 'reading': 0, 'math': 0, 'logic': 3, 'code': 0, 'instruction': 1, 'truncated': 0}
+gate False {'Pro': {'android': True, 'general': False, 'total': False}, 'Flash': {'android': True, 'general': False, 'total': True}}

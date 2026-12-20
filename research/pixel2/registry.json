@@ -684,6 +684,12 @@
       "experiment": "Pixi local screen and associated attempts",
       "status": "COMPLETE",
       "evidence": "research/pixel2/runs/local-screen-dec20/f/README.md"
+    },
+    {
+      "id": "dec20-g",
+      "experiment": "Pixi local screen and associated attempts",
+      "status": "COMPLETE",
+      "evidence": "research/pixel2/runs/local-screen-dec20/g/README.md"
     }
   ]
 }

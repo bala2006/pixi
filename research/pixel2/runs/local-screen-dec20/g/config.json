@@ -1,0 +1,21 @@
+{
+  "batch": 8,
+  "lr": 1e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "precision": "FP16 AMP",
+  "clip": 1,
+  "seed": 42,
+  "flash": 0.45,
+  "pro": 0.55,
+  "aux": 0.01,
+  "method": "E engine with 600 slot replacements and F weighting on replacements. See protocol.md.",
+  "source": "experiments/pixel2/local-screen-dec20",
+  "microbatches": {
+    "4": 294,
+    "8": 470,
+    "2": 620
+  },
+  "selection_seed": 1207,
+  "protocol_commit": "29ec0fd62a239b56930e08f394bdc49156677dab"
+}

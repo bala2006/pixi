@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "dec20-g",
+  "attempt": "g",
+  "provider": "local",
+  "status": "COMPLETE",
+  "base_revision": "150d15c89d711e5bf42d3fdd6bafedafd23f85dc",
+  "start_utc": "2026-12-20T07:03:58.189628+00:00",
+  "end_utc": "2026-12-20T07:13:59.830628+00:00",
+  "exploratory": true,
+  "parent_sha256": "dec7f817eb66c83ab0f4040c7a536858eca23873f02561fdad86840404832277",
+  "budget_seconds": 600,
+  "training_seconds": 601.6410000000005,
+  "metrics_modified_utc": "2026-12-20T07:15:18.418846+00:00",
+  "seed": 42,
+  "hardware": "RTX 4050 Laptop GPU",
+  "bounds": "Timed training. End derived from wall clock start and monotonic duration."
+}

@@ -54,9 +54,21 @@
     "path": "evaluation/f-pro.jsonl"
   },
   {
+    "name": "g-flash.jsonl",
+    "bytes": 18721,
+    "sha256": "4e88437bd67ed0e63d2490cffa2ee05680c14b3c839601d1382064f3899ba3c2",
+    "path": "evaluation/g-flash.jsonl"
+  },
+  {
+    "name": "g-pro.jsonl",
+    "bytes": 18715,
+    "sha256": "ec1a0ab33b6641ceec1d2645b51a674ebbb8d35dfc9b20b1eed80d1e06a7e608",
+    "path": "evaluation/g-pro.jsonl"
+  },
+  {
     "name": "summary.json",
-    "bytes": 253,
-    "sha256": "911efcd6b20624b68f3e8c62ab7e81e60feb7a09dadc328a89f1941250dc04ec",
+    "bytes": 289,
+    "sha256": "453cccc19eb98c4de320d9ebe7ba5e38c751cf12fecbcce6cd30d19698622e83",
     "path": "evaluation/summary.json"
   },
   {

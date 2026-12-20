@@ -1,0 +1,164 @@
+[
+  {
+    "name": "answers-G.json",
+    "bytes": 67551,
+    "sha256": "77b94fc286311d7d8216e2631cf5930067998ebfce4140ecd501161aded83c27",
+    "path": "answers-G.json"
+  },
+  {
+    "name": "checkpoints.json",
+    "bytes": 374,
+    "sha256": "bb52a4f9cb12bb44764fbfa0b2e20dc1d8f74f3143a3c8ffccc20bf81611560b",
+    "path": "checkpoints.json"
+  },
+  {
+    "name": "compare.log.txt",
+    "bytes": 1804,
+    "sha256": "f07767e7db8e8b0503851ba73e6821382715e3d1f39e585c40b616b7caa4dadd",
+    "path": "compare.log.txt"
+  },
+  {
+    "name": "config.json",
+    "bytes": 492,
+    "sha256": "92f7b9093e0ccc7346cd1fbb9d52a573cbe0d83d271586e090d21046215aadd2",
+    "path": "config.json"
+  },
+  {
+    "name": "data-manifest.json",
+    "bytes": 987,
+    "sha256": "71145764ddf55a464c8973c6e632c6914f3ccc07cc484fcaf18f9b6043393f17",
+    "path": "data-manifest.json"
+  },
+  {
+    "name": "decision.md",
+    "bytes": 1852,
+    "sha256": "d6b27327b81082ec91ee86231da23c9b6c72190bf90ca6d4aadfeb41b4c7d1cd",
+    "path": "decision.md"
+  },
+  {
+    "name": "e-order.json",
+    "bytes": 54970,
+    "sha256": "ef18bbbd1ce9a005e5add0b2716b804cc470d631ef3fae627b9c15944784fd8e",
+    "path": "e-order.json"
+  },
+  {
+    "name": "environment.json",
+    "bytes": 197,
+    "sha256": "ab143abf657279ada1957b21db2042c157dec7987f4147a21155d558293ff0e5",
+    "path": "environment.json"
+  },
+  {
+    "name": "g-flash.jsonl",
+    "bytes": 18709,
+    "sha256": "3c8b04267447d452fbed8f753297da0ac7337e31dceaa9d5b6bed53879dea6f4",
+    "path": "evaluation/g-flash.jsonl"
+  },
+  {
+    "name": "g-pro.jsonl",
+    "bytes": 18849,
+    "sha256": "c01337d67b235ff939945723a0e421c88834aec1b58ea03aa4e9f4770b1add7b",
+    "path": "evaluation/g-pro.jsonl"
+  },
+  {
+    "name": "summary.json",
+    "bytes": 253,
+    "sha256": "58178799711a720698e9749235c8296377c733f3e71a0dd5fbae50aebf2a9c05",
+    "path": "evaluation/summary.json"
+  },
+  {
+    "name": "execution.log.txt",
+    "bytes": 3868,
+    "sha256": "d9831a80434bbfb2bdca925f755e2b572f476ae4d05bd2ccc12adc9ea8ad62e5",
+    "path": "execution.log.txt"
+  },
+  {
+    "name": "g-map.json",
+    "bytes": 37789,
+    "sha256": "1ce11f1123faef075746355135a8cf115ec2105c7e32d7626ca80fc73c6a1ebc",
+    "path": "g-map.json"
+  },
+  {
+    "name": "g-order.json",
+    "bytes": 35987,
+    "sha256": "58b3502440d33286f9542e13f7a780cb2958514d059d8034c13cc5ff370cf960",
+    "path": "g-order.json"
+  },
+  {
+    "name": "metrics.json",
+    "bytes": 3116,
+    "sha256": "c4634feaf15c0038244cc584b6e737a0587e7818b532bd06a7877a1f912679c5",
+    "path": "metrics.json"
+  },
+  {
+    "name": "model-manifest.json",
+    "bytes": 303,
+    "sha256": "a4d9ade886be44705524209d8b4cec4c696e9c8f7fd15d3d6ce88f6cf251f2dc",
+    "path": "model-manifest.json"
+  },
+  {
+    "name": "prefix.json",
+    "bytes": 3388,
+    "sha256": "b94ce913df1d043d9361b94f873fe0eed169f484f30beacbf2fb3edb2846f40b",
+    "path": "prefix.json"
+  },
+  {
+    "name": "progress.json",
+    "bytes": 4915,
+    "sha256": "72aea416ef541cf19da0f3647fd2af8c574b60d854f5ed943b892af09322c115",
+    "path": "progress.json"
+  },
+  {
+    "name": "protocol.md",
+    "bytes": 2796,
+    "sha256": "dd28b9a728e77cd2c2535efc4d065856adfa9bac12f210418097f6d6a01448d7",
+    "path": "protocol.md"
+  },
+  {
+    "name": "README.md",
+    "bytes": 1679,
+    "sha256": "cc1767c7425f77987e5495195ac7e40305c56d7e96d82834cef792599d484ff0",
+    "path": "README.md"
+  },
+  {
+    "name": "report.log.txt",
+    "bytes": 1535,
+    "sha256": "b126e4bb3434495c6ec9516da9ba4d321c2b5b115b33a8eedab882058c5ac17a",
+    "path": "report.log.txt"
+  },
+  {
+    "name": "REPRODUCE.md",
+    "bytes": 1174,
+    "sha256": "0a4af223f91a0a5c83902a1c5b094c422ac98f35b90376afe622c528cccaa38c",
+    "path": "REPRODUCE.md"
+  },
+  {
+    "name": "run.json",
+    "bytes": 651,
+    "sha256": "ba26914545ad77373fa6ee5d17ed5a28c70404b4d9ab8b69d1d116a8b17b762f",
+    "path": "run.json"
+  },
+  {
+    "name": "score.log.txt",
+    "bytes": 387,
+    "sha256": "e7d4899f9ec6c0abce59b6f9ac08d6346f137329cdaad7199e520d0cd4081ff4",
+    "path": "score.log.txt"
+  },
+  {
+    "name": "scores-G.json",
+    "bytes": 2372,
+    "sha256": "1af0f5bd39925451b67c3f6ee5f7afa492585a46871185c49111d3e5388ee920",
+    "path": "scores-G.json"
+  },
+  {
+    "name": "test-G.json",
+    "bytes": 14106,
+    "sha256": "bb6ec427f17cf429889fab47294a3d21b90f3b8cb0c3ebefe895050bb54aba0d",
+    "path": "test-G.json"
+  },
+  {
+    "name": "throughput-G.json",
+    "bytes": 1595,
+    "sha256": "99053cfc97f6be017af43878efa6dc405624790bccd1756d4d171af5d9c6f2e7",
+    "path": "throughput-G.json"
+  }
+]

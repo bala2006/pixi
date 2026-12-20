@@ -1,0 +1,202 @@
+[
+  {
+    "E": {
+      "tokens": 45020,
+      "padded": 46440,
+      "pad_pct": 3.058,
+      "microbatches": 189,
+      "by_size": {
+        "4": 34,
+        "8": 59,
+        "2": 96
+      }
+    },
+    "G": {
+      "tokens": 45121,
+      "padded": 46960,
+      "pad_pct": 3.916,
+      "microbatches": 189,
+      "by_size": {
+        "4": 34,
+        "8": 59,
+        "2": 96
+      }
+    },
+    "positions": 800
+  },
+  {
+    "E": {
+      "tokens": 87134,
+      "padded": 90058,
+      "pad_pct": 3.247,
+      "microbatches": 361,
+      "by_size": {
+        "4": 76,
+        "8": 121,
+        "2": 164
+      }
+    },
+    "G": {
+      "tokens": 87392,
+      "padded": 91434,
+      "pad_pct": 4.421,
+      "microbatches": 361,
+      "by_size": {
+        "4": 76,
+        "8": 121,
+        "2": 164
+      }
+    },
+    "positions": 1600
+  },
+  {
+    "E": {
+      "tokens": 131417,
+      "padded": 135866,
+      "pad_pct": 3.275,
+      "microbatches": 546,
+      "by_size": {
+        "4": 114,
+        "8": 180,
+        "2": 252
+      }
+    },
+    "G": {
+      "tokens": 131806,
+      "padded": 137978,
+      "pad_pct": 4.473,
+      "microbatches": 546,
+      "by_size": {
+        "4": 114,
+        "8": 180,
+        "2": 252
+      }
+    },
+    "positions": 2400
+  },
+  {
+    "E": {
+      "tokens": 175733,
+      "padded": 181804,
+      "pad_pct": 3.339,
+      "microbatches": 725,
+      "by_size": {
+        "4": 152,
+        "8": 241,
+        "2": 332
+      }
+    },
+    "G": {
+      "tokens": 176270,
+      "padded": 184724,
+      "pad_pct": 4.577,
+      "microbatches": 725,
+      "by_size": {
+        "4": 152,
+        "8": 241,
+        "2": 332
+      }
+    },
+    "positions": 3200
+  },
+  {
+    "E": {
+      "tokens": 219696,
+      "padded": 227328,
+      "pad_pct": 3.357,
+      "microbatches": 907,
+      "by_size": {
+        "4": 190,
+        "8": 301,
+        "2": 416
+      }
+    },
+    "G": {
+      "tokens": 220373,
+      "padded": 231080,
+      "pad_pct": 4.633,
+      "microbatches": 907,
+      "by_size": {
+        "4": 190,
+        "8": 301,
+        "2": 416
+      }
+    },
+    "positions": 4000
+  },
+  {
+    "E": {
+      "tokens": 262564,
+      "padded": 271750,
+      "pad_pct": 3.38,
+      "microbatches": 1085,
+      "by_size": {
+        "4": 226,
+        "8": 363,
+        "2": 496
+      }
+    },
+    "G": {
+      "tokens": 263405,
+      "padded": 276454,
+      "pad_pct": 4.72,
+      "microbatches": 1085,
+      "by_size": {
+        "4": 226,
+        "8": 363,
+        "2": 496
+      }
+    },
+    "positions": 4800
+  },
+  {
+    "E": {
+      "tokens": 306053,
+      "padded": 316624,
+      "pad_pct": 3.339,
+      "microbatches": 1266,
+      "by_size": {
+        "4": 262,
+        "8": 424,
+        "2": 580
+      }
+    },
+    "G": {
+      "tokens": 307092,
+      "padded": 322096,
+      "pad_pct": 4.658,
+      "microbatches": 1266,
+      "by_size": {
+        "4": 262,
+        "8": 424,
+        "2": 580
+      }
+    },
+    "positions": 5600
+  },
+  {
+    "E": {
+      "tokens": 334929,
+      "padded": 346504,
+      "pad_pct": 3.341,
+      "microbatches": 1384,
+      "by_size": {
+        "4": 294,
+        "8": 470,
+        "2": 620
+      }
+    },
+    "G": {
+      "tokens": 336251,
+      "padded": 352760,
+      "pad_pct": 4.68,
+      "microbatches": 1384,
+      "by_size": {
+        "4": 294,
+        "8": 470,
+        "2": 620
+      }
+    },
+    "positions": 6176
+  }
+]
