@@ -1,0 +1,53 @@
+labels 43 4 30
+E Flash path cap 1 correct lengths 0 invalid control 12 correct logic IDs [57, 58]
+E Pro path cap 2 correct lengths 0 invalid control 14 correct logic IDs [57, 58]
+F Flash path cap 0 correct lengths 0 invalid control 9 correct logic IDs [57, 58, 62]
+F Pro path cap 0 correct lengths 0 invalid control 7 correct logic IDs [57, 58, 62]
+G Flash path cap 0 correct lengths 0 invalid control 11 correct logic IDs [57, 58, 62]
+G Pro path cap 0 correct lengths 0 invalid control 11 correct logic IDs [57, 58, 62]
+prefix 2400 [(36842, 131417), (37377, 131806)]
+prefix 5600 [(87482, 306053), (88475, 307092)]
+prefix 6176 [(100969, 334929), (101977, 336251)]
+relation 200 median content length 2.0 unique targets 68
+worked 150 median content length 7.0 unique targets 147
+arithmetic 150 median content length 1.0 unique targets 121
+extract 100 median content length 2.0 unique targets 52
+short 300 median content length 1.0 unique targets 106
+math 188 median content length 49.0 unique targets 188
+navigation 184 median content length 37.0 unique targets 184
+path 475 median content length 8 unique targets 475
+unchanged True 20 time ratio 0.9835353016623257 median ratio 1.2605726671114517 G slower 11
+unchanged False 10 time ratio 0.8384667342043364 median ratio 1.0119530502799807 G slower 6
+unchanged None 30 time ratio 0.9558692851114586 median ratio 1.014043068943519 G slower 17
+paired bootstrap time ratio 0.7030313473785087 1.3260909743327103
+writes mean and max 0.0011065260000759736 0.0014365000006364426
+Flash path_seen 32 5 8 18 9
+Flash path_reworded 32 0 4 15 0
+Flash path_new_labels 8 1 2 1 1
+Flash age_seen 24 18 0 18 24
+Flash age_flip 24 1 0 1 24
+Flash calc_seen 24 0 0 0 24
+Flash worked_seen 24 0 0 0 24
+Flash extract_seen 24 16 0 16 24
+Flash paired 24 12 0 12 24
+paired both correct 0
+Pro path_seen 32 6 5 17 8
+Pro path_reworded 32 0 6 14 0
+Pro path_new_labels 8 1 5 1 1
+Pro age_seen 24 18 0 18 24
+Pro age_flip 24 0 0 0 24
+Pro calc_seen 24 0 0 0 24
+Pro worked_seen 24 0 3 0 24
+Pro extract_seen 24 17 0 17 24
+Pro paired 24 12 0 12 24
+paired both correct 0
+screen 91.17 91.58
+path 0.0 53.99
+navigation 0.0 51.37
+calc 21.0 26.39
+short 22.33 45.5
+worked 0.0 69.98
+arithmetic 39.33 51.28
+extract 85.0 90.23
+relation 47.5 66.38
+math 17.02 65.35

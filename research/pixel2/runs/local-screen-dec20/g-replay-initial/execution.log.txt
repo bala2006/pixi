@@ -1,0 +1,19 @@
+padding check False 0.0 -3.725290298461914e-08
+padding check True -2.384185791015625e-07 0.0
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+pairs 5
+pairs 10
+pairs 15
+pairs 20
+pairs 25
+pairs 30
+E 90.29724610000085 1.138423449999209
+G 86.43176659999881 0.8763716500006922
+Traceback (most recent call last):
+  File "<work>\replay_h.py", line 44, in <module>
+    t=time.perf_counter();live_g.live('Probe','0 steps  0 tok/s  3.73 GiB',time.time());times.append(time.perf_counter()-t)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\live_g.py", line 7, in live
+    try:os.replace('live_g.tmp','live_g.json');break
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified: 'live_g.tmp' -> 'live_g.json'

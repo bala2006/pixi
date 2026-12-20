@@ -1,0 +1,11 @@
+padding check False 0.0 -3.725290298461914e-08
+padding check True -2.384185791015625e-07 0.0
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+pairs 5
+pairs 10
+pairs 15
+pairs 20
+pairs 25
+pairs 30
+E 89.94416269999783 1.1277071500007878
+G 85.97486249999565 0.8567702000000281

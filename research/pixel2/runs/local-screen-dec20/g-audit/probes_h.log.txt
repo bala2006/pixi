@@ -1,0 +1,20 @@
+{'screen': {'count': 600, 'eligible_first': 547, 'eligible_content': 740, 'content': 808}, 'path': {'count': 475, 'eligible_first': 0, 'eligible_content': 1974, 'content': 3656}, 'navigation': {'count': 184, 'eligible_first': 0, 'eligible_content': 3878, 'content': 7549}, 'calc': {'count': 300, 'eligible_first': 63, 'eligible_content': 95, 'content': 360}, 'short': {'count': 300, 'eligible_first': 67, 'eligible_content': 197, 'content': 433}, 'worked': {'count': 150, 'eligible_first': 0, 'eligible_content': 760, 'content': 1086}, 'arithmetic': {'count': 150, 'eligible_first': 59, 'eligible_content': 100, 'content': 195}, 'extract': {'count': 100, 'eligible_first': 85, 'eligible_content': 157, 'content': 174}, 'relation': {'count': 200, 'eligible_first': 95, 'eligible_content': 231, 'content': 348}, 'math': {'count': 188, 'eligible_first': 32, 'eligible_content': 6142, 'content': 9398}}
+label overlap 4 30
+Flash path_seen 32 5 8
+Flash path_reworded 32 0 4
+Flash path_new_labels 8 1 2
+Flash age_seen 24 18 0
+Flash age_flip 24 1 0
+Flash calc_seen 24 0 0
+Flash worked_seen 24 0 0
+Flash extract_seen 24 16 0
+Flash paired 24 12 0
+Pro path_seen 32 6 5
+Pro path_reworded 32 0 6
+Pro path_new_labels 8 1 5
+Pro age_seen 24 18 0
+Pro age_flip 24 0 0
+Pro calc_seen 24 0 0
+Pro worked_seen 24 0 3
+Pro extract_seen 24 17 0
+Pro paired 24 12 0

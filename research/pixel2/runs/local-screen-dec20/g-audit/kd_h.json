@@ -1,0 +1,82 @@
+{
+  "path": {
+    "rows": 475,
+    "first_match": 0,
+    "first_confident": 344,
+    "first_eligible": 0,
+    "value": 2421,
+    "value_kd": 1173,
+    "format": 1235,
+    "format_kd": 801,
+    "end": 950,
+    "end_kd": 178
+  },
+  "navigation": {
+    "rows": 184,
+    "first_match": 0,
+    "first_confident": 65,
+    "first_eligible": 0,
+    "value": 6146,
+    "value_kd": 2895,
+    "format": 1403,
+    "format_kd": 983,
+    "end": 368,
+    "end_kd": 58
+  },
+  "worked": {
+    "rows": 150,
+    "first_match": 0,
+    "first_confident": 145,
+    "first_eligible": 0,
+    "value": 486,
+    "value_kd": 312,
+    "format": 600,
+    "format_kd": 448,
+    "end": 300,
+    "end_kd": 0
+  },
+  "arithmetic": {
+    "rows": 150,
+    "first_match": 64,
+    "first_confident": 112,
+    "first_eligible": 59,
+    "value": 164,
+    "value_kd": 80,
+    "end": 300,
+    "end_kd": 149,
+    "format": 31,
+    "format_kd": 20
+  },
+  "extract": {
+    "rows": 100,
+    "first_match": 90,
+    "first_confident": 92,
+    "first_eligible": 85,
+    "value": 174,
+    "value_kd": 157,
+    "end": 200,
+    "end_kd": 100
+  },
+  "relation": {
+    "rows": 200,
+    "first_match": 122,
+    "first_confident": 105,
+    "first_eligible": 95,
+    "value": 348,
+    "value_kd": 231,
+    "end": 400,
+    "end_kd": 200
+  },
+  "math": {
+    "rows": 188,
+    "first_match": 40,
+    "first_confident": 127,
+    "first_eligible": 32,
+    "value": 6085,
+    "value_kd": 4070,
+    "format": 3313,
+    "format_kd": 2072,
+    "end": 376,
+    "end_kd": 182
+  }
+}

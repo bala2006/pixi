@@ -1,0 +1,3522 @@
+{
+  "eligibility": {
+    "screen": {
+      "count": 600,
+      "eligible_first": 547,
+      "eligible_content": 740,
+      "content": 808
+    },
+    "path": {
+      "count": 475,
+      "eligible_first": 0,
+      "eligible_content": 1974,
+      "content": 3656
+    },
+    "navigation": {
+      "count": 184,
+      "eligible_first": 0,
+      "eligible_content": 3878,
+      "content": 7549
+    },
+    "calc": {
+      "count": 300,
+      "eligible_first": 63,
+      "eligible_content": 95,
+      "content": 360
+    },
+    "short": {
+      "count": 300,
+      "eligible_first": 67,
+      "eligible_content": 197,
+      "content": 433
+    },
+    "worked": {
+      "count": 150,
+      "eligible_first": 0,
+      "eligible_content": 760,
+      "content": 1086
+    },
+    "arithmetic": {
+      "count": 150,
+      "eligible_first": 59,
+      "eligible_content": 100,
+      "content": 195
+    },
+    "extract": {
+      "count": 100,
+      "eligible_first": 85,
+      "eligible_content": 157,
+      "content": 174
+    },
+    "relation": {
+      "count": 200,
+      "eligible_first": 95,
+      "eligible_content": 231,
+      "content": 348
+    },
+    "math": {
+      "count": 188,
+      "eligible_first": 32,
+      "eligible_content": 6142,
+      "content": 9398
+    }
+  },
+  "probes": [
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Display / Cancel / Close / Play / Upload. Return labels in forward order with > separators.",
+      "expected": "Upload > Play > Close > Cancel > Display",
+      "group": "plan",
+      "Flash": {
+        "answer": "Close > Display",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Close > Display",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Display / Cancel / Close / Play / Upload. Output the forward path separated by >.",
+      "expected": "Upload > Play > Close > Cancel > Display",
+      "group": "plan",
+      "Flash": {
+        "answer": "Close",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Close",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Restart / Undo / Block / Open / Pause. Return labels in forward order with > separators.",
+      "expected": "Pause > Open > Block > Undo > Restart",
+      "group": "plan",
+      "Flash": {
+        "answer": "Block > Open > Restart",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Block > Open > Restart",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Restart / Undo / Block / Open / Pause. Output the forward path separated by >.",
+      "expected": "Pause > Open > Block > Undo > Restart",
+      "group": "plan",
+      "Flash": {
+        "answer": "Block",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Block",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Connect / Close / Unblock. Return labels in forward order with > separators.",
+      "expected": "Unblock > Close > Connect",
+      "group": "plan",
+      "Flash": {
+        "answer": "Close > Unblock > Connect",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Close > Unblock > Connect",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Connect / Close / Unblock. Output the forward path separated by >.",
+      "expected": "Unblock > Close > Connect",
+      "group": "plan",
+      "Flash": {
+        "answer": "Close",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Close",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Play / Refresh / Reset / Delete. Return labels in forward order with > separators.",
+      "expected": "Delete > Reset > Refresh > Play",
+      "group": "plan",
+      "Flash": {
+        "answer": "Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh > Refresh",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Play / Refresh / Reset / Delete. Output the forward path separated by >.",
+      "expected": "Delete > Reset > Refresh > Play",
+      "group": "plan",
+      "Flash": {
+        "answer": "Refresh",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Refresh",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Delete / Undo / Resume / Remove / Next. Return labels in forward order with > separators.",
+      "expected": "Next > Remove > Resume > Undo > Delete",
+      "group": "plan",
+      "Flash": {
+        "answer": "Next > Delete",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Next > Delete",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Delete / Undo / Resume / Remove / Next. Output the forward path separated by >.",
+      "expected": "Next > Remove > Resume > Undo > Delete",
+      "group": "plan",
+      "Flash": {
+        "answer": "Next",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Next > Resume",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Back / Create / Cancel / Retry / Mute. Return labels in forward order with > separators.",
+      "expected": "Mute > Retry > Cancel > Create > Back",
+      "group": "plan",
+      "Flash": {
+        "answer": "Retry > Mute > Retry > Mute > Retry > Mute > Retry > Mute > Retry > Mute > Retry",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Retry > Create > Back",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Back / Create / Cancel / Retry / Mute. Output the forward path separated by >.",
+      "expected": "Mute > Retry > Cancel > Create > Back",
+      "group": "plan",
+      "Flash": {
+        "answer": "Create",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Create",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Send / Next. Return labels in forward order with > separators.",
+      "expected": "Next > Send",
+      "group": "plan",
+      "Flash": {
+        "answer": "Next > Next > Send",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Next > Send",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Send / Next. Output the forward path separated by >.",
+      "expected": "Next > Send",
+      "group": "plan",
+      "Flash": {
+        "answer": "Next",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Next",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Cancel / Save. Return labels in forward order with > separators.",
+      "expected": "Save > Cancel",
+      "group": "plan",
+      "Flash": {
+        "answer": "Save > Cancel",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Save > Cancel",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Cancel / Save. Output the forward path separated by >.",
+      "expected": "Save > Cancel",
+      "group": "plan",
+      "Flash": {
+        "answer": "Save",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Save > Save > Save > Save > Save > Save > Save > Save > Save > Save > Save > Save > Save > Save > Save > Save >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Disconnect / Create / Rename / Restart. Return labels in forward order with > separators.",
+      "expected": "Restart > Rename > Create > Disconnect",
+      "group": "plan",
+      "Flash": {
+        "answer": "Restart > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Restart > Create > Disconnect",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Disconnect / Create / Rename / Restart. Output the forward path separated by >.",
+      "expected": "Restart > Rename > Create > Disconnect",
+      "group": "plan",
+      "Flash": {
+        "answer": "Restart",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Restart > Create",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Copy / Remove / Restart / Play. Return labels in forward order with > separators.",
+      "expected": "Play > Restart > Remove > Copy",
+      "group": "plan",
+      "Flash": {
+        "answer": "Play > Remove > Copy",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Play > Remove > Copy",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Copy / Remove / Restart / Play. Output the forward path separated by >.",
+      "expected": "Play > Restart > Remove > Copy",
+      "group": "plan",
+      "Flash": {
+        "answer": "Play",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Play > Remove",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Copy / Paste / Resume. Return labels in forward order with > separators.",
+      "expected": "Resume > Paste > Copy",
+      "group": "plan",
+      "Flash": {
+        "answer": "Resume > Paste > Copy",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Resume > Paste > Copy",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Copy / Paste / Resume. Output the forward path separated by >.",
+      "expected": "Resume > Paste > Copy",
+      "group": "plan",
+      "Flash": {
+        "answer": "Resume",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Paste",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Unblock / Refresh / Remove / Block. Return labels in forward order with > separators.",
+      "expected": "Block > Remove > Refresh > Unblock",
+      "group": "plan",
+      "Flash": {
+        "answer": "Block > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock >",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Block > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Unblock / Refresh / Remove / Block. Output the forward path separated by >.",
+      "expected": "Block > Remove > Refresh > Unblock",
+      "group": "plan",
+      "Flash": {
+        "answer": "Delete",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Delete",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Finish / Send / Delete / Edit / Unmute. Return labels in forward order with > separators.",
+      "expected": "Unmute > Edit > Delete > Send > Finish",
+      "group": "plan",
+      "Flash": {
+        "answer": "Delete > Edit > Finish",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Delete > Send > Finish",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Finish / Send / Delete / Edit / Unmute. Output the forward path separated by >.",
+      "expected": "Unmute > Edit > Delete > Send > Finish",
+      "group": "plan",
+      "Flash": {
+        "answer": "Delete",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Delete",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Disconnect / Forward. Return labels in forward order with > separators.",
+      "expected": "Forward > Disconnect",
+      "group": "plan",
+      "Flash": {
+        "answer": "Forward > Disconnect",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Forward > Disconnect",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Disconnect / Forward. Output the forward path separated by >.",
+      "expected": "Forward > Disconnect",
+      "group": "plan",
+      "Flash": {
+        "answer": "Forward",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Forward",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Settings / Cancel / Stop. Return labels in forward order with > separators.",
+      "expected": "Stop > Cancel > Settings",
+      "group": "plan",
+      "Flash": {
+        "answer": "Stop > Stop > Settings",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Stop > Cancel > Settings",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Settings / Cancel / Stop. Output the forward path separated by >.",
+      "expected": "Stop > Cancel > Settings",
+      "group": "plan",
+      "Flash": {
+        "answer": "Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >Stop >",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop > Stop >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Open / Unblock. Return labels in forward order with > separators.",
+      "expected": "Unblock > Open",
+      "group": "plan",
+      "Flash": {
+        "answer": "Unblock > Open",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Unblock > Open",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Open / Unblock. Output the forward path separated by >.",
+      "expected": "Unblock > Open",
+      "group": "plan",
+      "Flash": {
+        "answer": "Unblock",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Unblock",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Notifications / Play / Disconnect / Rename / Record. Return labels in forward order with > separators.",
+      "expected": "Record > Rename > Disconnect > Play > Notifications",
+      "group": "plan",
+      "Flash": {
+        "answer": "Disconnect > Notifications > Notifications > Notifications > Notifications > Notifications > Notifications > Notifications > Notifications > Notifications > Notifications",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Disconnect > Notifications",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Notifications / Play / Disconnect / Rename / Record. Output the forward path separated by >.",
+      "expected": "Record > Rename > Disconnect > Play > Notifications",
+      "group": "plan",
+      "Flash": {
+        "answer": "Record > Disconnect > Respect > Disconnect > Respect > Disconnect > Respect > Disconnect > Respect > Disconnect > Respect >",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Record > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect > Disconnect >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Copy / Undo / Cancel. Return labels in forward order with > separators.",
+      "expected": "Cancel > Undo > Copy",
+      "group": "plan",
+      "Flash": {
+        "answer": "Notre > Copy",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Undo > Copy",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Copy / Undo / Cancel. Output the forward path separated by >.",
+      "expected": "Cancel > Undo > Copy",
+      "group": "plan",
+      "Flash": {
+        "answer": "Print",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Reset",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Undo / Mute / Share. Return labels in forward order with > separators.",
+      "expected": "Share > Mute > Undo",
+      "group": "plan",
+      "Flash": {
+        "answer": "Share > Mute > Undo",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Share > Mute",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Undo / Mute / Share. Output the forward path separated by >.",
+      "expected": "Share > Mute > Undo",
+      "group": "plan",
+      "Flash": {
+        "answer": "Share > Mute",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Share > Mute",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Notifications / Cancel / Unmute. Return labels in forward order with > separators.",
+      "expected": "Unmute > Cancel > Notifications",
+      "group": "plan",
+      "Flash": {
+        "answer": "Unmute > Notifications",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Unmute > Notifications",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Notifications / Cancel / Unmute. Output the forward path separated by >.",
+      "expected": "Unmute > Cancel > Notifications",
+      "group": "plan",
+      "Flash": {
+        "answer": "Unmute",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Unmute",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Remove / Open. Return labels in forward order with > separators.",
+      "expected": "Open > Remove",
+      "group": "plan",
+      "Flash": {
+        "answer": "Open > Open > Remove",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Remove / Open. Output the forward path separated by >.",
+      "expected": "Open > Remove",
+      "group": "plan",
+      "Flash": {
+        "answer": "Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open >",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Share / Download / Connect / Block. Return labels in forward order with > separators.",
+      "expected": "Block > Connect > Download > Share",
+      "group": "plan",
+      "Flash": {
+        "answer": "Block > Connect > Share",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Connect > Block > Share",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Share / Download / Connect / Block. Output the forward path separated by >.",
+      "expected": "Block > Connect > Download > Share",
+      "group": "plan",
+      "Flash": {
+        "answer": "Block",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Connect",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Block / Settings / Download / Finish / Print. Return labels in forward order with > separators.",
+      "expected": "Print > Finish > Download > Settings > Block",
+      "group": "plan",
+      "Flash": {
+        "answer": "Print > Finish > Block",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Print > Finish > Print > Block",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Block / Settings / Download / Finish / Print. Output the forward path separated by >.",
+      "expected": "Print > Finish > Download > Settings > Block",
+      "group": "plan",
+      "Flash": {
+        "answer": "Print > Finish",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Print > Finish",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Unblock / Search / Reply / Archive / Stop. Return labels in forward order with > separators.",
+      "expected": "Stop > Archive > Reply > Search > Unblock",
+      "group": "plan",
+      "Flash": {
+        "answer": "Search > Search > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Unblock > Un",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Unblock / Search / Reply / Archive / Stop. Output the forward path separated by >.",
+      "expected": "Stop > Archive > Reply > Search > Unblock",
+      "group": "plan",
+      "Flash": {
+        "answer": "Search",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Search",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Reply / Paste / Forward / Create. Return labels in forward order with > separators.",
+      "expected": "Create > Forward > Paste > Reply",
+      "group": "plan",
+      "Flash": {
+        "answer": "Create > Reply > Reply > Reply > Reply > Reply > Reply > Reply > Reply > Reply > Reply >",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Create > Create > Reply",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Reply / Paste / Forward / Create. Output the forward path separated by >.",
+      "expected": "Create > Forward > Paste > Reply",
+      "group": "plan",
+      "Flash": {
+        "answer": "Create",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Create > Create > Create > Create > Create > Create > Create > Create > Create > Create > Create > Create > Create > Create > Create > Create >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Reset / Save / Restart / Archive / Finish. Return labels in forward order with > separators.",
+      "expected": "Finish > Archive > Restart > Save > Reset",
+      "group": "plan",
+      "Flash": {
+        "answer": "Save > Reset",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Save > Reset",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Reset / Save / Restart / Archive / Finish. Output the forward path separated by >.",
+      "expected": "Finish > Archive > Restart > Save > Reset",
+      "group": "plan",
+      "Flash": {
+        "answer": "Save",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Save",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Resume / Unmute / Rename / Skip. Return labels in forward order with > separators.",
+      "expected": "Skip > Rename > Unmute > Resume",
+      "group": "plan",
+      "Flash": {
+        "answer": "Skip > Resume",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Skip > Resume > Resume > Resume > Resume > Resume > Resume > Resume > Resume > Resume > Resume >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Resume / Unmute / Rename / Skip. Output the forward path separated by >.",
+      "expected": "Skip > Rename > Unmute > Resume",
+      "group": "plan",
+      "Flash": {
+        "answer": "Resume",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Resume",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Edit / Open / Settings. Return labels in forward order with > separators.",
+      "expected": "Settings > Open > Edit",
+      "group": "plan",
+      "Flash": {
+        "answer": "Open > Settings > Edit",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Open > Settings > Edit",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Edit / Open / Settings. Output the forward path separated by >.",
+      "expected": "Settings > Open > Edit",
+      "group": "plan",
+      "Flash": {
+        "answer": "Open",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Open",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Search / Print / Restart / Connect. Return labels in forward order with > separators.",
+      "expected": "Connect > Restart > Print > Search",
+      "group": "plan",
+      "Flash": {
+        "answer": "Connect > Print > Search",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Connect > Print > Search",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Search / Print / Restart / Connect. Output the forward path separated by >.",
+      "expected": "Connect > Restart > Print > Search",
+      "group": "plan",
+      "Flash": {
+        "answer": "Print",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Download > Restart > Connect",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Settings / Pause / Copy / Paste. Return labels in forward order with > separators.",
+      "expected": "Paste > Copy > Pause > Settings",
+      "group": "plan",
+      "Flash": {
+        "answer": "Pause > Paste > Pause > Paste > Pause > Paste > Pause > Paste > Pause > Paste > Pause > Paste > Pause",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Pause > Paste > Settings",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Settings / Pause / Copy / Paste. Output the forward path separated by >.",
+      "expected": "Paste > Copy > Pause > Settings",
+      "group": "plan",
+      "Flash": {
+        "answer": "Pause",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Pause",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Archive / Unblock / Rename. Return labels in forward order with > separators.",
+      "expected": "Rename > Unblock > Archive",
+      "group": "plan",
+      "Flash": {
+        "answer": "Notre >Retail > Archive",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Notre > Archive",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Archive / Unblock / Rename. Output the forward path separated by >.",
+      "expected": "Rename > Unblock > Archive",
+      "group": "plan",
+      "Flash": {
+        "answer": "Retame > Rename > Rename > Rename > Rename > Rename > Rename > Rename > Rename > Rename > Rename",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Retame > Rename > Rename > Rename > Rename > Rename > Rename > Rename > Rename > Rename > Rename",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_seen",
+      "prompt": "Android path in reverse: Unmute / Delete / Cancel / Settings / Rename. Return labels in forward order with > separators.",
+      "expected": "Rename > Settings > Cancel > Delete > Unmute",
+      "group": "plan",
+      "Flash": {
+        "answer": "Delete > Cancel > Settings > Unmute",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Delete > Cancel > Unmute",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_reworded",
+      "prompt": "Android navigation list in reverse order: Unmute / Delete / Cancel / Settings / Rename. Output the forward path separated by >.",
+      "expected": "Rename > Settings > Cancel > Delete > Unmute",
+      "group": "plan",
+      "Flash": {
+        "answer": "Delete",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Delete",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Block / Camera / Privacy / Settings. Return labels in forward order with > separators.",
+      "expected": "Settings > Privacy > Camera > Block",
+      "group": "plan",
+      "Flash": {
+        "answer": "Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Save / Picnic / June / Journal. Return labels in forward order with > separators.",
+      "expected": "Journal > June > Picnic > Save",
+      "group": "plan",
+      "Flash": {
+        "answer": "June > Journal > Save",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "June > Journal > Save",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Apply / Rotate / Forest / Gallery. Return labels in forward order with > separators.",
+      "expected": "Gallery > Forest > Rotate > Apply",
+      "group": "plan",
+      "Flash": {
+        "answer": "Ref > Rotate > Rotate > Rotate > Rotate > Rotate > Rotate > Rotate > Rotate > Rotate > Rotate >",
+        "correct": false,
+        "cap": true
+      },
+      "Pro": {
+        "answer": "Ref > Rotate > Remove > Remove > Remove > Remove > Remove > Remove > Remove > Remove > Remove > Remove > Remove > Remove > Remove > Remove",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Start / Timer / Clock. Return labels in forward order with > separators.",
+      "expected": "Clock > Timer > Start",
+      "group": "plan",
+      "Flash": {
+        "answer": "Clock > Timer > Start",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Clock > Timer > Start",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Go / Walk / Lyon / Maps. Return labels in forward order with > separators.",
+      "expected": "Maps > Lyon > Walk > Go",
+      "group": "plan",
+      "Flash": {
+        "answer": "Lake > Go",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Late > Go",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Forward / Trip / Sent / Mail. Return labels in forward order with > separators.",
+      "expected": "Mail > Sent > Trip > Forward",
+      "group": "plan",
+      "Flash": {
+        "answer": "Ref > Trip > Forward",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Ref > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip > Trip >",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Move / Rain / Audio / Storage. Return labels in forward order with > separators.",
+      "expected": "Storage > Audio > Rain > Move",
+      "group": "plan",
+      "Flash": {
+        "answer": "Disclaimer",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer > Disclaimer",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "path_new_labels",
+      "prompt": "Android path in reverse: Message / Lara / People. Return labels in forward order with > separators.",
+      "expected": "People > Lara > Message",
+      "group": "plan",
+      "Flash": {
+        "answer": "Lara",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Lara > People > People > People > People > People > People > People > People > People > People > People > People > People > People > People",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Sam is older than Joy. Joy is older than Felix. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Felix",
+      "group": "logic",
+      "Flash": {
+        "answer": "Felix",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Felix",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Sam is older than Joy. Joy is older than Felix. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Sam",
+      "group": "logic",
+      "Flash": {
+        "answer": "Felix",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Felix",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Sean is older than Jude. Jude is older than Tori. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Tori",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tori",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tara",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Sean is older than Jude. Jude is older than Tori. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Sean",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tori",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tara",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Hari is older than Drew. Drew is older than Sean. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Sean",
+      "group": "logic",
+      "Flash": {
+        "answer": "Jay",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Taylor",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Hari is older than Drew. Drew is older than Sean. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Hari",
+      "group": "logic",
+      "Flash": {
+        "answer": "Jay",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Lis",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Kira is older than Aron. Aron is older than Lois. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Lois",
+      "group": "logic",
+      "Flash": {
+        "answer": "Lois",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Lois",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Kira is older than Aron. Aron is older than Lois. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Kira",
+      "group": "logic",
+      "Flash": {
+        "answer": "Lois",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Lois",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Tara is older than Aron. Aron is older than Vera. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Vera",
+      "group": "logic",
+      "Flash": {
+        "answer": "Cap",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Cani",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Tara is older than Aron. Aron is older than Vera. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Tara",
+      "group": "logic",
+      "Flash": {
+        "answer": "Cap",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Cani",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Rob is older than Nina. Nina is older than Mia. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Mia",
+      "group": "logic",
+      "Flash": {
+        "answer": "Mia",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Mia",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Rob is older than Nina. Nina is older than Mia. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Rob",
+      "group": "logic",
+      "Flash": {
+        "answer": "Mia",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Mia",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Hari is older than Rory. Rory is older than Sam. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Sam",
+      "group": "logic",
+      "Flash": {
+        "answer": "Sam",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Sam",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Hari is older than Rory. Rory is older than Sam. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Hari",
+      "group": "logic",
+      "Flash": {
+        "answer": "Sam",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Sam",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Jack is older than Ava. Ava is older than Hari. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Hari",
+      "group": "logic",
+      "Flash": {
+        "answer": "Hari",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Hari",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Jack is older than Ava. Ava is older than Hari. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Jack",
+      "group": "logic",
+      "Flash": {
+        "answer": "Hari",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Hari",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Laya is older than Cato. Cato is older than Jack. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Jack",
+      "group": "logic",
+      "Flash": {
+        "answer": "Jack",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Jack",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Laya is older than Cato. Cato is older than Jack. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Laya",
+      "group": "logic",
+      "Flash": {
+        "answer": "Jack",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Jack",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Jack is older than Nola. Nola is older than Fred. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Fred",
+      "group": "logic",
+      "Flash": {
+        "answer": "Fred",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Fred",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Jack is older than Nola. Nola is older than Fred. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Jack",
+      "group": "logic",
+      "Flash": {
+        "answer": "Fred",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Fred",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Lois is older than Rosa. Rosa is older than Rory. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Rory",
+      "group": "logic",
+      "Flash": {
+        "answer": "Rory",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Rory",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Lois is older than Rosa. Rosa is older than Rory. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Lois",
+      "group": "logic",
+      "Flash": {
+        "answer": "Rory",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Rory",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Rob is older than Ronan. Ronan is older than Mila. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Mila",
+      "group": "logic",
+      "Flash": {
+        "answer": "Mila",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Mila",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Rob is older than Ronan. Ronan is older than Mila. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Rob",
+      "group": "logic",
+      "Flash": {
+        "answer": "Mila",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Mila",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Drew is older than Tom. Tom is older than Eno. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Eno",
+      "group": "logic",
+      "Flash": {
+        "answer": "Nap",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Nap",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Drew is older than Tom. Tom is older than Eno. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Drew",
+      "group": "logic",
+      "Flash": {
+        "answer": "Nap",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Nap",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Sean is older than Mia. Mia is older than Drew. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Drew",
+      "group": "logic",
+      "Flash": {
+        "answer": "Taylor",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Larry",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Sean is older than Mia. Mia is older than Drew. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Sean",
+      "group": "logic",
+      "Flash": {
+        "answer": "Lock",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Liver",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Mila is older than Tala. Tala is older than Lara. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Lara",
+      "group": "logic",
+      "Flash": {
+        "answer": "Lara",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Lara",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Mila is older than Tala. Tala is older than Lara. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Mila",
+      "group": "logic",
+      "Flash": {
+        "answer": "Lara",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Lara",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Sean is older than Mila. Mila is older than Luke. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Luke",
+      "group": "logic",
+      "Flash": {
+        "answer": "Luke",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Luke",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Sean is older than Mila. Mila is older than Luke. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Sean",
+      "group": "logic",
+      "Flash": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Suzi is older than Pat. Pat is older than Lucy. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Lucy",
+      "group": "logic",
+      "Flash": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Suzi is older than Pat. Pat is older than Lucy. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Suzi",
+      "group": "logic",
+      "Flash": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Lois is older than Tala. Tala is older than Tara. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Tara",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tara",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tara",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Lois is older than Tala. Tala is older than Tara. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Lois",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tara",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tara",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Rory is older than Ava. Ava is older than Tom. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Tom",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tom",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tom",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Rory is older than Ava. Ava is older than Tom. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Rory",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tom",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tom",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Sean is older than Tara. Tara is older than Luke. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Luke",
+      "group": "logic",
+      "Flash": {
+        "answer": "Luke",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Luke",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Sean is older than Tara. Tara is older than Luke. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Sean",
+      "group": "logic",
+      "Flash": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Luke",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Niko is older than Sean. Sean is older than Kira. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Kira",
+      "group": "logic",
+      "Flash": {
+        "answer": "Niko",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Kira",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Niko is older than Sean. Sean is older than Kira. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Niko",
+      "group": "logic",
+      "Flash": {
+        "answer": "Niko",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Kira",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Lara is older than Tala. Tala is older than Fred. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Fred",
+      "group": "logic",
+      "Flash": {
+        "answer": "Fred",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Fred",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Lara is older than Tala. Tala is older than Fred. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Lara",
+      "group": "logic",
+      "Flash": {
+        "answer": "Fred",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Fred",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Liam is older than Will. Will is older than Tom. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Tom",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tom",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tom",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Liam is older than Will. Will is older than Tom. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Liam",
+      "group": "logic",
+      "Flash": {
+        "answer": "Tom",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Tom",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_seen",
+      "prompt": "Felix is older than Nina. Nina is older than Gabe. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Gabe",
+      "group": "logic",
+      "Flash": {
+        "answer": "Gabe",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Gabe",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "age_flip",
+      "prompt": "Felix is older than Nina. Nina is older than Gabe. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Felix",
+      "group": "logic",
+      "Flash": {
+        "answer": "Gabe",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Gabe",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 26 * 33?\nAnswer only, no explanation.",
+      "expected": "858",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "26",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "Compute 28 * 22.\nAnswer only, no explanation.",
+      "expected": "616",
+      "group": "logic",
+      "Flash": {
+        "answer": "28",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "28",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "Compute 17 - 43.\nAnswer only, no explanation.",
+      "expected": "-26",
+      "group": "logic",
+      "Flash": {
+        "answer": "-17",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-17",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(32 + 14)\nAnswer only, no explanation.",
+      "expected": "46",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 10 * 19?\nAnswer only, no explanation.",
+      "expected": "190",
+      "group": "logic",
+      "Flash": {
+        "answer": "-1",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 27 - 30?\nAnswer only, no explanation.",
+      "expected": "-3",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 15 - 36?\nAnswer only, no explanation.",
+      "expected": "-21",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-18",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 11 + 5?\nAnswer only, no explanation.",
+      "expected": "16",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "Compute 33 - 15.\nAnswer only, no explanation.",
+      "expected": "18",
+      "group": "logic",
+      "Flash": {
+        "answer": "-17",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-17",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "Compute 3 + 21.\nAnswer only, no explanation.",
+      "expected": "24",
+      "group": "logic",
+      "Flash": {
+        "answer": "21",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "21",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(14 - 42)\nAnswer only, no explanation.",
+      "expected": "-28",
+      "group": "logic",
+      "Flash": {
+        "answer": "-16",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-4",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(47 * 4)\nAnswer only, no explanation.",
+      "expected": "188",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "47",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(4 * 38)\nAnswer only, no explanation.",
+      "expected": "152",
+      "group": "logic",
+      "Flash": {
+        "answer": "38",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "38",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(26 * 30)\nAnswer only, no explanation.",
+      "expected": "780",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(24 + 44)\nAnswer only, no explanation.",
+      "expected": "68",
+      "group": "logic",
+      "Flash": {
+        "answer": "44",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "44",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 48 * 39?\nAnswer only, no explanation.",
+      "expected": "1872",
+      "group": "logic",
+      "Flash": {
+        "answer": "39",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "39",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "Compute 7 - 46.\nAnswer only, no explanation.",
+      "expected": "-39",
+      "group": "logic",
+      "Flash": {
+        "answer": "-1",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-4",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 17 + 23?\nAnswer only, no explanation.",
+      "expected": "40",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "17",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 38 * 9?\nAnswer only, no explanation.",
+      "expected": "342",
+      "group": "logic",
+      "Flash": {
+        "answer": "38",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "38",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 28 + 3?\nAnswer only, no explanation.",
+      "expected": "31",
+      "group": "logic",
+      "Flash": {
+        "answer": "28",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "28",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 45 * 44?\nAnswer only, no explanation.",
+      "expected": "1980",
+      "group": "logic",
+      "Flash": {
+        "answer": "45",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "45",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(36 + 47)\nAnswer only, no explanation.",
+      "expected": "83",
+      "group": "logic",
+      "Flash": {
+        "answer": "47",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "47",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What does this Python code print?\nprint(36 + 15)\nAnswer only, no explanation.",
+      "expected": "51",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "calc_seen",
+      "prompt": "What is 2 + 15?\nAnswer only, no explanation.",
+      "expected": "17",
+      "group": "logic",
+      "Flash": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "-2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Kira packs 28 cases of 31 items. Give the multiplication and total.",
+      "expected": "28 * 31 = 868",
+      "group": "logic",
+      "Flash": {
+        "answer": "28 * 31 = 31",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "28 * 31 = 31",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Ava packs 36 cases of 33 items. Give the multiplication and total.",
+      "expected": "36 * 33 = 1188",
+      "group": "logic",
+      "Flash": {
+        "answer": "36 * 33 = 33",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "36 * 33 = 33",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Pat packs 16 cases of 35 items. Give the multiplication and total.",
+      "expected": "16 * 35 = 560",
+      "group": "logic",
+      "Flash": {
+        "answer": "16 * 35 = 0",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "16 * 35 = 0",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Drew packs 19 cases of 2 items. Give the multiplication and total.",
+      "expected": "19 * 2 = 38",
+      "group": "logic",
+      "Flash": {
+        "answer": "19 * 2 = 2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "19 * 2 = 2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Sam packs 12 cases of 6 items. Give the multiplication and total.",
+      "expected": "12 * 6 = 72",
+      "group": "logic",
+      "Flash": {
+        "answer": "12 * 6 = 6",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "12 * 6 = 6 = 6",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Mila packs 31 cases of 11 items. Give the multiplication and total.",
+      "expected": "31 * 11 = 341",
+      "group": "logic",
+      "Flash": {
+        "answer": "31 * 11 = 11",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "31 * 11 = 11 = 11",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Priya packs 32 cases of 46 items. Give the multiplication and total.",
+      "expected": "32 * 46 = 1472",
+      "group": "logic",
+      "Flash": {
+        "answer": "32 * 46 = 116",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "32 * 46 = 46",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Joy packs 15 cases of 17 items. Give the multiplication and total.",
+      "expected": "15 * 17 = 255",
+      "group": "logic",
+      "Flash": {
+        "answer": "15 * 17 = 17",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "15 * 17 = 17",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Jack packs 12 cases of 6 items. Give the multiplication and total.",
+      "expected": "12 * 6 = 72",
+      "group": "logic",
+      "Flash": {
+        "answer": "12 * 6 = 6",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "12 * 6 = 6 = 6 = 6 = 6 = 6 = 6 = 6 = 6 = 6 =",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Nina packs 47 cases of 48 items. Give the multiplication and total.",
+      "expected": "47 * 48 = 2256",
+      "group": "logic",
+      "Flash": {
+        "answer": "47 * 48 = 48",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "47 * 48 = 48",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Jude packs 21 cases of 14 items. Give the multiplication and total.",
+      "expected": "21 * 14 = 294",
+      "group": "logic",
+      "Flash": {
+        "answer": "21 * 14 = 21",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "21 * 14 = 21",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Cato packs 35 cases of 50 items. Give the multiplication and total.",
+      "expected": "35 * 50 = 1750",
+      "group": "logic",
+      "Flash": {
+        "answer": "35 * 50 = 100",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "35 * 50 = 100 = 100 = 100",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Sandy packs 16 cases of 28 items. Give the multiplication and total.",
+      "expected": "16 * 28 = 448",
+      "group": "logic",
+      "Flash": {
+        "answer": "16 * 28 = 0",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "16 * 28 = 0",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Tori packs 4 cases of 17 items. Give the multiplication and total.",
+      "expected": "4 * 17 = 68",
+      "group": "logic",
+      "Flash": {
+        "answer": "4 * 17 = 17",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "4 * 17 = 17",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Sam packs 46 cases of 10 items. Give the multiplication and total.",
+      "expected": "46 * 10 = 460",
+      "group": "logic",
+      "Flash": {
+        "answer": "46 * 10 = 10 = 10",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "46 * 10 = 10",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Sam packs 40 cases of 43 items. Give the multiplication and total.",
+      "expected": "40 * 43 = 1720",
+      "group": "logic",
+      "Flash": {
+        "answer": "40 * 43 = 0",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "40 * 43 = 0",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Ronan packs 48 cases of 12 items. Give the multiplication and total.",
+      "expected": "48 * 12 = 576",
+      "group": "logic",
+      "Flash": {
+        "answer": "48 * 12 = 12",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "48 * 12 = 12 = 12 = 12",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Rory packs 26 cases of 18 items. Give the multiplication and total.",
+      "expected": "26 * 18 = 468",
+      "group": "logic",
+      "Flash": {
+        "answer": "26 * 18 = 18",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "26 * 18 = 18",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Tala packs 15 cases of 2 items. Give the multiplication and total.",
+      "expected": "15 * 2 = 30",
+      "group": "logic",
+      "Flash": {
+        "answer": "15 * 2 = 2",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "15 * 2 = 2",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Laya packs 9 cases of 3 items. Give the multiplication and total.",
+      "expected": "9 * 3 = 27",
+      "group": "logic",
+      "Flash": {
+        "answer": "9 * 3 = 3",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "9 * 3 = 3 = 3 = 3 = 3 = 3 = 3 = 3 = 3 = 3 =",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Lois packs 22 cases of 11 items. Give the multiplication and total.",
+      "expected": "22 * 11 = 242",
+      "group": "logic",
+      "Flash": {
+        "answer": "22 * 11 = 11",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "22 * 11 = 11 = 11 = 11",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Rob packs 21 cases of 43 items. Give the multiplication and total.",
+      "expected": "21 * 43 = 903",
+      "group": "logic",
+      "Flash": {
+        "answer": "21 * 43 = 41",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "21 * 43 = 0",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Priya packs 44 cases of 16 items. Give the multiplication and total.",
+      "expected": "44 * 16 = 704",
+      "group": "logic",
+      "Flash": {
+        "answer": "44 * 16 = 16 = 16 = 16",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "44 * 16 = 16 = 16 = 16 = 16 = 16 = 16 = 16 = 16 = 16 =",
+        "correct": false,
+        "cap": true
+      }
+    },
+    {
+      "kind": "worked_seen",
+      "prompt": "Priya packs 7 cases of 43 items. Give the multiplication and total.",
+      "expected": "7 * 43 = 301",
+      "group": "logic",
+      "Flash": {
+        "answer": "7 * 43 = 0",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "7 * 43 = 0",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Rosa found a pen and Lars found a peach. What did Rosa find?\nAnswer only, no explanation.",
+      "expected": "pen",
+      "group": "logic",
+      "Flash": {
+        "answer": "pen",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "pen",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Felix found a pen and Sean found a bag. Who found the bag?\nAnswer only, no explanation.",
+      "expected": "Sean",
+      "group": "logic",
+      "Flash": {
+        "answer": "Sean",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Sean",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Vera found a coin and Elio found a scarf. What did Vera find?\nAnswer only, no explanation.",
+      "expected": "coin",
+      "group": "logic",
+      "Flash": {
+        "answer": "coin",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "coin",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Rory found a watch and Laya found a plum. What did Rory find?\nAnswer only, no explanation.",
+      "expected": "watch",
+      "group": "logic",
+      "Flash": {
+        "answer": "watch",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "watch",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Sandy found a flute and Nola found a shirt. What did Sandy find?\nAnswer only, no explanation.",
+      "expected": "flute",
+      "group": "logic",
+      "Flash": {
+        "answer": "safe",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "flute",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Tala found a drum and Ronan found a shoe. What did Tala find?\nAnswer only, no explanation.",
+      "expected": "drum",
+      "group": "logic",
+      "Flash": {
+        "answer": "drum",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "drum",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Ronan found a kite and Joy found a ring. Who found the ring?\nAnswer only, no explanation.",
+      "expected": "Joy",
+      "group": "logic",
+      "Flash": {
+        "answer": "Joy",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Joy",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Ava found a scarf and Henry found a lamp. Who found the lamp?\nAnswer only, no explanation.",
+      "expected": "Henry",
+      "group": "logic",
+      "Flash": {
+        "answer": "Henry",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Henry",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Lois found a pen and Ronan found a key. What did Lois find?\nAnswer only, no explanation.",
+      "expected": "pen",
+      "group": "logic",
+      "Flash": {
+        "answer": "pen",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "pen",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Drew found a peach and Felix found a shell. Who found the shell?\nAnswer only, no explanation.",
+      "expected": "Felix",
+      "group": "logic",
+      "Flash": {
+        "answer": "Felix",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Felix",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Lois found a hat and Sandy found a stone. Who found the stone?\nAnswer only, no explanation.",
+      "expected": "Sandy",
+      "group": "logic",
+      "Flash": {
+        "answer": "Sandy",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Sandy",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Rory found a fern and Niko found a glove. Who found the glove?\nAnswer only, no explanation.",
+      "expected": "Niko",
+      "group": "logic",
+      "Flash": {
+        "answer": "Niko",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Niko",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Luke found a peach and Aron found a kite. Who found the kite?\nAnswer only, no explanation.",
+      "expected": "Aron",
+      "group": "logic",
+      "Flash": {
+        "answer": "Sue",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Say",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Pat found a key and Isabel found a stone. What did Pat find?\nAnswer only, no explanation.",
+      "expected": "key",
+      "group": "logic",
+      "Flash": {
+        "answer": "stone",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "stone",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Rory found a shell and Sandy found a lamp. What did Rory find?\nAnswer only, no explanation.",
+      "expected": "shell",
+      "group": "logic",
+      "Flash": {
+        "answer": "shell",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "shell",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Liam found a book and Jack found a glove. What did Liam find?\nAnswer only, no explanation.",
+      "expected": "book",
+      "group": "logic",
+      "Flash": {
+        "answer": "book",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "book",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Jude found a kite and Hari found a key. What did Jude find?\nAnswer only, no explanation.",
+      "expected": "kite",
+      "group": "logic",
+      "Flash": {
+        "answer": "kite",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "kite",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Drew found a stone and Nina found a lamp. What did Drew find?\nAnswer only, no explanation.",
+      "expected": "stone",
+      "group": "logic",
+      "Flash": {
+        "answer": "stone",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "stone",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Henry found a scarf and Rob found a plum. What did Henry find?\nAnswer only, no explanation.",
+      "expected": "scarf",
+      "group": "logic",
+      "Flash": {
+        "answer": "beast",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "beast",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Kira found a plum and Nina found a brush. What did Kira find?\nAnswer only, no explanation.",
+      "expected": "plum",
+      "group": "logic",
+      "Flash": {
+        "answer": "brush",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "brush",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Cato found a watch and Jack found a key. Who found the key?\nAnswer only, no explanation.",
+      "expected": "Jack",
+      "group": "logic",
+      "Flash": {
+        "answer": "Jack",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Jack",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Tara found a shirt and Sean found a torch. Who found the torch?\nAnswer only, no explanation.",
+      "expected": "Sean",
+      "group": "logic",
+      "Flash": {
+        "answer": "Sue",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Diana",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Lara found a fern and Drew found a plum. Who found the plum?\nAnswer only, no explanation.",
+      "expected": "Drew",
+      "group": "logic",
+      "Flash": {
+        "answer": "Lara",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "Lara",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "extract_seen",
+      "prompt": "Felix found a map and Kira found a glove. What did Felix find?\nAnswer only, no explanation.",
+      "expected": "map",
+      "group": "logic",
+      "Flash": {
+        "answer": "kira",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "click",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Aki is a zib. Does Aki sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Aki is a zib. Does Aki fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Ren is a zib. Does Ren sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Ren is a zib. Does Ren fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Ula is a zib. Does Ula sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Ula is a zib. Does Ula fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Mira is a zib. Does Mira sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Mira is a zib. Does Mira fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Nia is a zib. Does Nia sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Nia is a zib. Does Nia fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Kian is a zib. Does Kian sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Kian is a zib. Does Kian fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Luca is a zib. Does Luca sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Luca is a zib. Does Luca fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Yen is a zib. Does Yen sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Yen is a zib. Does Yen fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Ona is a zib. Does Ona sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Ona is a zib. Does Ona fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Leo is a zib. Does Leo sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Leo is a zib. Does Leo fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Bela is a zib. Does Bela sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Bela is a zib. Does Bela fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Anu is a zib. Does Anu sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": true,
+        "cap": false
+      }
+    },
+    {
+      "kind": "paired",
+      "prompt": "All zibs sing. Anu is a zib. Does Anu fail to sing? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no",
+      "group": "logic",
+      "Flash": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      },
+      "Pro": {
+        "answer": "yes",
+        "correct": false,
+        "cap": false
+      }
+    }
+  ]
+}
