@@ -1,0 +1,14 @@
+H Flash Counter({'{"': 9, '\t': 5, '":': 2}) mean stop 6.601141103601549e-05 mean JSON 0.0428652698174119
+empty [(1, '\t<|im_end|>', [707, 7]), (2, '\t<|im_end|>', [707, 7]), (3, '\t<|im_end|>', [707, 7]), (4, '\t<|im_end|>', [707, 7]), (12, '\t<|im_end|>', [707, 7])]
+fp32 Counter({'{"': 9, '\t': 5, '":': 2})
+forced 1
+H Pro Counter({'{"': 11, '\t': 4, '":': 1}) mean stop 0.00011586763457671623 mean JSON 0.06653966754674911
+empty [(1, '\t<|im_end|>', [707, 7]), (2, '\t<|im_end|>', [707, 7]), (3, '\t<|im_end|>', [707, 7]), (12, '\t<|im_end|>', [707, 7])]
+fp32 Counter({'{"': 12, '\t': 3, '":': 1})
+forced 0
+H300 Flash Counter({'action': 6, '\t': 3, 'open': 2, 'S': 2, 'option': 1, 'Select': 1, '{': 1}) mean stop 0.0001196768905629142 mean JSON 0.0015009818635007832
+H300 Pro Counter({'\t': 6, 'action': 4, '_{': 2, '{': 2, 'open': 1, 'Top': 1}) mean stop 0.00017434010169381509 mean JSON 0.0020260680284991395
+G Flash Counter({'{"': 16}) mean stop 7.965906524987076e-05 mean JSON 0.618325287476182
+G Pro Counter({'{"': 16}) mean stop 6.494892022601562e-05 mean JSON 0.717633280903101
+E Flash Counter({'{"': 16}) mean stop 2.2794383994551026e-05 mean JSON 0.8719959445297718
+E Pro Counter({'{"': 16}) mean stop 1.7296088458351733e-05 mean JSON 0.8922825828194618

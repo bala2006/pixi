@@ -1,0 +1,49 @@
+preflight {'memory.free': 4909.0, 'memory.used': 1013.0, 'utilization.gpu': 0.0, 'clocks.sm': 210.0, 'power.draw': 1.49, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 10.839447021484375, 'wall': 1797763858.8919914} []
+padding check False -4.76837158203125e-07 -2.2351741790771484e-08
+padding check True 2.384185791015625e-07 -1.4901161193847656e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+Traceback (most recent call last):
+  File "<work>\graph_check.py", line 21, in <module>
+    gp=FixedPass(m,call,sample,scale)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\fixed_pass.py", line 19, in __init__
+    with torch.cuda.graph(self.graph,stream=stream):body()
+                                                    ^^^^^^
+  File "<work>\fixed_pass.py", line 11, in body
+    self.loss=self.call(*self.inputs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\graph_check.py", line 17, in call
+    with torch.autocast('cuda'):return m(ids,batch=dict(valid=valid,index=ix,targets=y,weights=w),mode='masked')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\cuda\Lib\site-packages\torch\nn\modules\module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\cuda\Lib\site-packages\torch\nn\modules\module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\dsrc\pixel2\training\objectives.py", line 39, in forward
+    f,af=self.supervised(ids,batch,False);p,ap=self.supervised(ids,batch,True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\dsrc\pixel2\training\lab_candidates.py", line 34, in supervised
+    return chunked_ce(h,batch["targets"],batch["weights"],self.up.weight,self.emb.weight),aux/len(self.blocks)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 34, in kd
+  File "<string>", line 34, in <genexpr>
+  File "<work>\cuda\Lib\site-packages\torch\_compile.py", line 53, in inner
+    return disable_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\cuda\Lib\site-packages\torch\_dynamo\eval_frame.py", line 929, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "<work>\cuda\Lib\site-packages\torch\utils\checkpoint.py", line 494, in checkpoint
+    next(gen)
+  File "<work>\cuda\Lib\site-packages\torch\utils\checkpoint.py", line 1521, in _checkpoint_without_reentrant_generator
+    fwd_devices, fwd_device_states = get_device_states(*args)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\cuda\Lib\site-packages\torch\utils\checkpoint.py", line 179, in get_device_states
+    fwd_device_states.append(device_module.get_rng_state())
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\cuda\Lib\site-packages\torch\cuda\random.py", line 43, in get_rng_state
+    return default_generator.get_state()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Cannot call CUDAGeneratorImpl::current_seed during CUDA graph capture. If you need this call to be captured, please file an issue. Current cudaStreamCaptureStatus: cudaStreamCaptureStatusActive

@@ -1,0 +1,12 @@
+preflight {'memory.free': 5726.0, 'memory.used': 196.0, 'utilization.gpu': 0.0, 'clocks.sm': 210.0, 'power.draw': 1.37, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 10.626693725585938, 'wall': 1797763992.7157366} []
+padding check False -4.76837158203125e-07 -2.2351741790771484e-08
+padding check True 2.384185791015625e-07 -1.4901161193847656e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+pass 1 28.35115930000393
+pass 2 8.250114899998152
+pass 3 5.279523599998356
+pass 4 6.470587399991928
+pass 5 5.0672082999954
+pass 6 4.9888964999991
+pass 7 5.012393900000461
+stable [5.0672082999954, 4.9888964999991, 5.012393900000461]

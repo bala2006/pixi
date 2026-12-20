@@ -1,0 +1,44 @@
+gradient discrepancy 1.3969838619232178e-09 finite True
+False 24
+gradient discrepancy 9.313225746154785e-10 finite True
+False 68
+gradient discrepancy 1.2223608791828156e-09 finite True
+False 160
+gradient discrepancy 3.725290298461914e-09 finite True
+False 222
+gradient discrepancy 5.005858838558197e-09 finite True
+False 280
+gradient discrepancy 1.862645149230957e-09 finite True
+False 304
+gradient discrepancy 1.5425030142068863e-09 finite True
+False 385
+gradient discrepancy 1.862645149230957e-09 finite True
+False 429
+gradient discrepancy 1.2223608791828156e-09 finite True
+False 510
+gradient discrepancy 1.280568540096283e-09 finite True
+False 522
+gradient discrepancy 2.561137080192566e-09 finite True
+True 24
+gradient discrepancy 1.0113581083714962e-09 finite True
+True 68
+gradient discrepancy 2.473825588822365e-09 finite True
+True 160
+gradient discrepancy 3.725290298461914e-09 finite True
+True 222
+gradient discrepancy 3.725290298461914e-09 finite True
+True 280
+gradient discrepancy 7.450580596923828e-09 finite True
+True 304
+gradient discrepancy 3.725290298461914e-09 finite True
+True 385
+gradient discrepancy 1.0913936421275139e-09 finite True
+True 429
+gradient discrepancy 3.725290298461914e-09 finite True
+True 510
+gradient discrepancy 1.280568540096283e-09 finite True
+True 522
+uniform {'loss': 1.345652735233307, 'logit_grad_norm': 0.06884681079536677, 'margin_delta': -162.56667938232422}
+newline_only {'loss': 1.525173482298851, 'logit_grad_norm': 0.08487807996571065, 'margin_delta': -170.84191837310792}
+bonus_only {'loss': 1.4203784942626954, 'logit_grad_norm': 0.07951618004590273, 'margin_delta': -162.5813316345215}
+H {'loss': 1.5896733909845353, 'logit_grad_norm': 0.09598506428301334, 'margin_delta': -170.85704860687255}

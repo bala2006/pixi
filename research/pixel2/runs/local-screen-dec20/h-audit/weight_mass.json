@@ -1,0 +1,47 @@
+{
+  "uniform": {
+    "action_opening": 0.50224,
+    "actions": 10.24123,
+    "opening": 17.43385,
+    "stop": 17.43385,
+    "newline": 17.43385,
+    "tab": 0.00901,
+    "lesson_opening": 6.74717
+  },
+  "newline_only": {
+    "action_opening": 0.52903,
+    "actions": 10.24123,
+    "opening": 23.55186,
+    "stop": 23.55186,
+    "newline": 0.0,
+    "tab": 0.00914,
+    "lesson_opening": 9.33696
+  },
+  "bonus_only": {
+    "action_opening": 0.50224,
+    "actions": 10.24123,
+    "opening": 21.30323,
+    "stop": 15.99496,
+    "newline": 15.99496,
+    "tab": 0.00901,
+    "lesson_opening": 10.61654
+  },
+  "H": {
+    "action_opening": 0.52903,
+    "actions": 10.24123,
+    "opening": 27.63565,
+    "stop": 20.92528,
+    "newline": 0.0,
+    "tab": 0.00914,
+    "lesson_opening": 13.42075
+  },
+  "original_E_slots": {
+    "action_opening": 0.50224,
+    "actions": 10.24123,
+    "opening": 17.94653,
+    "stop": 17.94653,
+    "newline": 17.94653,
+    "tab": 0.00901,
+    "lesson_opening": 4.16847
+  }
+}

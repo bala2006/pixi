@@ -1,0 +1,273 @@
+{
+  "checks": [
+    {
+      "update": 20,
+      "padded": 4.9876580238342285,
+      "captured": 4.9876580238342285,
+      "relative_error": 0.0,
+      "original": 4.98765754699707,
+      "unpadded_relative_error": 0.0005241034372689856
+    },
+    {
+      "update": 120,
+      "padded": 5.224839210510254,
+      "captured": 5.224839210510254,
+      "relative_error": 0.0,
+      "original": 5.223333835601807,
+      "unpadded_relative_error": 0.005097092562650064
+    }
+  ],
+  "times": [
+    {
+      "mode": "eager",
+      "seconds": 2.4806291999993846
+    },
+    {
+      "mode": "graph",
+      "seconds": 1.1693211999991036
+    },
+    {
+      "mode": "graph",
+      "seconds": 0.987654399999883
+    },
+    {
+      "mode": "eager",
+      "seconds": 1.087570899999264
+    },
+    {
+      "mode": "eager",
+      "seconds": 1.2110862000008638
+    },
+    {
+      "mode": "graph",
+      "seconds": 1.1696360999994795
+    },
+    {
+      "mode": "graph",
+      "seconds": 1.0022396999993362
+    },
+    {
+      "mode": "eager",
+      "seconds": 1.1080905999988317
+    }
+  ],
+  "telemetry": [
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 61.0,
+      "clocks.sm": 780.0,
+      "power.draw": 12.73,
+      "temperature.gpu": 52.0,
+      "ac": 1,
+      "ram_gib": 6.323143005371094,
+      "wall": 1797763955.4189699,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 90.0,
+      "clocks.sm": 810.0,
+      "power.draw": 16.66,
+      "temperature.gpu": 53.0,
+      "ac": 1,
+      "ram_gib": 6.264591217041016,
+      "wall": 1797763955.999553,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 90.0,
+      "clocks.sm": 780.0,
+      "power.draw": 16.26,
+      "temperature.gpu": 52.0,
+      "ac": 1,
+      "ram_gib": 6.256259918212891,
+      "wall": 1797763956.580641,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 89.0,
+      "clocks.sm": 780.0,
+      "power.draw": 14.06,
+      "temperature.gpu": 52.0,
+      "ac": 1,
+      "ram_gib": 6.241764068603516,
+      "wall": 1797763957.1615782,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 89.0,
+      "clocks.sm": 780.0,
+      "power.draw": 10.98,
+      "temperature.gpu": 52.0,
+      "ac": 1,
+      "ram_gib": 6.239528656005859,
+      "wall": 1797763957.7469468,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 96.0,
+      "clocks.sm": 795.0,
+      "power.draw": 13.83,
+      "temperature.gpu": 53.0,
+      "ac": 1,
+      "ram_gib": 6.239509582519531,
+      "wall": 1797763958.333426,
+      "mode": "graph"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 1035.0,
+      "power.draw": 23.85,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.2488861083984375,
+      "wall": 1797763958.9449797,
+      "mode": "graph"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 1140.0,
+      "power.draw": 24.95,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.251953125,
+      "wall": 1797763959.5377798,
+      "mode": "graph"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 1320.0,
+      "power.draw": 26.22,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.2529449462890625,
+      "wall": 1797763960.114691,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 1065.0,
+      "power.draw": 26.23,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.246273040771484,
+      "wall": 1797763960.6985805,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 88.0,
+      "clocks.sm": 960.0,
+      "power.draw": 24.42,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.2567901611328125,
+      "wall": 1797763961.2876937,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 97.0,
+      "clocks.sm": 825.0,
+      "power.draw": 22.14,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.234691619873047,
+      "wall": 1797763961.8909495,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 97.0,
+      "clocks.sm": 810.0,
+      "power.draw": 22.04,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.232612609863281,
+      "wall": 1797763962.4706416,
+      "mode": "graph"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 930.0,
+      "power.draw": 22.82,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.246036529541016,
+      "wall": 1797763963.0640652,
+      "mode": "graph"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 1020.0,
+      "power.draw": 24.08,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.241386413574219,
+      "wall": 1797763963.6496446,
+      "mode": "graph"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 1155.0,
+      "power.draw": 25.11,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.24267578125,
+      "wall": 1797763964.233865,
+      "mode": "graph"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 100.0,
+      "clocks.sm": 1260.0,
+      "power.draw": 26.26,
+      "temperature.gpu": 55.0,
+      "ac": 1,
+      "ram_gib": 6.237548828125,
+      "wall": 1797763964.8188543,
+      "mode": "eager"
+    },
+    {
+      "memory.free": 302.0,
+      "memory.used": 5620.0,
+      "utilization.gpu": 90.0,
+      "clocks.sm": 945.0,
+      "power.draw": 24.16,
+      "temperature.gpu": 54.0,
+      "ac": 1,
+      "ram_gib": 6.236270904541016,
+      "wall": 1797763965.4048226,
+      "mode": "eager"
+    }
+  ],
+  "peak": 2714317312
+}

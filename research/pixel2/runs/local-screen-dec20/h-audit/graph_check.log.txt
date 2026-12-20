@@ -1,0 +1,17 @@
+preflight {'memory.free': 5726.0, 'memory.used': 196.0, 'utilization.gpu': 0.0, 'clocks.sm': 210.0, 'power.draw': 1.36, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 10.186389923095703, 'wall': 1797763940.482859} []
+padding check False -4.76837158203125e-07 -2.2351741790771484e-08
+padding check True 2.384185791015625e-07 -1.4901161193847656e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+<work>\graph_check.py:43: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:836.)
+  ref=float(normal(data));grads=collect()
+parity 19 4.9876580238342285 4.9876580238342285 0.0 4.98765754699707 0.0005241034372689856
+parity 119 5.224839210510254 5.224839210510254 0.0 5.223333835601807 0.005097092562650064
+{'mode': 'eager', 'seconds': 2.4806291999993846}
+{'mode': 'graph', 'seconds': 1.1693211999991036}
+{'mode': 'graph', 'seconds': 0.987654399999883}
+{'mode': 'eager', 'seconds': 1.087570899999264}
+{'mode': 'eager', 'seconds': 1.2110862000008638}
+{'mode': 'graph', 'seconds': 1.1696360999994795}
+{'mode': 'graph', 'seconds': 1.0022396999993362}
+{'mode': 'eager', 'seconds': 1.1080905999988317}

@@ -53,3 +53,5 @@ Both runs had zero skipped updates and zero OOM retries. F saved 2.7% peak alloc
 The separate [constrained choice test](f/candidate-F.json) rotated three choices for each of 16 tasks. E Flash, E Pro, F Flash and F Pro scored 16, 15, 14 and 15 out of 48 respectively. No model kept the same semantic choice across all rotations on any item. These repeated prompts are dependent. Correctness near one third offers no reliable evidence of screen understanding.
 
 [Post-G investigation and H proposal](g-audit/README.md) covers paired replay, 432 diagnostic outputs, distillation eligibility and limitations.
+
+[Post-H diagnostics](h-audit/README.md) identify whitespace-only actions and measure loss weighting and GPU warm-up stability.

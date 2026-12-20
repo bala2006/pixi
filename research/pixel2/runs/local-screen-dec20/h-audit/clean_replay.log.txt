@@ -1,0 +1,14 @@
+preflight {'memory.free': 4879.0, 'memory.used': 1043.0, 'utilization.gpu': 13.0, 'clocks.sm': 210.0, 'power.draw': 2.07, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 11.16818618774414, 'wall': 1797763764.7188857} ['GPU is already busy']
+preflight {'memory.free': 4946.0, 'memory.used': 976.0, 'utilization.gpu': 0.0, 'clocks.sm': 210.0, 'power.draw': 1.79, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 11.273468017578125, 'wall': 1797763769.1802306} []
+padding check False -4.76837158203125e-07 -2.2351741790771484e-08
+padding check True 2.384185791015625e-07 -1.4901161193847656e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+-1 {'iteration': -1, 'update': 40, 'seconds': 3.340424499998335, 'tokens': 412}
+5 {'iteration': 5, 'update': 100, 'seconds': 2.459439800000837, 'tokens': 332}
+11 {'iteration': 11, 'update': 220, 'seconds': 0.4331495000005816, 'tokens': 32}
+17 {'iteration': 17, 'update': 100, 'seconds': 0.7415952999981528, 'tokens': 332}
+23 {'iteration': 23, 'update': 220, 'seconds': 0.3430421999983082, 'tokens': 32}
+29 {'iteration': 29, 'update': 100, 'seconds': 0.4843628999988141, 'tokens': 332}
+35 {'iteration': 35, 'update': 220, 'seconds': 0.21010860000023968, 'tokens': 32}
+pass times [21.498660799996287, 9.022164199996041, 5.884240999996109]
+medians {'clocks.sm': 780.0, 'power.draw': 10.77, 'temperature.gpu': 52.0, 'utilization.gpu': 31.0, 'memory.free': 1744.5}

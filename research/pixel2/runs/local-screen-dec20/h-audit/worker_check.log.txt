@@ -1,0 +1,12 @@
+preflight {'memory.free': 5715.0, 'memory.used': 207.0, 'utilization.gpu': 0.0, 'clocks.sm': 210.0, 'power.draw': 1.39, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 10.397388458251953, 'wall': 1797764127.9726157} []
+padding check False -4.76837158203125e-07 -2.2351741790771484e-08
+padding check True 2.384185791015625e-07 -1.4901161193847656e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+Warm-up pass 1 took 29.00s
+Warm-up pass 2 took 5.06s
+Warm-up pass 3 took 4.99s
+Warm-up pass 4 took 7.11s
+Warm-up pass 5 took 7.32s
+Warm-up pass 6 took 5.02s
+Warm-up pass 7 took 5.01s
+Warm-up pass 8 took 5.07s

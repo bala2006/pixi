@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "dec20-h-graph-rng",
+  "attempt": "h-graph-rng",
+  "provider": "local",
+  "status": "FAILED",
+  "base_revision": "150d15c89d711e5bf42d3fdd6bafedafd23f85dc",
+  "start_utc": null,
+  "end_utc": null,
+  "exploratory": true
+}

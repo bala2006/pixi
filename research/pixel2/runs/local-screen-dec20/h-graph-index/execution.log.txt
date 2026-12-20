@@ -1,0 +1,18 @@
+preflight {'memory.free': 4923.0, 'memory.used': 999.0, 'utilization.gpu': 28.0, 'clocks.sm': 210.0, 'power.draw': 1.89, 'temperature.gpu': 51.0, 'ac': 1, 'ram_gib': 11.06619644165039, 'wall': 1797763889.2219055} ['GPU is already busy']
+preflight {'memory.free': 4948.0, 'memory.used': 974.0, 'utilization.gpu': 32.0, 'clocks.sm': 210.0, 'power.draw': 1.92, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 11.065784454345703, 'wall': 1797763893.6817343} ['GPU is already busy']
+preflight {'memory.free': 4961.0, 'memory.used': 961.0, 'utilization.gpu': 29.0, 'clocks.sm': 210.0, 'power.draw': 1.82, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 11.047454833984375, 'wall': 1797763898.162214} ['GPU is already busy']
+preflight {'memory.free': 4937.0, 'memory.used': 985.0, 'utilization.gpu': 13.0, 'clocks.sm': 210.0, 'power.draw': 1.64, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 10.993785858154297, 'wall': 1797763902.632737} ['GPU is already busy']
+preflight {'memory.free': 4914.0, 'memory.used': 1008.0, 'utilization.gpu': 0.0, 'clocks.sm': 210.0, 'power.draw': 1.45, 'temperature.gpu': 50.0, 'ac': 1, 'ram_gib': 10.964149475097656, 'wall': 1797763907.0836895} []
+padding check False -4.76837158203125e-07 -2.2351741790771484e-08
+padding check True 2.384185791015625e-07 -1.4901161193847656e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+<work>\graph_check.py:42: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:836.)
+  ref=float(normal(data));grads=collect()
+parity 19 14.359841346740723 14.359841346740723 0.0 4.98765754699707 1.8784165225849276
+Traceback (most recent call last):
+  File "<work>\graph_check.py", line 50, in <module>
+parity 119 11.412069320678711 11.412069320678711 0.0 5.223333835601807 1.3710246801036723
+    assert all(abs(x['original']-x['captured'])<.01 and x['unpadded_relative_error']<.1 for x in checks)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
