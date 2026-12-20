@@ -1,0 +1,26 @@
+{
+  "D": {
+    "seconds": 600.047,
+    "updates": 393,
+    "examples": 3144,
+    "unique": 3144,
+    "tokens": 53638,
+    "tokens_per_sec": 89.38966447628269,
+    "examples_per_sec": 5.239589565484037,
+    "allocated_GiB": 3.169462203979492,
+    "padding": 0.39561545737062564,
+    "skips": 0
+  },
+  "E": {
+    "seconds": 600.3130000000001,
+    "updates": 1179,
+    "examples": 9432,
+    "unique": 6360,
+    "tokens": 154489,
+    "tokens_per_sec": 257.34741709741417,
+    "examples_per_sec": 15.711803675749149,
+    "allocated_GiB": 3.727206230163574,
+    "padding": 0.03306848975265819,
+    "skips": 0
+  }
+}

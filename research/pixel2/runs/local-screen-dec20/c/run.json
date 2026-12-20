@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "dec20-c",
+  "attempt": "c",
+  "provider": "local",
+  "status": "COMPLETE",
+  "base_revision": "150d15c89d711e5bf42d3fdd6bafedafd23f85dc",
+  "start_utc": null,
+  "end_utc": null,
+  "exploratory": true,
+  "parent_sha256": "dec7f817eb66c83ab0f4040c7a536858eca23873f02561fdad86840404832277",
+  "budget_seconds": 600,
+  "training_seconds": 600.0630000000019,
+  "metrics_modified_utc": "2026-12-19T20:52:42.878638+00:00",
+  "seed": 42,
+  "hardware": "RTX 4050 Laptop GPU"
+}

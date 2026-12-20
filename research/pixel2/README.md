@@ -7,3 +7,5 @@ New evidence is indexed here; historical evidence stays in [docs/pixel2/runs](..
 - [Paper readiness](paper/README.md) and [claim register](paper/claims.json)
 
 Do not treat missing raw artifacts as present. Keep private model binaries and restricted data outside Git with immutable artifact references.
+
+- [December 20 local screens A–F and Kaggle attempts](runs/local-screen-dec20/README.md)

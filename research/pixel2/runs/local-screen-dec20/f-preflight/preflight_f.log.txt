@@ -1,0 +1,11 @@
+padding check False -4.76837158203125e-07 7.450580596923828e-09
+padding check True -2.384185791015625e-07 0.0
+loss and gradient parity: 4 CUDA graph probes passed
+Traceback (most recent call last):
+  File "<work>/train_f.py", line 75, in <module>
+    sched=Scheduler(train,cache)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>/schedule_f.py", line 8, in __init__
+    u=cache[i][:,0];ok=(u[:,0].long()==torch.tensor(y))&(u[:,0,1]>=.5)
+                                                         ~^^^^^^^
+IndexError: too many indices for tensor of dimension 2

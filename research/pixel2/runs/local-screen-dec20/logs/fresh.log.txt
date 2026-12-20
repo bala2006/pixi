@@ -1,0 +1,34 @@
+80 checked
+Parent verified
+Parent Pro 0 0
+Parent Pro 16 0
+Parent Pro 32 0
+Parent Pro 40 1
+Parent Pro 60 1
+Parent Flash 0 0
+Parent Flash 16 0
+Parent Flash 32 0
+Parent Flash 40 1
+Parent Flash 60 1
+A verified
+A Pro 0 1
+A Pro 16 0
+A Pro 32 0
+A Pro 40 3
+A Pro 60 1
+A Flash 0 1
+A Flash 16 1
+A Flash 32 0
+A Flash 40 3
+A Flash 60 0
+B verified
+B Pro 0 1
+B Pro 16 0
+B Pro 32 0
+B Pro 40 2
+B Pro 60 1
+B Flash 0 1
+B Flash 16 0
+B Flash 32 0
+B Flash 40 2
+B Flash 60 0

@@ -1,0 +1,2 @@
+{'missing_keys': [], 'unexpected_keys': [], 'mismatched_keys': [], 'error_msgs': []}
+Counter({'cache reproduced': 2807, 'True correct': 680, 'True eligible': 625, 'screen': 243, 'copy': 141, 'calc': 66, 'short': 56, 'instruction': 48, 'qa': 35, 'chat': 20, 'math': 14, 'False correct': 2, 'science': 1, 'story': 1, 'False eligible': 0})

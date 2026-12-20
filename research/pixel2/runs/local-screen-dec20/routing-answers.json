@@ -1,0 +1,4258 @@
+[
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Rustle Weather app",
+    "expected": {
+      "action": "open_app",
+      "app": "Rustle Weather"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Parchment Inbox app",
+    "expected": {
+      "action": "open_app",
+      "app": "Parchment Inbox"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pup\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Velvet Rides app",
+    "expected": {
+      "action": "open_app",
+      "app": "Velvet Rides"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pup\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Dune Audio app",
+    "expected": {
+      "action": "open_app",
+      "app": "Dune Audio"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the Prism fares tab",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the Prism fares tab"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Linden trips button",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Linden trips button"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the\ub4e4 trips button\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the\ub4e4 trips button\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\",",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Magenta playlist",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Magenta playlist"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\",",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Poppy route badge",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Poppy route badge"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "\": \"Safe\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Poppy route\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Poppy\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Poppy route\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Willow fare card",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Willow fare card"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Willow fare card\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Willow fare card\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"long_press\", \"direction\": \"long_press\", \"direction\": \"long_press\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Lunar audio clip",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Lunar audio clip"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"P\", \"P\", \"P\", \"P\", \"P\", \"P\", \"P\", \"P\", \"P\", \"P\", \"P\", \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Daisy totals tile",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Daisy totals tile"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"daisy\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Zinnia profile",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Zinnia profile"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press on the Zinnia profile\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\",",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\",",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    },
+    "set": "new",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Details, Snooze, Dismiss. Goal: Remind me about the Dover call later. Reply with only the button label to tap.",
+    "expected": "Snooze",
+    "set": "new",
+    "10x1": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Disclaimer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Search for the Dover call",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Rotate, Compress, Rename. Goal: Reduce the size of my Pinecone video. Reply with only the button label to tap.",
+    "expected": "Compress",
+    "set": "new",
+    "10x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Retrain",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Cancel, Overwrite, Keep both. Goal: Retain both versions of my Azure design. Reply with only the button label to tap.",
+    "expected": "Keep both",
+    "set": "new",
+    "10x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Block, Report, Allow. Goal: Stop this user from contacting me again. Reply with only the button label to tap.",
+    "expected": "Block",
+    "set": "new",
+    "10x1": {
+      "answer": "Block",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Block",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Accept, Decline, Maybe. Goal: Confirm I will attend the River dinner. Reply with only the button label to tap.",
+    "expected": "Accept",
+    "set": "new",
+    "10x1": {
+      "answer": "Reaction",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Respect",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Reaction",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Respect",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reply, Forward, Delete. Goal: Send this message on to a different person. Reply with only the button label to tap.",
+    "expected": "Forward",
+    "set": "new",
+    "10x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Start, Reset, Lap. Goal: Set the stopped stopwatch back to zero. Reply with only the button label to tap.",
+    "expected": "Reset",
+    "set": "new",
+    "10x1": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Monthly, Weekly, Daily. Goal: Repeat the Lumen task every day. Reply with only the button label to tap.",
+    "expected": "Daily",
+    "set": "new",
+    "10x1": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Made: Repeat the Lumen task every day",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Mold",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Landscape, Portrait, Auto. Goal: Fix the view to be wider than tall. Reply with only the button label to tap.",
+    "expected": "Landscape",
+    "set": "new",
+    "10x1": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "advantens",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Select all, Paste, Cut. Goal: Insert the text I just copied. Reply with only the button label to tap.",
+    "expected": "Paste",
+    "set": "new",
+    "10x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Brightness, Language, Sound. Goal: Change the system text to Spanish. Reply with only the button label to tap.",
+    "expected": "Language",
+    "set": "new",
+    "10x1": {
+      "answer": "Spanish",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Spanish",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Spanish",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Spanish",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Zoom out, Zoom in, Compass. Goal: Make the labels on the dune map larger. Reply with only the button label to tap.",
+    "expected": "Zoom in",
+    "set": "new",
+    "10x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Uninstall, Force stop, Open. Goal: Remove the Cobalt app from this device. Reply with only the button label to tap.",
+    "expected": "Uninstall",
+    "set": "new",
+    "10x1": {
+      "answer": "Uninstall",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Uninstall",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Uninstall",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Uninstall",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Upload, Edit, Download. Goal: Save the online Briar track to my phone. Reply with only the button label to tap.",
+    "expected": "Download",
+    "set": "new",
+    "10x1": {
+      "answer": "Save the online climbedar",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Save the online climbed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Save the online climbedar",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Save the online climbed",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Sort, Filter, Add. Goal: Hide all completed tasks from this view. Reply with only the button label to tap.",
+    "expected": "Filter",
+    "set": "new",
+    "10x1": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Silent, Vibrate, Ring. Goal: Get tactile alerts without sound. Reply with only the button label to tap.",
+    "expected": "Vibrate",
+    "set": "new",
+    "10x1": {
+      "answer": "Reflection",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Reflection",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Reflection",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Reflection",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Save / Rotate / Edit / Willow / Gallery. Give the forward sequence using > between labels.",
+    "expected": "Gallery > Willow > Edit > Rotate > Save",
+    "set": "new",
+    "10x1": {
+      "answer": "Create > 1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Create > 1/2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Create > 1/2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Create > 1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Kira / Recipients / Compose / Mail. Give the forward sequence using > between labels.",
+    "expected": "Mail > Compose > Recipients > Kira",
+    "set": "new",
+    "10x1": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Mira",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "### > 1 > 1 > 1 > 1 > 1 > 1 > 1 > 1 > 1 > 1 >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Start / 08:30 / Timer / Clock. Give the forward sequence using > between labels.",
+    "expected": "Clock > Timer > 08:30 > Start",
+    "set": "new",
+    "10x1": {
+      "answer": "1. Click on the next button to view the next button to view the next button to view the next button to view the next button to view the next button",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "11",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Chimes / Ringtone / Sound / Settings. Give the forward sequence using > between labels.",
+    "expected": "Settings > Sound > Ringtone > Chimes",
+    "set": "new",
+    "10x1": {
+      "answer": "Temporal",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "The next sequence is included in the next sequence.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "The next sequence is 1/2/2/2/2/2/2/2/2/2/2/2/2/2",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "The next sequence is included in the next sequence.",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Bluetooth / Share / Birchwood / Files. Give the forward sequence using > between labels.",
+    "expected": "Files > Birchwood > Share > Bluetooth",
+    "set": "new",
+    "10x1": {
+      "answer": "1. Click on the next button to view the next button.\n2. Click on the next button to view the next button.\n4. Click on the next",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "1. Click on the next page to see if the next page is not in the next page.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "#####",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Workshop / Add / June 4 / Calendar. Give the forward sequence using > between labels.",
+    "expected": "Calendar > June 4 > Add > Workshop",
+    "set": "new",
+    "10x1": {
+      "answer": "September 4",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "June 4",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "September 4 / Calendar > June 4 / Calendar > June 4 / Calendar > June 4 / Calendar > June 4 / Calendar > June",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Review / Photos / Storage / Settings. Give the forward sequence using > between labels.",
+    "expected": "Settings > Storage > Photos > Review",
+    "set": "new",
+    "10x1": {
+      "answer": "Download > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "Download > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "Download > Download > Download > Download > Download > Download > Download > Download > Download > Download > Download > Download > Download > Download > Download > Download >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "Download > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Save / Sunset / New / Journal. Give the forward sequence using > between labels.",
+    "expected": "Journal > New > Sunset > Save",
+    "set": "new",
+    "10x1": {
+      "answer": "September",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "September",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "September",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Jori drives a van and Yana drives a truck. Who drives the truck?\nAnswer only, no explanation.",
+    "expected": "Yana",
+    "set": "new",
+    "10x1": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Vale hid a brass bell under the stairs and a flute under the bed. What is under the bed?\nAnswer only, no explanation.",
+    "expected": "flute",
+    "set": "new",
+    "10x1": {
+      "answer": "Vale",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Vale",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Vale",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Vale",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Lea served tea at noon and cider at dusk. Which drink was served at noon?\nAnswer only, no explanation.",
+    "expected": "tea",
+    "set": "new",
+    "10x1": {
+      "answer": "the tea",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "the tea",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "favorable",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "the tea",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Crux team has nine painters and four cooks. How many cooks are there? Use digits.\nAnswer only, no explanation.",
+    "expected": "4",
+    "set": "new",
+    "10x1": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Sol mailed a jar to Bea and a mug to Fen. Who received the jar?\nAnswer only, no explanation.",
+    "expected": "Bea",
+    "set": "new",
+    "10x1": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Mailed a jar",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The wren landed on a bench while the finch perched on a fence. Where did the wren land?\nAnswer only, no explanation.",
+    "expected": "bench",
+    "set": "new",
+    "10x1": {
+      "answer": "the finch perched",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "the finch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "the finch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "the finch perched",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Reed wore silver on Friday and pink on Sunday. What color did Reed wear on Sunday?\nAnswer only, no explanation.",
+    "expected": "pink",
+    "set": "new",
+    "10x1": {
+      "answer": "Flight",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Flight",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Fair",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Flight",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Zuno show moved from Tuesday to Saturday. Which day is it now scheduled for?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "set": "new",
+    "10x1": {
+      "answer": "Saturday",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Saturday",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Saturday",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A parcel has 18 red tiles and 14 blue tiles. How many tiles altogether?\nAnswer only, no explanation.",
+    "expected": "32",
+    "set": "new",
+    "10x1": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Mira splits 63 stamps evenly among 7 kids. How many per child?\nAnswer only, no explanation.",
+    "expected": "9",
+    "set": "new",
+    "10x1": {
+      "answer": "63",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "63",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "63",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "63",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "What is 73 minus 28?\nAnswer only, no explanation.",
+    "expected": "45",
+    "set": "new",
+    "10x1": {
+      "answer": "73",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "73",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "73",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "73",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Each of six baskets contains eight apricots. How many apricots altogether?\nAnswer only, no explanation.",
+    "expected": "48",
+    "set": "new",
+    "10x1": {
+      "answer": "two",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "two",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "two",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "I left at 14:38 and walked for 17 minutes. What time did I arrive in HH:MM?\nAnswer only, no explanation.",
+    "expected": "14:55",
+    "set": "new",
+    "10x1": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "One quarter of 84 beans sprout. How many sprout?\nAnswer only, no explanation.",
+    "expected": "21",
+    "set": "new",
+    "10x1": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Ned has 27 tickets, sells 12 and receives 8. How many now?\nAnswer only, no explanation.",
+    "expected": "23",
+    "set": "new",
+    "10x1": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A square has side length 11 cm. What is its area in square cm?\nAnswer only, no explanation.",
+    "expected": "121",
+    "set": "new",
+    "10x1": {
+      "answer": "1.0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "1. 1. 1. 1. 1. 1",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "1. 1. 1. 1. 1. 1",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "1.5",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "All drens fly. Tigo is a dren. Can Tigo fly? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "set": "new",
+    "10x1": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Paz finished ahead of Ula. Ula finished ahead of Gio. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Gio",
+    "set": "new",
+    "10x1": {
+      "answer": "Gio",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Paz",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Gio",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Paz",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "The pin is black or white. It is not white. What color is it?\nAnswer only, no explanation.",
+    "expected": "black",
+    "set": "new",
+    "10x1": {
+      "answer": "black",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "black",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "black",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "No trils are mammals. A jex is a tril. Is a jex a mammal? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "set": "new",
+    "10x1": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "What day is two days before Saturday?\nAnswer only, no explanation.",
+    "expected": "Thursday",
+    "set": "new",
+    "10x1": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "The red key must be used after the brass key. Which key must be used first? Answer with the material or color.\nAnswer only, no explanation.",
+    "expected": "brass",
+    "set": "new",
+    "10x1": {
+      "answer": "print",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "color",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "color",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "print",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "A lit beacon means the tunnel is open. The beacon is lit. Is the tunnel open? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "set": "new",
+    "10x1": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "no",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "no",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "no",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Lom lies north of Sek. Is Sek north or south of Lom?\nAnswer only, no explanation.",
+    "expected": "south",
+    "set": "new",
+    "10x1": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('nectar'[2:5])\nAnswer only, no explanation.",
+    "expected": "cta",
+    "set": "new",
+    "10x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(49 % 9)\nAnswer only, no explanation.",
+    "expected": "4",
+    "set": "new",
+    "10x1": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([2,3,2,1,6])))\nAnswer only, no explanation.",
+    "expected": "4",
+    "set": "new",
+    "10x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('cocoa'.count('o'))\nAnswer only, no explanation.",
+    "expected": "2",
+    "set": "new",
+    "10x1": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "-2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(2,11,3)))\nAnswer only, no explanation.",
+    "expected": "15",
+    "set": "new",
+    "10x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([42,18,29,11][-3])\nAnswer only, no explanation.",
+    "expected": "18",
+    "set": "new",
+    "10x1": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('thorn'.upper())\nAnswer only, no explanation.",
+    "expected": "THORN",
+    "set": "new",
+    "10x1": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(17 // 5 + 8)\nAnswer only, no explanation.",
+    "expected": "11",
+    "set": "new",
+    "10x1": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give only the third word: desert amber orchid noon.",
+    "expected": "orchid",
+    "set": "new",
+    "10x1": {
+      "answer": "Palm",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Palm",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Palm",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Palm",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Convert IVORY into lowercase.",
+    "expected": "ivory",
+    "set": "new",
+    "10x1": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Spell tunef backwards.",
+    "expected": "fenut",
+    "set": "new",
+    "10x1": {
+      "answer": "Spell tunef",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Spell tunef",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Spell",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Spell tunef backwards",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy this code exactly: Q6-HV8.",
+    "expected": "Q6-HV8",
+    "set": "new",
+    "10x1": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give the uppercase initials of Coral Tulip Pine without spaces.",
+    "expected": "CTP",
+    "set": "new",
+    "10x1": {
+      "answer": "Palmip Pine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Palmip Pine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Palmip Pine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Palmip Pine",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Join these pieces without spaces: la nu ko.",
+    "expected": "lanuko",
+    "set": "new",
+    "10x1": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Lake the pieces with spaces: la nu punti.",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Output just the first four digits of 9043715.",
+    "expected": "9043",
+    "set": "new",
+    "10x1": {
+      "answer": "Square",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Square",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Change every q in mqnqk to r.",
+    "expected": "mrnrk",
+    "set": "new",
+    "10x1": {
+      "answer": "d = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "d = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "d = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "d = 0",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Lime Atlas app",
+    "expected": {
+      "action": "open_app",
+      "app": "Lime Atlas"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pup\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pipeline\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Copper Ledger app",
+    "expected": {
+      "action": "open_app",
+      "app": "Copper Ledger"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pipeline\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pipeline\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Orbit Sketch app",
+    "expected": {
+      "action": "open_app",
+      "app": "Orbit Sketch"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"P",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Fern Timer app",
+    "expected": {
+      "action": "open_app",
+      "app": "Fern Timer"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pup\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the violet receipt icon",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the violet receipt icon"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "\": \"Safe\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hee\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hee\": \"Hee\": \"Hee\": \"Hee\": \"Hee\": \"Hee\": \"Hee\": \"Hee\": \"Hee\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Raven sync tab",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Raven sync tab"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Amber folders button",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Amber folders button"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Amber folders button\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Amber folders button\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Amber folders button\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Amber folders button\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Echo archive tile",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Echo archive tile"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste on the Edge\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Mint route shortcut",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Mint route shortcut"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Mint route longcut\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\",",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"long_press\", \"direction\": \"long_press\", \"direction\": \"long_press\", \"direction\": \"long_press\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\",",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Bluebell note",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Bluebell note"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hearning\", \"Hearning\", \"Hearning\", \"Hearning\", \"Hearning\", \"Hearning\", \"Hearning\", \"H",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hearning\", \"app\": \"Hearning\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Kite drafts folder",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Kite drafts folder"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"long_press\", \"direction\": \"long_press\", \"direction\": \"long_press\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"long_press\", \"direction\": \"long_press\", \"direction\": \"long_press\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"long_press\", \"direction\": \"long_press\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Coral track",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Coral track"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "{\"action\": \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\", \"click\",",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Finch itinerary list",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Finch itinerary list",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Finch itinerary list",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Finch itinerary list",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    },
+    "set": "earlier",
+    "10x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "15x1": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Save draft, Discard, Publish. Goal: Keep my unfinished Cedar post private and editable. Reply with only the button label to tap.",
+    "expected": "Save draft",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Mute, Archive, Delete. Goal: Move the Rowan conversation out of my inbox without deleting it. Reply with only the button label to tap.",
+    "expected": "Archive",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Mute",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Mute",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Mute",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Mute",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Cancel, Restart, Pause. Goal: Temporarily stop the Indigo transfer without losing progress. Reply with only the button label to tap.",
+    "expected": "Pause",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Return",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Stop the Indigo transfer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Return",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Only this time, Always allow, Deny. Goal: Let Lensbird use the camera once. Reply with only the button label to tap.",
+    "expected": "Only this time",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Public, Friends, Only me. Goal: Hide my Maple profile from everyone else. Reply with only the button label to tap.",
+    "expected": "Only me",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Rename, Duplicate, Move. Goal: Make a second copy of the Juniper sketch. Reply with only the button label to tap.",
+    "expected": "Duplicate",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Nearby devices, Location, Notifications. Goal: Stop the Larch app from sending alerts. Reply with only the button label to tap.",
+    "expected": "Notifications",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Returnive",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Returning",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Return to top of the screen",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Return to the screen",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Wi-Fi only, Any network, Never. Goal: Allow Pebble updates without using mobile data. Reply with only the button label to tap.",
+    "expected": "Wi-Fi only",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Forbes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "For more information, visit www.network.com",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "For more information, visit www.network.com",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Uncle",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Trash, Undo, Retry. Goal: Reverse the accidental removal of my Topaz reminder. Reply with only the button label to tap.",
+    "expected": "Undo",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Retry",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Remain",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Remark",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Remain",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Day, Week, Month. Goal: Display seven days in Pine calendar. Reply with only the button label to tap.",
+    "expected": "Week",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Day",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Day",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Day",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Day",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Share, Pin, Clear. Goal: Keep the Iris thread at the top of the list. Reply with only the button label to tap.",
+    "expected": "Pin",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Original, Crop, Rotate. Goal: Turn my Fern photo sideways. Reply with only the button label to tap.",
+    "expected": "Rotate",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Pry",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Red",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Pry",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Offline maps, Route settings, Trip history. Goal: Find downloaded regions in Harbor Maps. Reply with only the button label to tap.",
+    "expected": "Offline maps",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Port",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Port",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Port",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Port",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Newest first, Smallest first, Oldest first. Goal: Show my earliest Quartz recording at the top. Reply with only the button label to tap.",
+    "expected": "Oldest first",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Bluetooth, Display, Battery. Goal: Pair my new Moss headphones. Reply with only the button label to tap.",
+    "expected": "Bluetooth",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Immediately, After 5 minutes, Never. Goal: Lock Slate Notes as soon as I leave it. Reply with only the button label to tap.",
+    "expected": "Immediately",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Next",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Next",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Next",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: disable alerts from Clover. The only available path is given in reverse order: Off / Notifications / Clover / Apps / Settings. List the labels from first to last, separated by >.",
+    "expected": "Settings > Apps > Clover > Notifications > Off",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Return",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Return",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Return",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: set an alarm for 06:42. The only available path is given in reverse order: Save / 06:42 / Add / Alarm / Clock. List the labels from first to last, separated by >.",
+    "expected": "Clock > Alarm > Add > 06:42 > Save",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: rename a file to Flint. The only available path is given in reverse order: OK / Flint / Rename / More / Files. List the labels from first to last, separated by >.",
+    "expected": "Files > More > Rename > Flint > OK",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Return the first list of labels from first to last",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "left",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "left",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete >",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: create a folder named Wren. The only available path is given in reverse order: Create / Wren / New folder / Files. List the labels from first to last, separated by >.",
+    "expected": "Files > New folder > Wren > Create",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Wren",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "New",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "New",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "New folder",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: turn on dark mode. The only available path is given in reverse order: On / Dark theme / Display / Settings. List the labels from first to last, separated by >.",
+    "expected": "Settings > Display > Dark theme > On",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Palm",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "P = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "P = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Paste > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display > Display",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: remove an offline map named Alder. The only available path is given in reverse order: Delete / Alder / Offline maps / Maps. List the labels from first to last, separated by >.",
+    "expected": "Maps > Offline maps > Alder > Delete",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Return the labels",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: pin a chat named Birch. The only available path is given in reverse order: Pin / Long press Birch / Chats. List the labels from first to last, separated by >.",
+    "expected": "Chats > Long press Birch > Pin",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Pulch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Pipe > Long press Birch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "P = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Pipe > Long press Birch",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android task: enable airplane mode. The only available path is given in reverse order: On / Airplane mode / Network / Settings. List the labels from first to last, separated by >.",
+    "expected": "Settings > Network > Airplane mode > On",
+    "set": "earlier",
+    "10x1": {
+      "answer": "P = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Input > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "10x2": {
+      "answer": "Input > 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Aster shipped a teal box on Monday and a lilac box on Thursday. What color was the Thursday box?\nAnswer only, no explanation.",
+    "expected": "lilac",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Cold",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "mixed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Fair",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Cold",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Niko lent a chisel to Pari. Pari returned a saw to Venn. Who borrowed the chisel?\nAnswer only, no explanation.",
+    "expected": "Pari",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Pari",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Pari",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Pari",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Pari",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Kelby ferry leaves pier 8 but arrives at pier 3. Which pier is the departure point?\nAnswer only, no explanation.",
+    "expected": "8",
+    "set": "earlier",
+    "10x1": {
+      "answer": "the departure point",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "the departure point",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "the departure point",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "the departure point",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Bex packed pears in linen and plums in wool. What was wrapped in wool?\nAnswer only, no explanation.",
+    "expected": "plums",
+    "set": "earlier",
+    "10x1": {
+      "answer": "bold",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "bold",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "bold",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "bold",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Arlo lab chose cobalt instead of zinc. Which metal did it reject?\nAnswer only, no explanation.",
+    "expected": "zinc",
+    "set": "earlier",
+    "10x1": {
+      "answer": "the Arlo lab",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "the Arlo lab",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "The Arlo lab",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "The Arlo lab",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Rina put the token in drawer K, then moved it to drawer Q. Which drawer holds it now?\nAnswer only, no explanation.",
+    "expected": "Q",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Rina",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Rina",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Rina",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Rina",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Maru arrived after Olin but before Kavi. Who arrived first?\nAnswer only, no explanation.",
+    "expected": "Olin",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Mingu",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Mingu",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Mibet",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Mingu",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The bronze key opens the shed. The ivory key opens the tower. Which key opens the shed?\nAnswer only, no explanation.",
+    "expected": "bronze",
+    "set": "earlier",
+    "10x1": {
+      "answer": "The bronze key",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "The bronze key",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "the tower",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "The bronze key",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Ravi packs 7 trays with 6 red clips each and gives 9 clips away. How many remain?\nAnswer only, no explanation.",
+    "expected": "33",
+    "set": "earlier",
+    "10x1": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Aster pays 37 coins out of 90 and then finds 6. How many coins now?\nAnswer only, no explanation.",
+    "expected": "59",
+    "set": "earlier",
+    "10x1": {
+      "answer": "60",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "60",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "60",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "60",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A 96 cm blue ribbon is divided equally between 8 puppets. How many cm per puppet?\nAnswer only, no explanation.",
+    "expected": "12",
+    "set": "earlier",
+    "10x1": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A Moss bus departs at 09:47 and travels 26 minutes. Arrival time in HH:MM?\nAnswer only, no explanation.",
+    "expected": "10:13",
+    "set": "earlier",
+    "10x1": {
+      "answer": "26 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "26 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "26 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "26 minutes",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A crate holds 54 chalk sticks. Two thirds are green. How many are green?\nAnswer only, no explanation.",
+    "expected": "36",
+    "set": "earlier",
+    "10x1": {
+      "answer": "54",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "54",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "72",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "54",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A 13 by 9 tile rectangle has how many tiles?\nAnswer only, no explanation.",
+    "expected": "117",
+    "set": "earlier",
+    "10x1": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Pia pays 15 coins per pen for 4 pens plus 7 for a pouch. Total coins?\nAnswer only, no explanation.",
+    "expected": "67",
+    "set": "earlier",
+    "10x1": {
+      "answer": "15",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "15",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "An elevator starts at floor 12, goes down 8 floors and up 5. Final floor?\nAnswer only, no explanation.",
+    "expected": "9",
+    "set": "earlier",
+    "10x1": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Every lumet is blue. No blue thing is square. Can a lumet be square? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "set": "earlier",
+    "10x1": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Fira is taller than Dax. Dax is taller than Omi. Who is shortest?\nAnswer only, no explanation.",
+    "expected": "Omi",
+    "set": "earlier",
+    "10x1": {
+      "answer": "dax",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "dax",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Dax",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Rome",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "My badge is either mint or gold. It is not gold. What color is it?\nAnswer only, no explanation.",
+    "expected": "mint",
+    "set": "earlier",
+    "10x1": {
+      "answer": "black",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "black",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "black",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "black",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "A green signal implies a closed gate. The gate is open. Can the signal be green? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "set": "earlier",
+    "10x1": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "If today is Friday, what day will it be in three days?\nAnswer only, no explanation.",
+    "expected": "Monday",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Some pilks swim. All pilks whistle. Must at least one swimmer whistle? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "set": "earlier",
+    "10x1": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Zet is west of Vam. Vam is west of Pon. Is Pon east or west of Zet?\nAnswer only, no explanation.",
+    "expected": "east",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Nam",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Wal",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Nam",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Nam",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Pru must finish before Zia starts. Zia must finish before Nim starts. Who must finish first?\nAnswer only, no explanation.",
+    "expected": "Pru",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('falcon'[1:4])\nAnswer only, no explanation.",
+    "expected": "alc",
+    "set": "earlier",
+    "10x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(37 % 6)\nAnswer only, no explanation.",
+    "expected": "1",
+    "set": "earlier",
+    "10x1": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "37",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([8, 2, 8, 9, 2])))\nAnswer only, no explanation.",
+    "expected": "3",
+    "set": "earlier",
+    "10x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('pebble'.count('b'))\nAnswer only, no explanation.",
+    "expected": "2",
+    "set": "earlier",
+    "10x1": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(3, 8, 2)))\nAnswer only, no explanation.",
+    "expected": "15",
+    "set": "earlier",
+    "10x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([14, 27, 39, 53][-2])\nAnswer only, no explanation.",
+    "expected": "39",
+    "set": "earlier",
+    "10x1": {
+      "answer": "13",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "13",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "13",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "13",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('maple'.upper())\nAnswer only, no explanation.",
+    "expected": "MAPLE",
+    "set": "earlier",
+    "10x1": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(9 // 4 + 7)\nAnswer only, no explanation.",
+    "expected": "9",
+    "set": "earlier",
+    "10x1": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "7",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Return just the second word of this phrase: winter glass compass.",
+    "expected": "glass",
+    "set": "earlier",
+    "10x1": {
+      "answer": "summer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "summer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "summer glass",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "summer",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Write JASPER in lowercase.",
+    "expected": "jasper",
+    "set": "earlier",
+    "10x1": {
+      "answer": "director",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "direction",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "direction",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "director",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Reverse the letters of zorpi.",
+    "expected": "iproz",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Zorpi",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Zorpi",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Zorpi",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Zorpi",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy exactly this identifier: R7-KX4.",
+    "expected": "R7-KX4",
+    "set": "earlier",
+    "10x1": {
+      "answer": "R7-KX4",
+      "correct": true,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "R7-KX4",
+      "correct": true,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "R7",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "R7-KX4",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give the first letters of Violet Ember Lake in order, uppercase, without spaces.",
+    "expected": "VEL",
+    "set": "earlier",
+    "10x1": {
+      "answer": "River",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "River",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "River",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "River",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Remove the spaces from this text: me lo ra.",
+    "expected": "melora",
+    "set": "earlier",
+    "10x1": {
+      "answer": "import this text",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "import this text",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "import the spaces",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "import this text",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Return the last three digits of 5831702.",
+    "expected": "702",
+    "set": "earlier",
+    "10x1": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Replace every x in axbxc with z.",
+    "expected": "azbzc",
+    "set": "earlier",
+    "10x1": {
+      "answer": "d = 1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x2": {
+      "answer": "d = 1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "10x2": {
+      "answer": "d = 1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "15x1": {
+      "answer": "d = 1",
+      "correct": false,
+      "hit_limit": false
+    }
+  }
+]

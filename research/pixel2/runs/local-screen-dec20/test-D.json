@@ -1,0 +1,450 @@
+[
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Oriole Travel app",
+    "expected": {
+      "action": "open_app",
+      "app": "Oriole Travel"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Hearth Radio app",
+    "expected": {
+      "action": "open_app",
+      "app": "Hearth Radio"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Garnet Guide app",
+    "expected": {
+      "action": "open_app",
+      "app": "Garnet Guide"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Alpine Pulse app",
+    "expected": {
+      "action": "open_app",
+      "app": "Alpine Pulse"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the Mirage prices tab",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the Mirage prices tab"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Bumble notes button",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Bumble notes button"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Glider timeline",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Glider timeline"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Cosmos fare card",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Cosmos fare card"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Fir bookmark",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Fir bookmark"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Junco call log",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Junco call log"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Asteria folder",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Asteria folder"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Orchid sticker",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Orchid sticker"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Nimbus chat history",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Nimbus chat history",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Nimbus chat history",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Nimbus chat history",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Export, Clear, Import. Goal: Bring contacts from a local file into Zephyr. Reply with only the button label to tap.",
+    "expected": "Import"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Later, Install, Skip. Goal: Apply the available update immediately. Reply with only the button label to tap.",
+    "expected": "Install"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Shuffle, Repeat, Stop. Goal: Play the same track again automatically. Reply with only the button label to tap.",
+    "expected": "Repeat"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Info, Share, Rename. Goal: Change the name of my Otter notebook. Reply with only the button label to tap.",
+    "expected": "Rename"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Sort, Select, Cancel. Goal: Arrange the files by date. Reply with only the button label to tap.",
+    "expected": "Sort"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Sign out, Profile, Security. Goal: End my session on this phone. Reply with only the button label to tap.",
+    "expected": "Sign out"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Continue, Discard, Save. Goal: Throw away the unfinished Harbor edit. Reply with only the button label to tap.",
+    "expected": "Discard"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Refresh, New tab, History. Goal: Find a page visited yesterday. Reply with only the button label to tap.",
+    "expected": "History"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reply, Star, Translate. Goal: Read a foreign message in my own language. Reply with only the button label to tap.",
+    "expected": "Translate"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Camera, Microphone, Storage. Goal: Let Sonata record my voice. Reply with only the button label to tap.",
+    "expected": "Microphone"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Sync, Restore, Erase. Goal: Recover the last backup of Cedarfield. Reply with only the button label to tap.",
+    "expected": "Restore"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Italic, Bold, Underline. Goal: Draw a line beneath the selected text. Reply with only the button label to tap.",
+    "expected": "Underline"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Archive, Mark unread, Mute. Goal: Stop alerts for the Dulcet group. Reply with only the button label to tap.",
+    "expected": "Mute"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Scan, Print, Copy. Goal: Make a paper version of a document. Reply with only the button label to tap.",
+    "expected": "Print"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Dark, Light, System. Goal: Match the device theme automatically. Reply with only the button label to tap.",
+    "expected": "System"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Cancel, Retry, Help. Goal: Attempt a failed upload one more time. Reply with only the button label to tap.",
+    "expected": "Retry"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: Oslo / Add / Cities / Weather. Write the forward path with > between labels.",
+    "expected": "Weather > Cities > Add > Oslo"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: Enable / 07:23 / Alarm / Clock. Write the forward path with > between labels.",
+    "expected": "Clock > Alarm > 07:23 > Enable"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: Play / Cello / Albums / Music. Write the forward path with > between labels.",
+    "expected": "Music > Albums > Cello > Play"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: Send / Picnic / Drafts / Mail. Write the forward path with > between labels.",
+    "expected": "Mail > Drafts > Picnic > Send"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: Directions / Bakery / Saved / Maps. Write the forward path with > between labels.",
+    "expected": "Maps > Saved > Bakery > Directions"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: Save / Edit / Lili / Contacts. Write the forward path with > between labels.",
+    "expected": "Contacts > Lili > Edit > Save"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: On / Saver / Battery / Settings. Write the forward path with > between labels.",
+    "expected": "Settings > Battery > Saver > On"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android route shown backwards: Print / Sketch / Downloads / Files. Write the forward path with > between labels.",
+    "expected": "Files > Downloads > Sketch > Print"
+  },
+  {
+    "group": "reading",
+    "prompt": "Etta brought peaches. Amin brought grapes. Who brought peaches?\nAnswer only, no explanation.",
+    "expected": "Etta"
+  },
+  {
+    "group": "reading",
+    "prompt": "The vessel docked at Galway after leaving Cadiz. Where did it dock?\nAnswer only, no explanation.",
+    "expected": "Galway"
+  },
+  {
+    "group": "reading",
+    "prompt": "A brass ring is inside a sock. A bead is in a cup. What is in the cup?\nAnswer only, no explanation.",
+    "expected": "bead"
+  },
+  {
+    "group": "reading",
+    "prompt": "The Yarrow class starts in March and ends in July. Which month does it end?\nAnswer only, no explanation.",
+    "expected": "July"
+  },
+  {
+    "group": "reading",
+    "prompt": "Tavi painted a wall grey and a chair orange. What color was the chair?\nAnswer only, no explanation.",
+    "expected": "orange"
+  },
+  {
+    "group": "reading",
+    "prompt": "Mo put the pass on shelf H and the ticket on shelf V. Which shelf has the pass?\nAnswer only, no explanation.",
+    "expected": "H"
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nix parade was postponed from Wednesday to Sunday. On which day will it now occur?\nAnswer only, no explanation.",
+    "expected": "Sunday"
+  },
+  {
+    "group": "reading",
+    "prompt": "Kian gave Uma a peach and Drew a plum. Who received the plum?\nAnswer only, no explanation.",
+    "expected": "Drew"
+  },
+  {
+    "group": "math",
+    "prompt": "A tray holds 16 muffins. I add 9 and sell 7. How many remain?\nAnswer only, no explanation.",
+    "expected": "18"
+  },
+  {
+    "group": "math",
+    "prompt": "How much is 92 minus 35?\nAnswer only, no explanation.",
+    "expected": "57"
+  },
+  {
+    "group": "math",
+    "prompt": "Four teams each bring 13 flags. How many flags altogether?\nAnswer only, no explanation.",
+    "expected": "52"
+  },
+  {
+    "group": "math",
+    "prompt": "Divide 72 coins equally between 9 people. How many each?\nAnswer only, no explanation.",
+    "expected": "8"
+  },
+  {
+    "group": "math",
+    "prompt": "A train leaves at 16:48 and travels 29 minutes. Arrival in HH:MM?\nAnswer only, no explanation.",
+    "expected": "17:17"
+  },
+  {
+    "group": "math",
+    "prompt": "What is half of 86?\nAnswer only, no explanation.",
+    "expected": "43"
+  },
+  {
+    "group": "math",
+    "prompt": "A rectangle is 7 cm by 12 cm. Area in square cm?\nAnswer only, no explanation.",
+    "expected": "84"
+  },
+  {
+    "group": "math",
+    "prompt": "A stamp costs 6 cents. How many cents do 11 stamps cost?\nAnswer only, no explanation.",
+    "expected": "66"
+  },
+  {
+    "group": "logic",
+    "prompt": "Every nelf glows. Yubi is a nelf. Does Yubi glow? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes"
+  },
+  {
+    "group": "logic",
+    "prompt": "No blems have horns. Kobi is a blem. Does Kobi have horns? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no"
+  },
+  {
+    "group": "logic",
+    "prompt": "A sash is violet or cream. It is not cream. What color is it?\nAnswer only, no explanation.",
+    "expected": "violet"
+  },
+  {
+    "group": "logic",
+    "prompt": "Reva ran faster than Neri. Neri ran faster than Hugo. Who ran slowest?\nAnswer only, no explanation.",
+    "expected": "Hugo"
+  },
+  {
+    "group": "logic",
+    "prompt": "What day comes three days after Tuesday?\nAnswer only, no explanation.",
+    "expected": "Friday"
+  },
+  {
+    "group": "logic",
+    "prompt": "If the hatch is locked then the lamp is off. The lamp is on. Can the hatch be locked? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no"
+  },
+  {
+    "group": "logic",
+    "prompt": "First comes Pio, followed by Tia and then Odo. Who is in the middle?\nAnswer only, no explanation.",
+    "expected": "Tia"
+  },
+  {
+    "group": "logic",
+    "prompt": "Bim is south of Nao. Is Nao north or south of Bim?\nAnswer only, no explanation.",
+    "expected": "north"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('orchard'[2:5])\nAnswer only, no explanation.",
+    "expected": "cha"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(51 % 8)\nAnswer only, no explanation.",
+    "expected": "3"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([7,4,4,2,1,7])))\nAnswer only, no explanation.",
+    "expected": "4"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('ripple'.count('p'))\nAnswer only, no explanation.",
+    "expected": "2"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(1, 10, 3)))\nAnswer only, no explanation.",
+    "expected": "12"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([55, 81, 46, 10][-2])\nAnswer only, no explanation.",
+    "expected": "46"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('jasmin'.upper())\nAnswer only, no explanation.",
+    "expected": "JASMIN"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(22 // 5 + 9)\nAnswer only, no explanation.",
+    "expected": "13"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Return only the second word: frosty hill comet.",
+    "expected": "hill"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Convert LAGOON to lowercase.",
+    "expected": "lagoon"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Reverse the letters in sulam.",
+    "expected": "malus"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy this identifier exactly: F8-NY2.",
+    "expected": "F8-NY2"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Provide the capital initials of Bronze Hazel Reef without spaces.",
+    "expected": "BHR"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Combine these fragments without spaces: pi na zu.",
+    "expected": "pinazu"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Output only the last four digits of 4759306.",
+    "expected": "9306"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Change each v in bvcvd to t.",
+    "expected": "btctd"
+  }
+]

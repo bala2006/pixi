@@ -1,0 +1,10 @@
+{
+  "model": "nested Pixel2",
+  "depth": 12,
+  "width": 512,
+  "flash": "top 1 of 10",
+  "pro": "top 2 of 15",
+  "teacher": null,
+  "teacher_revision": null,
+  "teacher_sha256": null
+}

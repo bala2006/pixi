@@ -1,0 +1,12 @@
+{'missing_keys': [], 'unexpected_keys': [], 'mismatched_keys': [], 'error_msgs': []}
+verified NVIDIA GeForce RTX 4050 Laptop GPU
+0 0
+8 0
+16 4
+24 3
+32 0
+40 8
+48 5
+56 4
+64 0
+72 1

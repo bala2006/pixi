@@ -1,0 +1,86 @@
+[
+  {
+    "name": "checkpoints.json",
+    "bytes": 371,
+    "sha256": "ef1434a5bac7f3cec6c9e6009eeeaf7c5d17f78d03bdddf7fcf9796abe6868e9",
+    "path": "checkpoints.json"
+  },
+  {
+    "name": "config.json",
+    "bytes": 440,
+    "sha256": "3f2b7af42f85b6575e2611feb51793b20c698c4bc4a72e581843c6c5305b9d11",
+    "path": "config.json"
+  },
+  {
+    "name": "data-manifest.json",
+    "bytes": 745,
+    "sha256": "650b798381c9b7d34f147fa73f4cc14afe9b944136b0bb92a890a2b5b61c6750",
+    "path": "data-manifest.json"
+  },
+  {
+    "name": "decision.md",
+    "bytes": 199,
+    "sha256": "d54e020b463447bf4cba896b5601952f9dced75c96a4ef71a2f42a67ec3bdd21",
+    "path": "decision.md"
+  },
+  {
+    "name": "environment.json",
+    "bytes": 207,
+    "sha256": "6849363954b877f800a88f05a8b47b9df94d5927b3c66c723e92766ace13d9e8",
+    "path": "environment.json"
+  },
+  {
+    "name": "e-flash.jsonl",
+    "bytes": 19470,
+    "sha256": "82107949c3cdf64facc0c3f7a1cc98c51ac15b2956f266e27faa6d7b10da62dd",
+    "path": "evaluation/e-flash.jsonl"
+  },
+  {
+    "name": "e-pro.jsonl",
+    "bytes": 19527,
+    "sha256": "0e2af01aa16098b3befc30a15abc3ffd3400a1042d9e212308d7bf02892368b1",
+    "path": "evaluation/e-pro.jsonl"
+  },
+  {
+    "name": "summary.json",
+    "bytes": 261,
+    "sha256": "374e51e0f559e9ab46bce3a11809ff7db189c47bc8d7bf83f0e7667037d2ecce",
+    "path": "evaluation/summary.json"
+  },
+  {
+    "name": "execution.log.txt",
+    "bytes": 3385,
+    "sha256": "c7b7a68783006217d4c39bc1c6de44135a11c81555c70c35a073fe6a2883fa64",
+    "path": "execution.log.txt"
+  },
+  {
+    "name": "metrics.json",
+    "bytes": 3135,
+    "sha256": "d811d43ddc64a31674af28634255bbb0134de4a3ea48efd3ac4a6fa91f58cbf7",
+    "path": "metrics.json"
+  },
+  {
+    "name": "model-manifest.json",
+    "bytes": 313,
+    "sha256": "3a5aa6f2381c3c6706dd0e39f887c9363cfe0b44965ec2cc4bd084d3a4107937",
+    "path": "model-manifest.json"
+  },
+  {
+    "name": "README.md",
+    "bytes": 457,
+    "sha256": "58f35b3736115b3da446d0585668ab90b92952ba9bededc421fc0d0a5a163286",
+    "path": "README.md"
+  },
+  {
+    "name": "REPRODUCE.md",
+    "bytes": 56,
+    "sha256": "e5aa89121a5adcb0cab95c37526a2fce28796df57a64c1ca59335de0cb9fcefb",
+    "path": "REPRODUCE.md"
+  },
+  {
+    "name": "run.json",
+    "bytes": 519,
+    "sha256": "51a8261080f5ea6f839640ef3b2cda2762dfff27523507ba9766f66eab439ca6",
+    "path": "run.json"
+  }
+]

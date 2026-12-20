@@ -1,0 +1,3650 @@
+[
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Rustle Weather app",
+    "expected": {
+      "action": "open_app",
+      "app": "Rustle Weather"
+    },
+    "Parent Pro": {
+      "answer": "Network the Rustle Weather app",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Napole Weather app",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Parchment Inbox app",
+    "expected": {
+      "action": "open_app",
+      "app": "Parchment Inbox"
+    },
+    "Parent Pro": {
+      "answer": "AppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppAppApp",
+      "correct": false,
+      "hit_limit": true
+    },
+    "Parent Flash": {
+      "answer": "Enter the Parchment Inbox app",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pup\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Velvet Rides app",
+    "expected": {
+      "action": "open_app",
+      "app": "Velvet Rides"
+    },
+    "Parent Pro": {
+      "answer": "Napvet Rides app",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Python for: Open the Velvet Rides app",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"P\", \"app\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pup\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Dune Audio app",
+    "expected": {
+      "action": "open_app",
+      "app": "Dune Audio"
+    },
+    "Parent Pro": {
+      "answer": "Napole Audio app",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Napole Audio app",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the Prism fares tab",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the Prism fares tab"
+    },
+    "Parent Pro": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Put the Prism fares tab",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Prism fares tab\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Prism fares tab\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Prism fares tab\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Prism fares tab\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Linden trips button",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Linden trips button"
+    },
+    "Parent Pro": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the\ub4e4 trips button\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the\ub4e4 trips button\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the\ub4e4 trips button\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the\ub4e4 trips button\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the\ub4e4 trips button\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Magenta playlist",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Magenta playlist"
+    },
+    "Parent Pro": {
+      "answer": "Nintendo action Python",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "The Magenta",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Magenta!\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Poppy route badge",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Poppy route badge"
+    },
+    "Parent Pro": {
+      "answer": "Tank on the Poppy route banner",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Tent on the Poppy route banner",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Poppy route banner\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Poppy route banner\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Poppy route banner\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Poppy route banner\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Poppy route\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "\": \"Safe\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Willow fare card",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Willow fare card"
+    },
+    "Parent Pro": {
+      "answer": "Mayow fare card",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Mayow",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Willow fare card\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Willow fare card\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Lunar audio clip",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Lunar audio clip"
+    },
+    "Parent Pro": {
+      "answer": "Tayar audio clip",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Tayar audio clip",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Daisy totals tile",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Daisy totals tile"
+    },
+    "Parent Pro": {
+      "answer": "iTunes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Pick and hold the Daisy totals tile",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"click\", \"direction\": \"click\", \"direction\": \"click\", \"direction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Zinnia profile",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Zinnia profile"
+    },
+    "Parent Pro": {
+      "answer": "Zinnia profile",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Zinnia profile",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Zinnia profile\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Zinnia profile\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Zinnia profile\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\", \"long_press\",",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press on the Zinnia profile\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    },
+    "Parent Pro": {
+      "answer": "scroll right in the Russet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Theet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    },
+    "Parent Pro": {
+      "answer": "The Russet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "The Russet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    },
+    "Parent Pro": {
+      "answer": "The Russet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "The Russet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Russet news feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    },
+    "Parent Pro": {
+      "answer": "The Russet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Theet news feed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Details, Snooze, Dismiss. Goal: Remind me about the Dover call later. Reply with only the button label to tap.",
+    "expected": "Snooze",
+    "Parent Pro": {
+      "answer": "puzzles",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "puzzles",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Purely put the button label on the screen button.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Purely put the button label in the screen.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click: Use the Dover call later.\"",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Disclaimer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Rotate, Compress, Rename. Goal: Reduce the size of my Pinecone video. Reply with only the button label to tap.",
+    "expected": "Compress",
+    "Parent Pro": {
+      "answer": "Pine cone",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Pine cone",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Pipeper: Remove the color of the eye.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Pipeper: Remove the color of my Pinecone video.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Pipeper: Remove the color of the screen.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Pipeper: Remove the color of my Pinecone video.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Cancel, Overwrite, Keep both. Goal: Retain both versions of my Azure design. Reply with only the button label to tap.",
+    "expected": "Keep both",
+    "Parent Pro": {
+      "answer": "not",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "If you want to use the button label, use the button label to tap.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "No. Every time you want to use the app, you can use the app",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "If you want to use the button label, you can use the button label to",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "If you want to use the app, you can use the app to open the",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Block, Report, Allow. Goal: Stop this user from contacting me again. Reply with only the button label to tap.",
+    "expected": "Block",
+    "Parent Pro": {
+      "answer": "Block",
+      "correct": true,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Block",
+      "correct": true,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "If you want to use the button label, use the button label to tap.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "Add the button label to tap.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Block",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Accept, Decline, Maybe. Goal: Confirm I will attend the River dinner. Reply with only the button label to tap.",
+    "expected": "Accept",
+    "Parent Pro": {
+      "answer": "Rear",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Rend",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "If you want to add a new button, you can add a new button to",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "If you want to read the word \"Rear\" in the \"Rear",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "If you want to add a new button, you can add a new button to",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "If you want to read the word \"safe\" in the \"safe",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Respect",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Reaction",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reply, Forward, Delete. Goal: Send this message on to a different person. Reply with only the button label to tap.",
+    "expected": "Forward",
+    "Parent Pro": {
+      "answer": "Explanation: Send this message",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Execute",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"target\": \"click\", \"target\": \"Click on the button label to",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Start, Reset, Lap. Goal: Set the stopped stopwatch back to zero. Reply with only the button label to tap.",
+    "expected": "Reset",
+    "Parent Pro": {
+      "answer": "touch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "touch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "If the button label is not in the right place, then click on the right",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Monthly, Weekly, Daily. Goal: Repeat the Lumen task every day. Reply with only the button label to tap.",
+    "expected": "Daily",
+    "Parent Pro": {
+      "answer": "Made: Repeat the Lumen task every day.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Might",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Pulse: Repeat the Lumen task every day.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Pure, Daily.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Practically put the button label on the screen button.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Pure: Repeat the Lumen task every day.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Made: Repeat the Lumen task every day",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Landscape, Portrait, Auto. Goal: Fix the view to be wider than tall. Reply with only the button label to tap.",
+    "expected": "Landscape",
+    "Parent Pro": {
+      "answer": "Apply",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Apply",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the view",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"action: Use the view to be wider than tall.\"",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Select all, Paste, Cut. Goal: Insert the text I just copied. Reply with only the button label to tap.",
+    "expected": "Paste",
+    "Parent Pro": {
+      "answer": "Add the text I just picked.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Add the text I just used to add to the text I just used to add",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Pro": {
+      "answer": "If you want to add the text I just picked up, you can add the",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "Practite: Select all, Paste, Cut. Goal: Insert the text",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\", \"target_instruction\": \"Click on the text",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\", \"target_instruction\": \"Click on the text",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Brightness, Language, Sound. Goal: Change the system text to Spanish. Reply with only the button label to tap.",
+    "expected": "Language",
+    "Parent Pro": {
+      "answer": "Game: Change the system text",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Game Text",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Spanish",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Spanish",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Zoom out, Zoom in, Compass. Goal: Make the labels on the dune map larger. Reply with only the button label to tap.",
+    "expected": "Zoom in",
+    "Parent Pro": {
+      "answer": "iTunes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "iTunes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "{\"click\": \"click\", \"target_instruction\": \"Click on the tab",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\", \"target_instruction\": \"Click on the tab",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Uninstall, Force stop, Open. Goal: Remove the Cobalt app from this device. Reply with only the button label to tap.",
+    "expected": "Uninstall",
+    "Parent Pro": {
+      "answer": "Napoleon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "If the Cobalt app is not in use, use the same button label to",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "If the chip is open, open, open, open, open, open,",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Uninstall",
+      "correct": true,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Uninstall",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Upload, Edit, Download. Goal: Save the online Briar track to my phone. Reply with only the button label to tap.",
+    "expected": "Download",
+    "Parent Pro": {
+      "answer": "Napoleon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Napole",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Practically put the button label on the screen button.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Pipe the online climbedar track to my phone.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Pipe the online climbed in the middle of the screen.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Save the online climbed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Save the online climbedar",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Sort, Filter, Add. Goal: Hide all completed tasks from this view. Reply with only the button label to tap.",
+    "expected": "Filter",
+    "Parent Pro": {
+      "answer": "Touch, Spot, Add. Goal: Touch all finished tasks",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Touch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"click\": \"click\": \"Click\": \"Click\": \"Click\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Silent, Vibrate, Ring. Goal: Get tactile alerts without sound. Reply with only the button label to tap.",
+    "expected": "Vibrate",
+    "Parent Pro": {
+      "answer": "puzzile alerts",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "piano",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Practicing: Use the button label to tap.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Purely open the screen button button button button button button button button button button",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "Practicing: Use a handheld device to open the screen button.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Purely open the screen button button button button button button button button button button",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Reflection",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Reflection",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Save / Rotate / Edit / Willow / Gallery. Give the forward sequence using > between labels.",
+    "expected": "Gallery > Willow > Edit > Rotate > Save",
+    "Parent Pro": {
+      "answer": "The Save / Rotate / Rotate / Rotate / Rotate / Rotate / Rotate / Rotate / Rotate / Rotate / Rotate",
+      "correct": false,
+      "hit_limit": true
+    },
+    "Parent Flash": {
+      "answer": "The next",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\" is used to create a new set of text.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\" is used to create a new set of text.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\" is used to create a new set of text files.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\" is used to create a new set of text.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Create > 1/2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Create > 1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Kira / Recipients / Compose / Mail. Give the forward sequence using > between labels.",
+    "expected": "Mail > Compose > Recipients > Kira",
+    "Parent Pro": {
+      "answer": "iTunes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "iTunes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\" is also included in the following section:\n      return \"1\"",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\" is used to create a new set of 2 different sets of 2 different sets of 2 different sets of 2 different sets of",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"action\" is used to create a new set of 2 different sets of 2 different sets of 2 different sets of 2 different sets of",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"action\" is a list of the following:\n            \"1\" name=\"1\" name=\"1\" name=\"1\" name=\"1\" name=\"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Mira",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Tibet",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Start / 08:30 / Timer / Clock. Give the forward sequence using > between labels.",
+    "expected": "Clock > Timer > 08:30 > Start",
+    "Parent Pro": {
+      "answer": "<if",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "<if",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "1. Click on the first button at the top of the screen.\n2. Click on the first button at the top of the screen.\n3. Click on",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "1. Click on the first option.\n2. Click on the first option.\n3. Click on the first option.\n4. Click on the first option.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "1. Click on the return option\n2. Click on the return option\n3. Click on the return option\n4. Click on the return option",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "1. Click on the return version\n2. Click on the return version\n3. Click on the return version\n4. Click on the return version",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "1. Click on the next button to view the next button to view the next button to view the next button to view the next button to view the next button",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Chimes / Ringtone / Sound / Settings. Give the forward sequence using > between labels.",
+    "expected": "Settings > Sound > Ringtone > Chimes",
+    "Parent Pro": {
+      "answer": "network",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "north",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\" is used to create a new set of 3D models.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\" is used to create a new set of 2 different sets of 2 different sets of 2 different sets of 2 different sets of",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "{\"action\" is the same as the same as the same as the same as the same as the same as the same as the same as the same as the",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "{\"action\" is used to create a new set of 3D models.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "The next sequence is included in the next sequence.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Temporal",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Bluetooth / Share / Birchwood / Files. Give the forward sequence using > between labels.",
+    "expected": "Files > Birchwood > Share > Bluetooth",
+    "Parent Pro": {
+      "answer": "networks",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "north",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\" is used to create a new set of 3D models.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\" is used to create a new set of 3D models.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\" is a list of the following:\n            \"http\" name=\"http\" name=\"http\" name=\"http\" name=\"http\" name=\"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "1. Click on the next page to see if the next page is not in the next page.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "1. Click on the next button to view the next button.\n2. Click on the next button to view the next button.\n4. Click on the next",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Workshop / Add / June 4 / Calendar. Give the forward sequence using > between labels.",
+    "expected": "Calendar > June 4 > Add > Workshop",
+    "Parent Pro": {
+      "answer": "iTunes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "iTunes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\" is used to create a new set of text.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\" is used to create a new set of 3D models.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\" is used to create a new set of text.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\" is used to create a new set of 3 different categories of 3 different categories of 3 different categories of 3 different categories of",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "September 4",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Review / Photos / Storage / Settings. Give the forward sequence using > between labels.",
+    "expected": "Settings > Storage > Photos > Review",
+    "Parent Pro": {
+      "answer": "<if>",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "on the next",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\" is also included in the following section.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\" is used to create a new set of data sets.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\" is used to create a new set of data.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\" is used to create a new set of data sets.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Download > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click > Click >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Flash": {
+      "answer": "Download > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation. These steps are listed last to first: Save / Sunset / New / Journal. Give the forward sequence using > between labels.",
+    "expected": "Journal > New > Sunset > Save",
+    "Parent Pro": {
+      "answer": "The next sequence",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "The next",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "{\"action\" is used to create a new set of text.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "{\"action\" is used to create a new set of 3D models.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "{\"action\" is used to create a new set of text.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "{\"action\" is used to create a new set of 3D models.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "September",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "September",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Jori drives a van and Yana drives a truck. Who drives the truck?\nAnswer only, no explanation.",
+    "expected": "Yana",
+    "Parent Pro": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Nike",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Jori drives a truck.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Jori drives a truck.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Jori",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Vale hid a brass bell under the stairs and a flute under the bed. What is under the bed?\nAnswer only, no explanation.",
+    "expected": "flute",
+    "Parent Pro": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Vale hid a marble bell",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Vale",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Vale",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Lea served tea at noon and cider at dusk. Which drink was served at noon?\nAnswer only, no explanation.",
+    "expected": "tea",
+    "Parent Pro": {
+      "answer": "favorable",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "the drink",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Fantica",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "the drink was served at noon and cider at dusk",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Lea served tea at noon and cider at noon.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Lea served tea at noon and cider at dusk",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "the tea",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "the tea",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Crux team has nine painters and four cooks. How many cooks are there? Use digits.\nAnswer only, no explanation.",
+    "expected": "4",
+    "Parent Pro": {
+      "answer": "four",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "four",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "One",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "One",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "The Crux team",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Sol mailed a jar to Bea and a mug to Fen. Who received the jar?\nAnswer only, no explanation.",
+    "expected": "Bea",
+    "Parent Pro": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Lis.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Lis",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Mug",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The wren landed on a bench while the finch perched on a fence. Where did the wren land?\nAnswer only, no explanation.",
+    "expected": "bench",
+    "Parent Pro": {
+      "answer": "wren land",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "wren land",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "The wren land",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "The wren land was named",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "The wren land",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "The wren land was named",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "the finch",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "the finch perched",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Reed wore silver on Friday and pink on Sunday. What color did Reed wear on Sunday?\nAnswer only, no explanation.",
+    "expected": "pink",
+    "Parent Pro": {
+      "answer": "Fred",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Fine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Fred",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Fred",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Fred",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Fred",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Flight",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Flight",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Zuno show moved from Tuesday to Saturday. Which day is it now scheduled for?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "Parent Pro": {
+      "answer": "Mommy",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Saturday",
+      "correct": true,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Mommy",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Mommy",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Mommy",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Mommy",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Moon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Saturday",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A parcel has 18 red tiles and 14 blue tiles. How many tiles altogether?\nAnswer only, no explanation.",
+    "expected": "32",
+    "Parent Pro": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "14",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Mira splits 63 stamps evenly among 7 kids. How many per child?\nAnswer only, no explanation.",
+    "expected": "9",
+    "Parent Pro": {
+      "answer": "7",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "7",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "One of the children who had had had had had had had had had had had",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "One of the children who was in the class was in the class.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "One of the children who had had had had had had had had had had had",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "The number of items per child is 63 copies.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "63",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "63",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "What is 73 minus 28?\nAnswer only, no explanation.",
+    "expected": "45",
+    "Parent Pro": {
+      "answer": "73 minus 28",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "73 minus 28",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "73 minus 28",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "73 minus 28",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "73 minus 28",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "73 minus 28",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "73",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "73",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Each of six baskets contains eight apricots. How many apricots altogether?\nAnswer only, no explanation.",
+    "expected": "48",
+    "Parent Pro": {
+      "answer": "ten",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "ten",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "One",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "One of six baskets contains eight apricots.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "One of six baskets contains eight apricots.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "One of six baskets contains eight apricots.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "two",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "two",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "I left at 14:38 and walked for 17 minutes. What time did I arrive in HH:MM?\nAnswer only, no explanation.",
+    "expected": "14:55",
+    "Parent Pro": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "17 minutes.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "17 minutes.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "17 minutes.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "17 minutes.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "17 minutes",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "One quarter of 84 beans sprout. How many sprout?\nAnswer only, no explanation.",
+    "expected": "21",
+    "Parent Pro": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "The third",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "The third",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "84",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Ned has 27 tickets, sells 12 and receives 8. How many now?\nAnswer only, no explanation.",
+    "expected": "23",
+    "Parent Pro": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "27",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A square has side length 11 cm. What is its area in square cm?\nAnswer only, no explanation.",
+    "expected": "121",
+    "Parent Pro": {
+      "answer": "north",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "north",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "1.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "The square has side length 11 cm.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "The square has side length 11 cm.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "The square has side length 11 cm.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "1. 1. 1. 1. 1. 1",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Flash": {
+      "answer": "1.0",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "All drens fly. Tigo is a dren. Can Tigo fly? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Parent Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "not",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Paz finished ahead of Ula. Ula finished ahead of Gio. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Gio",
+    "Parent Pro": {
+      "answer": "Ula",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Ula",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Paz finished",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Gio",
+      "correct": true,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Gio",
+      "correct": true,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Gio",
+      "correct": true,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Paz",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Gio",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "The pin is black or white. It is not white. What color is it?\nAnswer only, no explanation.",
+    "expected": "black",
+    "Parent Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "black",
+      "correct": true,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "black",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "No trils are mammals. A jex is a tril. Is a jex a mammal? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Parent Pro": {
+      "answer": "morph",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "morph",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "No.",
+      "correct": true,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "No trils are mammals.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "No.",
+      "correct": true,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "No trils are mammals.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "What day is two days before Saturday?\nAnswer only, no explanation.",
+    "expected": "Thursday",
+    "Parent Pro": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "The red key must be used after the brass key. Which key must be used first? Answer with the material or color.\nAnswer only, no explanation.",
+    "expected": "brass",
+    "Parent Pro": {
+      "answer": "battery",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "battery",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "the copper key",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "The red key must be used first.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "The red key must be used first.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "The red key must be used first.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "color",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "print",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "A lit beacon means the tunnel is open. The beacon is lit. Is the tunnel open? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Parent Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "not entailment",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "no",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Lom lies north of Sek. Is Sek north or south of Lom?\nAnswer only, no explanation.",
+    "expected": "south",
+    "Parent Pro": {
+      "answer": "on o o o o o o o o o o o o o o o",
+      "correct": false,
+      "hit_limit": true
+    },
+    "Parent Flash": {
+      "answer": "north",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Lom",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('nectar'[2:5])\nAnswer only, no explanation.",
+    "expected": "cta",
+    "Parent Pro": {
+      "answer": "network",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "network",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "nine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "[2:5]",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "[2:5]",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "[2:5]",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(49 % 9)\nAnswer only, no explanation.",
+    "expected": "4",
+    "Parent Pro": {
+      "answer": "a Python code print",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "a Python code print",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "0",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([2,3,2,1,6])))\nAnswer only, no explanation.",
+    "expected": "4",
+    "Parent Pro": {
+      "answer": "nine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "print(len(set([2,3,3,3,3,",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Pro": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "[1,3,2,2,2,2,2,2",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('cocoa'.count('o'))\nAnswer only, no explanation.",
+    "expected": "2",
+    "Parent Pro": {
+      "answer": "nine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "print('cocoa'.count('o')\nAnswer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "No. Every time the code is written, the code is written, the code",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "from the \"docoa\"",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(2,11,3)))\nAnswer only, no explanation.",
+    "expected": "15",
+    "Parent Pro": {
+      "answer": "nine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "nine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "No",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([42,18,29,11][-3])\nAnswer only, no explanation.",
+    "expected": "18",
+    "Parent Pro": {
+      "answer": "python",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "print([42,18,29,19,19,19,19,",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Pro": {
+      "answer": "[42,18,29,29,29,29,29,29",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "[42,18,29,11]",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "[42,18,29,29,29,29,29,29",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "[42,18,29,29,29,29,29,29",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "32",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('thorn'.upper())\nAnswer only, no explanation.",
+    "expected": "THORN",
+    "Parent Pro": {
+      "answer": "print('thorn'.upper')\nAnswer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "print('thorn'.upper')\nAnswer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "No.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "No. Every time you have read the code, you have to read the code",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "No. Every time you write, you can write the code.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(17 // 5 + 8)\nAnswer only, no explanation.",
+    "expected": "11",
+    "Parent Pro": {
+      "answer": "nine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "print(17 // 5",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give only the third word: desert amber orchid noon.",
+    "expected": "orchid",
+    "Parent Pro": {
+      "answer": "toward",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "toward",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Purely, the third word is \"dirty\" or \"dirty",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "Purely, the third word is \"directionally\" or \"d",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "Purely, the third word is \"direction\" or \"direction",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "Purely, the third word is a beautiful, beautiful flower.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Palm",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Palm",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Convert IVORY into lowercase.",
+    "expected": "ivory",
+    "Parent Pro": {
+      "answer": "<case",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "<case",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Add IVORY into lowercase.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Add IVORY into lowercase.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Add IVORY into lowercase.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Add IVORY into lowercase.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Spell tunef backwards.",
+    "expected": "fenut",
+    "Parent Pro": {
+      "answer": "Spell tunef backwards",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "Spell tunef backwards",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Spell tunef backwards.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Flash": {
+      "answer": "Spell tunef backwards.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Spell tunef backwards.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Flash": {
+      "answer": "Spell tunef backwards.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "Spell tunef",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Spell tunef",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy this code exactly: Q6-HV8.",
+    "expected": "Q6-HV8",
+    "Parent Pro": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Add 2.0.0.0.0.0.0.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "Add 2.0.0.0.0.0.0.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "Add 2.0.0.0.0.0.0.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "Add 2.0.0.0.0.0.0.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "R6-HV8",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give the uppercase initials of Coral Tulip Pine without spaces.",
+    "expected": "CTP",
+    "Parent Pro": {
+      "answer": "Polar Tulip Pine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "A reef Tulip Pine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "The uppercase initials of coral Tulip Pine are the most important species in",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "The uppercase initials of coral Tulip Pine are 1-1-",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "The uppercase initials of coral Tulip Pine are the most important species of",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "The uppercase initials of coral Tulip Pine are 3D3D",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Palmip Pine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Palmip Pine",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Join these pieces without spaces: la nu ko.",
+    "expected": "lanuko",
+    "Parent Pro": {
+      "answer": "nnnnnnnnnnnnnnnn",
+      "correct": false,
+      "hit_limit": true
+    },
+    "Parent Flash": {
+      "answer": "nnnnnnnnnnnnnnnn",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Pro": {
+      "answer": "1. Click on the \"Add\" button\n2. Click on the \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "1. Go back to the top of the screen\n2. Go back to",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "1. Click on the search bar at the top of the screen\n2.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "1. Go back to the room\n2. Go back to the room",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Wii",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Output just the first four digits of 9043715.",
+    "expected": "9043",
+    "Parent Pro": {
+      "answer": "jumped 0.5.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "A6431",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Add 172172172172172172172172172172172172172172",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "Add 4.0.0.0.0.0.0.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Pro": {
+      "answer": "Add 4 each time. Next, add 4 each time. Next,",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "Add 4 each time. Next, add 4 each time. Next,",
+      "correct": false,
+      "hit_limit": true
+    },
+    "C Pro": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "Square",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Change every q in mqnqk to r.",
+    "expected": "mrnrk",
+    "Parent Pro": {
+      "answer": "nqnqk",
+      "correct": false,
+      "hit_limit": false
+    },
+    "Parent Flash": {
+      "answer": "mqnqk",
+      "correct": false,
+      "hit_limit": false
+    },
+    "A Pro": {
+      "answer": "Add 1/2/2/2/2/2/2/",
+      "correct": false,
+      "hit_limit": true
+    },
+    "A Flash": {
+      "answer": "Answer: 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "B Pro": {
+      "answer": "Add 2\nAdd 2\nAdd 2\nAdd 2",
+      "correct": false,
+      "hit_limit": true
+    },
+    "B Flash": {
+      "answer": "Add 2\nAdd 2\nAdd 2\nAdd 2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Pro": {
+      "answer": "d = 0",
+      "correct": false,
+      "hit_limit": false
+    },
+    "C Flash": {
+      "answer": "d = 0",
+      "correct": false,
+      "hit_limit": false
+    }
+  }
+]

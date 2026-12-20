@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "dec20-guarded-v2",
+  "attempt": "guarded-v2",
+  "provider": "Kaggle",
+  "status": "CANCEL_ACKNOWLEDGED",
+  "base_revision": "150d15c89d711e5bf42d3fdd6bafedafd23f85dc",
+  "start_utc": null,
+  "end_utc": null,
+  "exploratory": true,
+  "url": "https://www.kaggle.com/code/sekhar826/pixi-2-guarded-production-12544-dec20",
+  "version": 2,
+  "seconds_budget": 28800
+}

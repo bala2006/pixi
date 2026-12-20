@@ -1,0 +1,15 @@
+{
+  "batch": 8,
+  "lr": 1e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "precision": "FP16 AMP",
+  "clip": 1,
+  "seed": 42,
+  "flash": 0.45,
+  "pro": 0.55,
+  "aux": 0.01,
+  "method": "New 6,400-row pool and gated top-16 distillation. Missing teacher BOS, padding in auxiliary routing loss. Superseded.",
+  "source": "experiments/pixel2/local-screen-dec20",
+  "microbatches": 4
+}

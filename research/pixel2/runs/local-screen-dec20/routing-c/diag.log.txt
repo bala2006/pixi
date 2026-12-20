@@ -1,0 +1,11 @@
+padding 106227 268316 teacher 7089 0 326
+parent
+False mass 0.46761828660964966 extra 0.0 unused 0 max layer share 0.24625959992408752
+[('target', 'long', -5.15, 'long'), ('Block', 'Stop', 0.278, 'Block'), ('S', 'M', 0.216, 'S'), ('G', 'P', 2.86, 'U'), ('black', 'ent', -2.409, 'not'), ('yes', 'no', -6.419, 'not')]
+True mass 0.542979896068573 extra 0.544985830783844 unused 0 max layer share 0.17044076323509216
+[('target', 'long', -5.873, 'long'), ('Block', 'Stop', 0.076, 'Block'), ('S', 'M', -0.397, 'M'), ('G', 'P', 2.377, 'U'), ('black', 'ent', -1.714, 'not'), ('yes', 'no', -6.33, 'not')]
+C
+False mass 0.47756436467170715 extra 0.0 unused 0 max layer share 0.26769107580184937
+[('target', 'long', 0.252, 'target'), ('Block', 'Stop', 0.122, 'Block'), ('S', 'M', 0.252, 'S'), ('G', 'P', 0.176, 'G'), ('black', 'ent', 0.58, 'black'), ('yes', 'no', 0.028, 'yes')]
+True mass 0.5522816777229309 extra 0.5176910161972046 unused 0 max layer share 0.1882329136133194
+[('target', 'long', -0.173, 'long'), ('Block', 'Stop', -0.473, 'Stop'), ('S', 'M', -0.14, 'M'), ('G', 'P', -0.32, 'P'), ('black', 'ent', -0.007, 'ent'), ('yes', 'no', -0.364, 'no')]

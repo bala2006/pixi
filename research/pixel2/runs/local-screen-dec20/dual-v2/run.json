@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "dec20-dual-v2",
+  "attempt": "dual-v2",
+  "provider": "Kaggle",
+  "status": "CANCEL_ACKNOWLEDGED",
+  "base_revision": "150d15c89d711e5bf42d3fdd6bafedafd23f85dc",
+  "start_utc": null,
+  "end_utc": null,
+  "exploratory": true,
+  "url": "https://www.kaggle.com/code/sekhar826/pixi-50k-dual-screen-12544-dec20",
+  "version": 2,
+  "seconds_budget": 2400
+}

@@ -1,0 +1,83 @@
+{
+  "train": {
+    "sha256": "2d11218d62503f730a2ecf077e2b7eac5b8bd3bf46abb566abd79d7271ee1bf1",
+    "rows": 50000,
+    "domains": {
+      "actions": 5000,
+      "code": 5000,
+      "instruction": 4000,
+      "reasoning": 7500,
+      "story": 1500,
+      "navigation": 7500,
+      "qa": 6000,
+      "chat": 2500,
+      "math": 5000,
+      "safety": 2000,
+      "science": 4000
+    },
+    "sources": {
+      "android": 12500,
+      "trace": 4652,
+      "dolly": 4000,
+      "logic": 7500,
+      "story": 1500,
+      "qa": 6000,
+      "chat": 2500,
+      "code": 348,
+      "math": 5000,
+      "safety": 1450,
+      "physics": 804,
+      "challenge": 1063,
+      "arc": 2133,
+      "recovery": 550
+    },
+    "max_input": 256,
+    "mean_input": 93.06478
+  },
+  "dev": {
+    "sha256": "82fcd098b0af291927f5f2e1e8d5a41ef67d63325e9fa9d3fc4486dcb64ac98a",
+    "rows": 550,
+    "domains": {
+      "actions": 50,
+      "science": 50,
+      "code": 50,
+      "qa": 50,
+      "safety": 50,
+      "chat": 50,
+      "story": 50,
+      "reasoning": 50,
+      "instruction": 50,
+      "math": 50,
+      "navigation": 50
+    },
+    "sources": {
+      "android": 100,
+      "challenge": 50,
+      "code": 21,
+      "qa": 50,
+      "safety": 50,
+      "chat": 50,
+      "trace": 29,
+      "story": 50,
+      "logic": 50,
+      "dolly": 50,
+      "math": 50
+    },
+    "max_input": 256,
+    "mean_input": 100.77636363636364
+  },
+  "tokens_sha256": "b2d0213969cf0a7d6edb2909b7c05448fbc03651f9c9d1ee9fbc386b107e2188",
+  "source_hashes": {
+    "android": "7d52121e3f3be05795e6c86d8df715e76e8db4a1d6f25ad3a7c7fc6c59ac4896",
+    "arc": "b315db8a4be597dc7daa50a4e70d48dd7c990c32085629e6ccd8c926beaa80b5",
+    "challenge": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb",
+    "chat": "286a6e9a5a413b3272ae9c0b5a20d327983dea1c24342ae28cb244a6da65185c",
+    "code": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae",
+    "dolly": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec",
+    "math": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+    "qa": "ea7f52bac024f6b1bdc7aaa2a4ee302cba8c2fdc8d4a235cf18a9a5196b6175b",
+    "safety": "154fba82c71d9fa73abd2ca5588a198e693ddc816c83444df180a22f613e02f6",
+    "story": "126caec53743db929faa0f34fd31a5ced7cdbff3b18a13d19b0bc66728db64f8",
+    "tok": "df1d8d5ec5d091b460562ffd545e4a5e91d17d4a0db7ebe733be34ed374377bd"
+  }
+}

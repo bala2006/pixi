@@ -1,0 +1,10 @@
+{
+  "name": "pixi-experiment-E.pt",
+  "bytes": 1942403771,
+  "sha256": "00b87224885ea4c3d66b2f648cb40e836c3eb78bff0d84e013819e87fda15b4d",
+  "step": 13723,
+  "parent": "dec7f817eb66c83ab0f4040c7a536858eca23873f02561fdad86840404832277",
+  "access": "local owner only",
+  "verification": "save and model reload; evaluator checks SHA-256",
+  "remote_copy": null
+}

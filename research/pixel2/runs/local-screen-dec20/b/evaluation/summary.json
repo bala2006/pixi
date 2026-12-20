@@ -1,0 +1,12 @@
+{
+  "correct_out_of_80": {
+    "first-Flash": 3,
+    "first-Pro": 4,
+    "c-Flash": 2,
+    "c-Pro": 2,
+    "d-Flash": 3,
+    "d-Pro": 4
+  },
+  "decoding": "greedy; 48/32/16 token caps for action/plan/other; exact scoring in score scripts",
+  "uncertainty": "Single run. Repeated task templates. Same questions across modes."
+}

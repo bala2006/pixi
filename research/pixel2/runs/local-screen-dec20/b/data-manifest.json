@@ -1,0 +1,9 @@
+{
+  "sha256": "2d11218d62503f730a2ecf077e2b7eac5b8bd3bf46abb566abd79d7271ee1bf1",
+  "order_sha256": null,
+  "examples": 3568,
+  "supervised_tokens": 141156,
+  "mix": null,
+  "sources": "experiments/pixel2/local-screen-dec20/sources.md",
+  "original_pool": "research/pixel2/runs/local-screen-dec20/validation.json"
+}

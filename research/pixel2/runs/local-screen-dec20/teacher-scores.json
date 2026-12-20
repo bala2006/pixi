@@ -1,0 +1,273 @@
+{
+  "scores": {
+    "all": {
+      "n": 80,
+      "correct": {
+        "Teacher": 25,
+        "D Flash": 10,
+        "D Pro": 10
+      },
+      "both_correct": {
+        "D Flash": 5,
+        "D Pro": 4
+      },
+      "limits": {
+        "Teacher": 17,
+        "D Flash": 9,
+        "D Pro": 8
+      }
+    },
+    "action": {
+      "n": 16,
+      "correct": {
+        "Teacher": 0,
+        "D Flash": 4,
+        "D Pro": 3
+      },
+      "both_correct": {
+        "D Flash": 0,
+        "D Pro": 0
+      },
+      "limits": {
+        "Teacher": 16,
+        "D Flash": 7,
+        "D Pro": 7
+      }
+    },
+    "screen": {
+      "n": 16,
+      "correct": {
+        "Teacher": 7,
+        "D Flash": 1,
+        "D Pro": 2
+      },
+      "both_correct": {
+        "D Flash": 1,
+        "D Pro": 1
+      },
+      "limits": {
+        "Teacher": 0,
+        "D Flash": 0,
+        "D Pro": 0
+      }
+    },
+    "plan": {
+      "n": 8,
+      "correct": {
+        "Teacher": 0,
+        "D Flash": 0,
+        "D Pro": 0
+      },
+      "both_correct": {
+        "D Flash": 0,
+        "D Pro": 0
+      },
+      "limits": {
+        "Teacher": 0,
+        "D Flash": 2,
+        "D Pro": 1
+      }
+    },
+    "reading": {
+      "n": 8,
+      "correct": {
+        "Teacher": 8,
+        "D Flash": 1,
+        "D Pro": 0
+      },
+      "both_correct": {
+        "D Flash": 1,
+        "D Pro": 0
+      },
+      "limits": {
+        "Teacher": 0,
+        "D Flash": 0,
+        "D Pro": 0
+      }
+    },
+    "math": {
+      "n": 8,
+      "correct": {
+        "Teacher": 5,
+        "D Flash": 0,
+        "D Pro": 0
+      },
+      "both_correct": {
+        "D Flash": 0,
+        "D Pro": 0
+      },
+      "limits": {
+        "Teacher": 0,
+        "D Flash": 0,
+        "D Pro": 0
+      }
+    },
+    "logic": {
+      "n": 8,
+      "correct": {
+        "Teacher": 4,
+        "D Flash": 3,
+        "D Pro": 3
+      },
+      "both_correct": {
+        "D Flash": 2,
+        "D Pro": 2
+      },
+      "limits": {
+        "Teacher": 0,
+        "D Flash": 0,
+        "D Pro": 0
+      }
+    },
+    "code": {
+      "n": 8,
+      "correct": {
+        "Teacher": 0,
+        "D Flash": 0,
+        "D Pro": 1
+      },
+      "both_correct": {
+        "D Flash": 0,
+        "D Pro": 0
+      },
+      "limits": {
+        "Teacher": 0,
+        "D Flash": 0,
+        "D Pro": 0
+      }
+    },
+    "instruction": {
+      "n": 8,
+      "correct": {
+        "Teacher": 1,
+        "D Flash": 1,
+        "D Pro": 1
+      },
+      "both_correct": {
+        "D Flash": 1,
+        "D Pro": 1
+      },
+      "limits": {
+        "Teacher": 1,
+        "D Flash": 0,
+        "D Pro": 0
+      }
+    }
+  },
+  "training_columns": [
+    "examples",
+    "eligible_first",
+    "tokens",
+    "eligible_tokens"
+  ],
+  "training": {
+    "qa": [
+      541,
+      40,
+      3212,
+      1849
+    ],
+    "copy": [
+      294,
+      160,
+      1248,
+      734
+    ],
+    "calc": [
+      294,
+      78,
+      946,
+      406
+    ],
+    "screen": [
+      295,
+      271,
+      986,
+      661
+    ],
+    "scroll": [
+      99,
+      0,
+      1584,
+      856
+    ],
+    "path": [
+      98,
+      0,
+      926,
+      407
+    ],
+    "chat": [
+      98,
+      21,
+      5195,
+      2126
+    ],
+    "math": [
+      98,
+      16,
+      5051,
+      3287
+    ],
+    "instruction": [
+      295,
+      58,
+      11859,
+      5000
+    ],
+    "short": [
+      295,
+      64,
+      1002,
+      473
+    ],
+    "click": [
+      98,
+      0,
+      2288,
+      1492
+    ],
+    "story": [
+      48,
+      1,
+      4499,
+      1244
+    ],
+    "long_press": [
+      99,
+      0,
+      2397,
+      1485
+    ],
+    "open_app": [
+      98,
+      0,
+      1893,
+      1005
+    ],
+    "safety": [
+      98,
+      0,
+      617,
+      222
+    ],
+    "code": [
+      99,
+      0,
+      4903,
+      3031
+    ],
+    "navigation": [
+      99,
+      0,
+      4214,
+      2104
+    ],
+    "science": [
+      98,
+      1,
+      818,
+      384
+    ]
+  }
+}

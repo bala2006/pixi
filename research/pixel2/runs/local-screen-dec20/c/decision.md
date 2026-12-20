@@ -1,0 +1,1 @@
+New 6,400-row pool and gated top-16 distillation. Missing teacher BOS, padding in auxiliary routing loss. Superseded. Exploratory only. No production promotion. See ../README.md for comparison and limitations.

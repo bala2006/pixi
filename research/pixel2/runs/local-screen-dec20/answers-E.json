@@ -1,0 +1,2050 @@
+[
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Juniper Routes app",
+    "expected": {
+      "action": "open_app",
+      "app": "Juniper Routes"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"Pause\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"Pupid\": \"P",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pasteful Asked Questions\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Pasteful\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Birch Sound app",
+    "expected": {
+      "action": "open_app",
+      "app": "Birch Sound"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Lake the Birch Sound\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Bright the Birch Sound\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Glacier Diary app",
+    "expected": {
+      "action": "open_app",
+      "app": "Glacier Diary"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"River Diary\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Diamond\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Quartz Market app",
+    "expected": {
+      "action": "open_app",
+      "app": "Quartz Market"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Bondz Market\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Zelz Market\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the Redwood flights tab",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the Redwood flights tab"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Holdering\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Holdering\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Tap the Redwood flights tab\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Tap the Redwood flights tab\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Breeze tasks button",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Breeze tasks button"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Breeze tasks button\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Breeze tasks button\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Breeze tasks button\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click on the Breeze tasks button\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Comet event",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Comet event"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Click\", \"target_instruction\": \"Click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Select the Comet event\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Select the Comet event\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Ginkgo price label",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Ginkgo price label"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste on the Ginkgo price label\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Tap on the Ginkgo price label\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"Tap on the Ginkgo price label\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Hazel entry",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Hazel entry"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Hazel entry\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Hazel entry\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Hazel entry\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press the Hazel entry\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Saturn memo",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Saturn memo"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Have\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Have\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Press and hold the Saturn memo\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Press and hold the Saturn memo\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Solar route",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Solar route"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Paste\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\", \"target_instruction\": \"click\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Touch and hold the Solar route\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Touch and hold the Solar route\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Nebula ticket",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Nebula ticket"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press on the Nebula ticket\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press on the Nebula ticket\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press on the Nebula ticket\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"long_press\", \"target_instruction\": \"Long press on the Nebula ticket\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"up\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"up\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"right\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"right\"}",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"left\"}",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"right\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    },
+    "D Pro": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"Happ\": \"",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "{\"action\": \"open_app\", \"app\": \"Hold\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"up\"}",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "{\"action\": \"scroll\", \"direction\": \"up\"}",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Share, Save, Delete. Goal: Keep a local copy of the sketch. Reply with only the button label to tap.",
+    "expected": "Save",
+    "D Pro": {
+      "answer": "Save",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Save",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Save",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Save",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Resume, Reset, Exit. Goal: Continue a paused walk tracker. Reply with only the button label to tap.",
+    "expected": "Resume",
+    "D Pro": {
+      "answer": "Resume",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Resume",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Resume",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Reset",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Back, Refresh, Add. Goal: Reload the Cedar timetable. Reply with only the button label to tap.",
+    "expected": "Refresh",
+    "D Pro": {
+      "answer": "Refresh",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Refresh",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Refresh",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Refresh",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Favorites, Nearby, Recent. Goal: Find the places I starred. Reply with only the button label to tap.",
+    "expected": "Favorites",
+    "D Pro": {
+      "answer": "Designed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Designed",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Search the search engine",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Los Angeles",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reject, Hold, Answer. Goal: Pick up the incoming call. Reply with only the button label to tap.",
+    "expected": "Answer",
+    "D Pro": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Create a new call.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: New, Save as, Close. Goal: Give this document a new name while keeping the original. Reply with only the button label to tap.",
+    "expected": "Save as",
+    "D Pro": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Zoom, Crop, Send. Goal: Trim the edges of a landscape photo. Reply with only the button label to tap.",
+    "expected": "Crop",
+    "D Pro": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Create",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Reset",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Skip",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Unmute, Hide, Leave. Goal: Hear alerts from Pine Room again. Reply with only the button label to tap.",
+    "expected": "Unmute",
+    "D Pro": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Remove",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Disclaimer",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Download, Remove, Stream. Goal: Watch the clip without saving it locally. Reply with only the button label to tap.",
+    "expected": "Stream",
+    "D Pro": {
+      "answer": "Download",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Download",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Save",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Text size, Contrast, Timeout. Goal: Make the writing larger. Reply with only the button label to tap.",
+    "expected": "Text size",
+    "D Pro": {
+      "answer": "Timeout",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Close",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Timeout",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Settings",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Pin, Move, Mark read. Goal: Put my Amber message into another folder. Reply with only the button label to tap.",
+    "expected": "Move",
+    "D Pro": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Reset",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Reset",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Open, Pause, Cancel. Goal: Stop this transfer permanently. Reply with only the button label to tap.",
+    "expected": "Cancel",
+    "D Pro": {
+      "answer": "Open",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Open",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Open",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Open",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reset, Lap, Start. Goal: Begin timing a run. Reply with only the button label to tap.",
+    "expected": "Start",
+    "D Pro": {
+      "answer": "Reset",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Stop",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Reset",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Reset",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Rotate, Flip, Brightness. Goal: Lighten the image. Reply with only the button label to tap.",
+    "expected": "Brightness",
+    "D Pro": {
+      "answer": "Lighten",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Lighten",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Refresh the image",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Refresh the image",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Voice, Video, Chat. Goal: Start a face to face call. Reply with only the button label to tap.",
+    "expected": "Video",
+    "D Pro": {
+      "answer": "Spot",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Spot",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Refresh",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Refresh",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Delete, Copy, Paste. Goal: Place the selected text on the clipboard without removing it. Reply with only the button label to tap.",
+    "expected": "Copy",
+    "D Pro": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Delete",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Start / Panorama / Modes / Camera. Return the forward path with > separators.",
+    "expected": "Camera > Modes > Panorama > Start",
+    "D Pro": {
+      "answer": "Paste > Paste > Paste > Paste > Paste > Paste > Paste > Paste > Paste > Paste > Paste",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "Create > Panorama",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Paste > Modes > Modes > Modes > Modes > Modes > Modes > Modes > Modes > Modes > Modes",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Flash": {
+      "answer": "Paste > Modes > Modes > Modes > Modes > Modes > Modes > Modes > Modes > Modes > Modes",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Apply / French / Language / Settings. Return the forward path with > separators.",
+    "expected": "Settings > Language > French > Apply",
+    "D Pro": {
+      "answer": "French",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "French",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Flash": {
+      "answer": "Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings > Settings >",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Reply / Travel / Starred / Mail. Return the forward path with > separators.",
+    "expected": "Mail > Starred > Travel > Reply",
+    "D Pro": {
+      "answer": "Return the forward path",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Return the forward path",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Starred",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Starred",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Share / Shore / Cloud / Gallery. Return the forward path with > separators.",
+    "expected": "Gallery > Cloud > Shore > Share",
+    "D Pro": {
+      "answer": "Create > Share",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Create > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open > Open >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "Share",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Share",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Tokyo / Add / Cities / Clock. Return the forward path with > separators.",
+    "expected": "Clock > Cities > Add > Tokyo",
+    "D Pro": {
+      "answer": "Create > 1/2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Create > 1/2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Clock > Add > Cities > Tokyo",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Clock > Add > Cities > Top > Top > Top > Top > Top > Top > Top > Top > Top > Top > Top > Top > Top",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Done / Edit / Grocery / Notes. Return the forward path with > separators.",
+    "expected": "Notes > Grocery > Edit > Done",
+    "D Pro": {
+      "answer": "Delete > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "Delete > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit > Edit >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "Edit > Grocery",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Edit > Grocery",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Walk / Station / Search / Maps. Return the forward path with > separators.",
+    "expected": "Maps > Search > Station > Walk",
+    "D Pro": {
+      "answer": "Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search >",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Flash": {
+      "answer": "Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search > Search >",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Play / Mist / Songs / Music. Return the forward path with > separators.",
+    "expected": "Music > Songs > Mist > Play",
+    "D Pro": {
+      "answer": "Play",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Play",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Shave > Shave > Shave > Shave > Shave > Shave > Shave > Shave > Shave > Shave > Shave",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Flash": {
+      "answer": "Shadow",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Ira bought a comb and Bela bought a mirror. Who bought a mirror?\nAnswer only, no explanation.",
+    "expected": "Bela",
+    "D Pro": {
+      "answer": "Bela",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "bitter",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Bela",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Bela",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Naveen placed a red cup on a shelf and a blue cup on a stool. What color is the cup on the stool?\nAnswer only, no explanation.",
+    "expected": "blue",
+    "D Pro": {
+      "answer": "black cup",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "black cup",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "black",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "no",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Riva concert was moved from Friday to Wednesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Wednesday",
+    "D Pro": {
+      "answer": "the end",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "the end",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Falcon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Falcon",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Lio traveled from Rome to Lima. Where did Lio arrive?\nAnswer only, no explanation.",
+    "expected": "Lima",
+    "D Pro": {
+      "answer": "Rio",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Rio",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Rio",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Rio",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Opal workshop begins in April and ends in June. Which month does it begin?\nAnswer only, no explanation.",
+    "expected": "April",
+    "D Pro": {
+      "answer": "June",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "June",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "June",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "June",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "A pin is in drawer X and a key is in drawer Z. Which drawer contains the pin?\nAnswer only, no explanation.",
+    "expected": "X",
+    "D Pro": {
+      "answer": "Z",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Tang",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "target",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Tick",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Sara baked bread before lunch and muffins after lunch. What did she bake after lunch?\nAnswer only, no explanation.",
+    "expected": "muffins",
+    "D Pro": {
+      "answer": "dummy",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "dummy",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Sara",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Sara",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Jin gave Cal a boat and Kim a kite. Who received the boat?\nAnswer only, no explanation.",
+    "expected": "Cal",
+    "D Pro": {
+      "answer": "Jin",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Lite",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Jin",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Jin",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A basket contains 21 green apples and 15 red apples. How many in total?\nAnswer only, no explanation.",
+    "expected": "36",
+    "D Pro": {
+      "answer": "21",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "21",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "21",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "21",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Subtract 39 from 86.\nAnswer only, no explanation.",
+    "expected": "47",
+    "D Pro": {
+      "answer": "89",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "89",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "86",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "86",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A pack has seven cards. How many cards in eight packs?\nAnswer only, no explanation.",
+    "expected": "56",
+    "D Pro": {
+      "answer": "two",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "two",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "three",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Split 96 marbles equally among six children. How many each?\nAnswer only, no explanation.",
+    "expected": "16",
+    "D Pro": {
+      "answer": "96",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "96",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "96",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "96",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A ride starts at 11:52 and lasts 23 minutes. Arrival time in HH:MM?\nAnswer only, no explanation.",
+    "expected": "12:15",
+    "D Pro": {
+      "answer": "11:52",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "11:52",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "11:52",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "10",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "What is one third of 75?\nAnswer only, no explanation.",
+    "expected": "25",
+    "D Pro": {
+      "answer": "75",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "75",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "75",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "-18",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "What is the perimeter of a square of side 9 cm in cm?\nAnswer only, no explanation.",
+    "expected": "36",
+    "D Pro": {
+      "answer": "1. 1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "1. 1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "9",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "I have 40 beads, lose 13 and find 4. How many remain?\nAnswer only, no explanation.",
+    "expected": "31",
+    "D Pro": {
+      "answer": "40",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "40",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "105",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "105",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "All tazzles sing. Meko is a tazzle. Does Meko sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "D Pro": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "yes",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "No lurps hop. Suri is a lurp. Can Suri hop? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "D Pro": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "no",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "My token is lime or silver. It is not lime. What color is it?\nAnswer only, no explanation.",
+    "expected": "silver",
+    "D Pro": {
+      "answer": "black",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "black",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "no",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "I am a",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Dali is older than Jon. Jon is older than Pax. Who is youngest?\nAnswer only, no explanation.",
+    "expected": "Pax",
+    "D Pro": {
+      "answer": "Jon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Jon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Jon",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Jon",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "What day is four days after Wednesday?\nAnswer only, no explanation.",
+    "expected": "Sunday",
+    "D Pro": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "December",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Saturday",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "If the light is on then the valve is closed. The valve is open. Is the light on? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "D Pro": {
+      "answer": "yes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "yes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "yes",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "yes",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Abi arrived before Leo and Leo before Zuri. Who arrived second?\nAnswer only, no explanation.",
+    "expected": "Leo",
+    "D Pro": {
+      "answer": "Alexander",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Alexander",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Alexander",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Alexander",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Felo is west of Inga. Is Inga east or west of Felo?\nAnswer only, no explanation.",
+    "expected": "east",
+    "D Pro": {
+      "answer": "west",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "west",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "west",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "west",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('marble'[1:4])\nAnswer only, no explanation.",
+    "expected": "arb",
+    "D Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(44 % 7)\nAnswer only, no explanation.",
+    "expected": "2",
+    "D Pro": {
+      "answer": "7",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "7",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "59",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "59",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([4,6,1,1,6])))\nAnswer only, no explanation.",
+    "expected": "3",
+    "D Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "5",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "5",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('coconut'.count('o'))\nAnswer only, no explanation.",
+    "expected": "2",
+    "D Pro": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "5",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "5",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(2, 9, 2)))\nAnswer only, no explanation.",
+    "expected": "20",
+    "D Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "8",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([12, 67, 51, 32][-3])\nAnswer only, no explanation.",
+    "expected": "67",
+    "D Pro": {
+      "answer": "64",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "64",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "64",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "64",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('ginger'.upper())\nAnswer only, no explanation.",
+    "expected": "GINGER",
+    "D Pro": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "-1",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "5",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "5",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(19 // 3 + 4)\nAnswer only, no explanation.",
+    "expected": "10",
+    "D Pro": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "17",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "19",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "59",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Write only the final word: rising sun cloud.",
+    "expected": "cloud",
+    "D Pro": {
+      "answer": "Raises sun cloud",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Rather",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Rocket",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Rocket",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Turn CANYON into lowercase.",
+    "expected": "canyon",
+    "D Pro": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "lowercase",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Reverse the letters of ponar.",
+    "expected": "ranop",
+    "D Pro": {
+      "answer": "Rose the letters of bunar.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Rotation",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Rose",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Rose the letters of loud.",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy exactly this code: W9-PT3.",
+    "expected": "W9-PT3",
+    "D Pro": {
+      "answer": "W9-PT3",
+      "correct": true,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "W9-PT3",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "W9-PT3",
+      "correct": true,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "W9-PT3",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Return the uppercase initials of Cypress North Dawn with no spaces.",
+    "expected": "CND",
+    "D Pro": {
+      "answer": "Rome",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "Rome",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "Rocket",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Flash": {
+      "answer": "Romepress North Watch",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Join these three parts without spaces: ro ke mi.",
+    "expected": "rokemi",
+    "D Pro": {
+      "answer": "Wipe up the wall\nWipe up the wall\nWipe up the",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "Wipe up the wall\nWipe up the wall\nWipe up the",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "Wipe up to view the entire entire entire entire entire entire entire entire entire entire",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Flash": {
+      "answer": "Wipe up to view the walls of the building\nWipe up to view",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give just the first three digits of 3982451.",
+    "expected": "398",
+    "D Pro": {
+      "answer": "Square = 1\n\n1. 1 = 1\n\n2.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "D Flash": {
+      "answer": "Square = 1.5.5.5.5.5.",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Pro": {
+      "answer": "A=1=1=1=1=1=1=1=",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Flash": {
+      "answer": "A=1=1=1=1=1=1=1=",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Replace each w in twpwg with x.",
+    "expected": "txpxg",
+    "D Pro": {
+      "answer": "d = x.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "D Flash": {
+      "answer": "d = x.",
+      "correct": false,
+      "hit_limit": false
+    },
+    "E Pro": {
+      "answer": "def dress_select_select_select_select_select_select_select",
+      "correct": false,
+      "hit_limit": true
+    },
+    "E Flash": {
+      "answer": "def dress_list_list_list_list_list_list_list",
+      "correct": false,
+      "hit_limit": true
+    }
+  }
+]

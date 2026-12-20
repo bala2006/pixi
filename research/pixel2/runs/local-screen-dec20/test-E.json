@@ -1,0 +1,450 @@
+[
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Juniper Routes app",
+    "expected": {
+      "action": "open_app",
+      "app": "Juniper Routes"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Birch Sound app",
+    "expected": {
+      "action": "open_app",
+      "app": "Birch Sound"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Glacier Diary app",
+    "expected": {
+      "action": "open_app",
+      "app": "Glacier Diary"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Quartz Market app",
+    "expected": {
+      "action": "open_app",
+      "app": "Quartz Market"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the Redwood flights tab",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the Redwood flights tab"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Breeze tasks button",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Breeze tasks button"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Comet event",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Comet event"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Ginkgo price label",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Ginkgo price label"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Hazel entry",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Hazel entry"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Saturn memo",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Saturn memo"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Solar route",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Solar route"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Nebula ticket",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Nebula ticket"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Starling station list",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Share, Save, Delete. Goal: Keep a local copy of the sketch. Reply with only the button label to tap.",
+    "expected": "Save"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Resume, Reset, Exit. Goal: Continue a paused walk tracker. Reply with only the button label to tap.",
+    "expected": "Resume"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Back, Refresh, Add. Goal: Reload the Cedar timetable. Reply with only the button label to tap.",
+    "expected": "Refresh"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Favorites, Nearby, Recent. Goal: Find the places I starred. Reply with only the button label to tap.",
+    "expected": "Favorites"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reject, Hold, Answer. Goal: Pick up the incoming call. Reply with only the button label to tap.",
+    "expected": "Answer"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: New, Save as, Close. Goal: Give this document a new name while keeping the original. Reply with only the button label to tap.",
+    "expected": "Save as"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Zoom, Crop, Send. Goal: Trim the edges of a landscape photo. Reply with only the button label to tap.",
+    "expected": "Crop"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Unmute, Hide, Leave. Goal: Hear alerts from Pine Room again. Reply with only the button label to tap.",
+    "expected": "Unmute"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Download, Remove, Stream. Goal: Watch the clip without saving it locally. Reply with only the button label to tap.",
+    "expected": "Stream"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Text size, Contrast, Timeout. Goal: Make the writing larger. Reply with only the button label to tap.",
+    "expected": "Text size"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Pin, Move, Mark read. Goal: Put my Amber message into another folder. Reply with only the button label to tap.",
+    "expected": "Move"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Open, Pause, Cancel. Goal: Stop this transfer permanently. Reply with only the button label to tap.",
+    "expected": "Cancel"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reset, Lap, Start. Goal: Begin timing a run. Reply with only the button label to tap.",
+    "expected": "Start"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Rotate, Flip, Brightness. Goal: Lighten the image. Reply with only the button label to tap.",
+    "expected": "Brightness"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Voice, Video, Chat. Goal: Start a face to face call. Reply with only the button label to tap.",
+    "expected": "Video"
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Delete, Copy, Paste. Goal: Place the selected text on the clipboard without removing it. Reply with only the button label to tap.",
+    "expected": "Copy"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Start / Panorama / Modes / Camera. Return the forward path with > separators.",
+    "expected": "Camera > Modes > Panorama > Start"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Apply / French / Language / Settings. Return the forward path with > separators.",
+    "expected": "Settings > Language > French > Apply"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Reply / Travel / Starred / Mail. Return the forward path with > separators.",
+    "expected": "Mail > Starred > Travel > Reply"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Share / Shore / Cloud / Gallery. Return the forward path with > separators.",
+    "expected": "Gallery > Cloud > Shore > Share"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Tokyo / Add / Cities / Clock. Return the forward path with > separators.",
+    "expected": "Clock > Cities > Add > Tokyo"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Done / Edit / Grocery / Notes. Return the forward path with > separators.",
+    "expected": "Notes > Grocery > Edit > Done"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Walk / Station / Search / Maps. Return the forward path with > separators.",
+    "expected": "Maps > Search > Station > Walk"
+  },
+  {
+    "group": "plan",
+    "prompt": "Android steps from last to first: Play / Mist / Songs / Music. Return the forward path with > separators.",
+    "expected": "Music > Songs > Mist > Play"
+  },
+  {
+    "group": "reading",
+    "prompt": "Ira bought a comb and Bela bought a mirror. Who bought a mirror?\nAnswer only, no explanation.",
+    "expected": "Bela"
+  },
+  {
+    "group": "reading",
+    "prompt": "Naveen placed a red cup on a shelf and a blue cup on a stool. What color is the cup on the stool?\nAnswer only, no explanation.",
+    "expected": "blue"
+  },
+  {
+    "group": "reading",
+    "prompt": "The Riva concert was moved from Friday to Wednesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Wednesday"
+  },
+  {
+    "group": "reading",
+    "prompt": "Lio traveled from Rome to Lima. Where did Lio arrive?\nAnswer only, no explanation.",
+    "expected": "Lima"
+  },
+  {
+    "group": "reading",
+    "prompt": "The Opal workshop begins in April and ends in June. Which month does it begin?\nAnswer only, no explanation.",
+    "expected": "April"
+  },
+  {
+    "group": "reading",
+    "prompt": "A pin is in drawer X and a key is in drawer Z. Which drawer contains the pin?\nAnswer only, no explanation.",
+    "expected": "X"
+  },
+  {
+    "group": "reading",
+    "prompt": "Sara baked bread before lunch and muffins after lunch. What did she bake after lunch?\nAnswer only, no explanation.",
+    "expected": "muffins"
+  },
+  {
+    "group": "reading",
+    "prompt": "Jin gave Cal a boat and Kim a kite. Who received the boat?\nAnswer only, no explanation.",
+    "expected": "Cal"
+  },
+  {
+    "group": "math",
+    "prompt": "A basket contains 21 green apples and 15 red apples. How many in total?\nAnswer only, no explanation.",
+    "expected": "36"
+  },
+  {
+    "group": "math",
+    "prompt": "Subtract 39 from 86.\nAnswer only, no explanation.",
+    "expected": "47"
+  },
+  {
+    "group": "math",
+    "prompt": "A pack has seven cards. How many cards in eight packs?\nAnswer only, no explanation.",
+    "expected": "56"
+  },
+  {
+    "group": "math",
+    "prompt": "Split 96 marbles equally among six children. How many each?\nAnswer only, no explanation.",
+    "expected": "16"
+  },
+  {
+    "group": "math",
+    "prompt": "A ride starts at 11:52 and lasts 23 minutes. Arrival time in HH:MM?\nAnswer only, no explanation.",
+    "expected": "12:15"
+  },
+  {
+    "group": "math",
+    "prompt": "What is one third of 75?\nAnswer only, no explanation.",
+    "expected": "25"
+  },
+  {
+    "group": "math",
+    "prompt": "What is the perimeter of a square of side 9 cm in cm?\nAnswer only, no explanation.",
+    "expected": "36"
+  },
+  {
+    "group": "math",
+    "prompt": "I have 40 beads, lose 13 and find 4. How many remain?\nAnswer only, no explanation.",
+    "expected": "31"
+  },
+  {
+    "group": "logic",
+    "prompt": "All tazzles sing. Meko is a tazzle. Does Meko sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes"
+  },
+  {
+    "group": "logic",
+    "prompt": "No lurps hop. Suri is a lurp. Can Suri hop? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no"
+  },
+  {
+    "group": "logic",
+    "prompt": "My token is lime or silver. It is not lime. What color is it?\nAnswer only, no explanation.",
+    "expected": "silver"
+  },
+  {
+    "group": "logic",
+    "prompt": "Dali is older than Jon. Jon is older than Pax. Who is youngest?\nAnswer only, no explanation.",
+    "expected": "Pax"
+  },
+  {
+    "group": "logic",
+    "prompt": "What day is four days after Wednesday?\nAnswer only, no explanation.",
+    "expected": "Sunday"
+  },
+  {
+    "group": "logic",
+    "prompt": "If the light is on then the valve is closed. The valve is open. Is the light on? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no"
+  },
+  {
+    "group": "logic",
+    "prompt": "Abi arrived before Leo and Leo before Zuri. Who arrived second?\nAnswer only, no explanation.",
+    "expected": "Leo"
+  },
+  {
+    "group": "logic",
+    "prompt": "Felo is west of Inga. Is Inga east or west of Felo?\nAnswer only, no explanation.",
+    "expected": "east"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('marble'[1:4])\nAnswer only, no explanation.",
+    "expected": "arb"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(44 % 7)\nAnswer only, no explanation.",
+    "expected": "2"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([4,6,1,1,6])))\nAnswer only, no explanation.",
+    "expected": "3"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('coconut'.count('o'))\nAnswer only, no explanation.",
+    "expected": "2"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(2, 9, 2)))\nAnswer only, no explanation.",
+    "expected": "20"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([12, 67, 51, 32][-3])\nAnswer only, no explanation.",
+    "expected": "67"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('ginger'.upper())\nAnswer only, no explanation.",
+    "expected": "GINGER"
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(19 // 3 + 4)\nAnswer only, no explanation.",
+    "expected": "10"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Write only the final word: rising sun cloud.",
+    "expected": "cloud"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Turn CANYON into lowercase.",
+    "expected": "canyon"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Reverse the letters of ponar.",
+    "expected": "ranop"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy exactly this code: W9-PT3.",
+    "expected": "W9-PT3"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Return the uppercase initials of Cypress North Dawn with no spaces.",
+    "expected": "CND"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Join these three parts without spaces: ro ke mi.",
+    "expected": "rokemi"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give just the first three digits of 3982451.",
+    "expected": "398"
+  },
+  {
+    "group": "instruction",
+    "prompt": "Replace each w in twpwg with x.",
+    "expected": "txpxg"
+  }
+]

@@ -1,0 +1,55 @@
+Parent verified
+Parent Pro 0 0
+Parent Pro 16 0
+Parent Pro 32 0
+Parent Pro 40 0
+Parent Pro 60 1
+Parent Flash 0 0
+Parent Flash 16 0
+Parent Flash 32 0
+Parent Flash 40 0
+Parent Flash 60 1
+A verified
+A Pro 0 1
+A Pro 16 0
+A Pro 32 0
+A Pro 40 2
+A Pro 60 2
+A Flash 0 1
+A Flash 16 0
+A Flash 32 0
+A Flash 40 1
+A Flash 60 2
+B verified
+B Pro 0 1
+B Pro 16 0
+B Pro 32 0
+B Pro 40 2
+B Pro 60 1
+B Flash 0 1
+B Flash 16 0
+B Flash 32 0
+B Flash 40 1
+B Flash 60 1
+C verified
+C Pro 0 3
+C Pro 16 1
+C Pro 32 0
+C Pro 40 3
+C Pro 60 2
+C Flash 0 3
+C Flash 16 1
+C Flash 32 0
+C Flash 40 3
+C Flash 60 2
+D verified
+D Pro 0 3
+D Pro 16 2
+D Pro 32 0
+D Pro 40 2
+D Pro 60 3
+D Flash 0 4
+D Flash 16 1
+D Flash 32 0
+D Flash 40 3
+D Flash 60 2

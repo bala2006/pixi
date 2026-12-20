@@ -1,0 +1,28 @@
+{
+  "sha256": "492d09723b98b3064260b7134045499cd80e82e9c110cd9c14794591c86dc824",
+  "order_sha256": null,
+  "examples": 2848,
+  "supervised_tokens": 48757,
+  "mix": {
+    "qa": 486,
+    "copy": 267,
+    "calc": 267,
+    "screen": 267,
+    "scroll": 89,
+    "path": 89,
+    "chat": 89,
+    "math": 89,
+    "instruction": 267,
+    "short": 267,
+    "click": 89,
+    "story": 48,
+    "long_press": 89,
+    "open_app": 89,
+    "safety": 89,
+    "code": 89,
+    "navigation": 89,
+    "science": 89
+  },
+  "sources": "experiments/pixel2/local-screen-dec20/sources.md",
+  "original_pool": "research/pixel2/runs/local-screen-dec20/validation.json"
+}

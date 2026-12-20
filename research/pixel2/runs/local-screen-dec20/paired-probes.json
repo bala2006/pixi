@@ -1,0 +1,2082 @@
+[
+  {
+    "group": "order",
+    "prompt": "Mira finished ahead of Nico. Nico finished ahead of Tavi. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Mira",
+    "Flash": {
+      "answer": "Mira",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Mira",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Mira finished ahead of Nico. Nico finished ahead of Tavi. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Tavi",
+    "Flash": {
+      "answer": "Mira",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Mira",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Mira 1 show moved from Friday to Tuesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Tuesday",
+    "Flash": {
+      "answer": "the Sunday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the next day",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Mira 1 show moved from Tuesday to Friday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Friday",
+    "Flash": {
+      "answer": "Moon",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Tavi 1 flag is green or amber. It is not green. What color is it?\nAnswer only, no explanation.",
+    "expected": "amber",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Tavi 1 flag is green or amber. It is not amber. What color is it?\nAnswer only, no explanation.",
+    "expected": "green",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Mira0s can sing. Nico is a Mira0. Can Nico sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Mira0s can sing. Nico is a Mira0. Can Nico sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 1 buttons: Snooze, Dismiss, Start. Which button should I tap to snooze this item?\nAnswer only, no explanation.",
+    "expected": "Snooze",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 1 buttons: Snooze, Dismiss, Start. Which button should I tap to dismiss this item?\nAnswer only, no explanation.",
+    "expected": "Dismiss",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Ugo finished ahead of Tavi. Tavi finished ahead of Sami. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Ugo",
+    "Flash": {
+      "answer": "Tavi",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Tavi",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Ugo finished ahead of Tavi. Tavi finished ahead of Sami. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Sami",
+    "Flash": {
+      "answer": "Tavi",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Tavi",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Ugo 2 show moved from Monday to Wednesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Wednesday",
+    "Flash": {
+      "answer": "the Ugo 2 show moved from Tuesday to Wednesday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Ugo 2 show moved from Wednesday to Monday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Monday",
+    "Flash": {
+      "answer": "the Ugo 2 show moved from Wednesday to Wednesday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Sami 2 flag is purple or white. It is not purple. What color is it?\nAnswer only, no explanation.",
+    "expected": "white",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Sami 2 flag is purple or white. It is not white. What color is it?\nAnswer only, no explanation.",
+    "expected": "purple",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Ugo1s can sing. Tavi is a Ugo1. Can Tavi sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Ugo1s can sing. Tavi is a Ugo1. Can Tavi sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 2 buttons: Start, Paste, Delete. Which button should I tap to start this item?\nAnswer only, no explanation.",
+    "expected": "Start",
+    "Flash": {
+      "answer": "Create",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Create",
+      "correct": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 2 buttons: Start, Paste, Delete. Which button should I tap to paste this item?\nAnswer only, no explanation.",
+    "expected": "Paste",
+    "Flash": {
+      "answer": "Paste",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "paste",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Mira finished ahead of Aru. Aru finished ahead of Yori. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Mira",
+    "Flash": {
+      "answer": "Mira",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Mira",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Mira finished ahead of Aru. Aru finished ahead of Yori. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Yori",
+    "Flash": {
+      "answer": "Mira",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Mira",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Mira 3 show moved from Wednesday to Monday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Monday",
+    "Flash": {
+      "answer": "Moon",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Mira 3 show moved from Monday to Wednesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Wednesday",
+    "Flash": {
+      "answer": "Moon",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Yori 3 flag is blue or amber. It is not blue. What color is it?\nAnswer only, no explanation.",
+    "expected": "amber",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Yori 3 flag is blue or amber. It is not amber. What color is it?\nAnswer only, no explanation.",
+    "expected": "blue",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Mira2s can sing. Aru is a Mira2. Can Aru sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Mira2s can sing. Aru is a Mira2. Can Aru sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 3 buttons: Snooze, Block, Share. Which button should I tap to snooze this item?\nAnswer only, no explanation.",
+    "expected": "Snooze",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 3 buttons: Snooze, Block, Share. Which button should I tap to block this item?\nAnswer only, no explanation.",
+    "expected": "Block",
+    "Flash": {
+      "answer": "Block",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nilo finished ahead of Sami. Sami finished ahead of Tavi. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Nilo",
+    "Flash": {
+      "answer": "Tavi",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Sami",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nilo finished ahead of Sami. Sami finished ahead of Tavi. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Tavi",
+    "Flash": {
+      "answer": "Tavi",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Sami",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nilo 4 show moved from Thursday to Friday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Friday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nilo 4 show moved from Friday to Thursday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Thursday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Tavi 4 flag is blue or white. It is not blue. What color is it?\nAnswer only, no explanation.",
+    "expected": "white",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Tavi 4 flag is blue or white. It is not white. What color is it?\nAnswer only, no explanation.",
+    "expected": "blue",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Nilo3s can sing. Sami is a Nilo3. Can Sami sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Nilo3s can sing. Sami is a Nilo3. Can Sami sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 4 buttons: Dismiss, Redo, Copy. Which button should I tap to dismiss this item?\nAnswer only, no explanation.",
+    "expected": "Dismiss",
+    "Flash": {
+      "answer": "Dismiss",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Dismiss",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 4 buttons: Dismiss, Redo, Copy. Which button should I tap to redo this item?\nAnswer only, no explanation.",
+    "expected": "Redo",
+    "Flash": {
+      "answer": "Dismiss",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Dismiss",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Bela finished ahead of Vela. Vela finished ahead of Aru. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Bela",
+    "Flash": {
+      "answer": "Bela",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Bela",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Bela finished ahead of Vela. Vela finished ahead of Aru. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Aru",
+    "Flash": {
+      "answer": "Bela",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Bela",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Bela 5 show moved from Saturday to Sunday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Sunday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Bela 5 show moved from Sunday to Saturday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": true
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Aru 5 flag is yellow or orange. It is not yellow. What color is it?\nAnswer only, no explanation.",
+    "expected": "orange",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Aru 5 flag is yellow or orange. It is not orange. What color is it?\nAnswer only, no explanation.",
+    "expected": "yellow",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Bela4s can sing. Vela is a Bela4. Can Vela sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Bela4s can sing. Vela is a Bela4. Can Vela sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 5 buttons: Block, Close, Redo. Which button should I tap to block this item?\nAnswer only, no explanation.",
+    "expected": "Block",
+    "Flash": {
+      "answer": "Block",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 5 buttons: Block, Close, Redo. Which button should I tap to close this item?\nAnswer only, no explanation.",
+    "expected": "Close",
+    "Flash": {
+      "answer": "Block",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nico finished ahead of Kuno. Kuno finished ahead of Axel. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Nico",
+    "Flash": {
+      "answer": "Kuno",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Kuno",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nico finished ahead of Kuno. Kuno finished ahead of Axel. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Axel",
+    "Flash": {
+      "answer": "Kuno",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Kuno",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nico 6 show moved from Wednesday to Monday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Monday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nico 6 show moved from Monday to Wednesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Wednesday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Axel 6 flag is white or orange. It is not white. What color is it?\nAnswer only, no explanation.",
+    "expected": "orange",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Axel 6 flag is white or orange. It is not orange. What color is it?\nAnswer only, no explanation.",
+    "expected": "white",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Nico5s can sing. Kuno is a Nico5. Can Kuno sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Nico5s can sing. Kuno is a Nico5. Can Kuno sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 6 buttons: Block, Share, Paste. Which button should I tap to block this item?\nAnswer only, no explanation.",
+    "expected": "Block",
+    "Flash": {
+      "answer": "Block",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 6 buttons: Block, Share, Paste. Which button should I tap to share this item?\nAnswer only, no explanation.",
+    "expected": "Share",
+    "Flash": {
+      "answer": "Block",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Yori finished ahead of Fran. Fran finished ahead of Petra. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Yori",
+    "Flash": {
+      "answer": "Kori",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Kori",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Yori finished ahead of Fran. Fran finished ahead of Petra. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Petra",
+    "Flash": {
+      "answer": "Kori",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Kori",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Yori 7 show moved from Tuesday to Saturday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": true
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Yori 7 show moved from Saturday to Tuesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Tuesday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Petra 7 flag is amber or gold. It is not amber. What color is it?\nAnswer only, no explanation.",
+    "expected": "gold",
+    "Flash": {
+      "answer": "diam",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "diam",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Petra 7 flag is amber or gold. It is not gold. What color is it?\nAnswer only, no explanation.",
+    "expected": "amber",
+    "Flash": {
+      "answer": "diam",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "diam",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Yori6s can sing. Fran is a Yori6. Can Fran sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Yori6s can sing. Fran is a Yori6. Can Fran sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 7 buttons: Snooze, Allow, Stop. Which button should I tap to snooze this item?\nAnswer only, no explanation.",
+    "expected": "Snooze",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 7 buttons: Snooze, Allow, Stop. Which button should I tap to allow this item?\nAnswer only, no explanation.",
+    "expected": "Allow",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Sami finished ahead of Petra. Petra finished ahead of Bela. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Sami",
+    "Flash": {
+      "answer": "Sami",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Sami",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Sami finished ahead of Petra. Petra finished ahead of Bela. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Bela",
+    "Flash": {
+      "answer": "Sami",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Sami",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Sami 8 show moved from Saturday to Friday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Friday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Sami 8 show moved from Friday to Saturday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "Flash": {
+      "answer": "the next day",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the day",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Bela 8 flag is white or yellow. It is not white. What color is it?\nAnswer only, no explanation.",
+    "expected": "yellow",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Bela 8 flag is white or yellow. It is not yellow. What color is it?\nAnswer only, no explanation.",
+    "expected": "white",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Sami7s can sing. Petra is a Sami7. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Sami7s can sing. Petra is a Sami7. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 8 buttons: Undo, Snooze, Start. Which button should I tap to undo this item?\nAnswer only, no explanation.",
+    "expected": "Undo",
+    "Flash": {
+      "answer": "Uno",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Uno",
+      "correct": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 8 buttons: Undo, Snooze, Start. Which button should I tap to snooze this item?\nAnswer only, no explanation.",
+    "expected": "Snooze",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nilo finished ahead of Petra. Petra finished ahead of Beni. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Nilo",
+    "Flash": {
+      "answer": "Nilo",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Rome",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nilo finished ahead of Petra. Petra finished ahead of Beni. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Beni",
+    "Flash": {
+      "answer": "Tibet",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Lio",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nilo 9 show moved from Thursday to Saturday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": true
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nilo 9 show moved from Saturday to Thursday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Thursday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Beni 9 flag is blue or amber. It is not blue. What color is it?\nAnswer only, no explanation.",
+    "expected": "amber",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Beni 9 flag is blue or amber. It is not amber. What color is it?\nAnswer only, no explanation.",
+    "expected": "blue",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Nilo8s can sing. Petra is a Nilo8. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Nilo8s can sing. Petra is a Nilo8. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 9 buttons: Snooze, Stop, Paste. Which button should I tap to snooze this item?\nAnswer only, no explanation.",
+    "expected": "Snooze",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 9 buttons: Snooze, Stop, Paste. Which button should I tap to stop this item?\nAnswer only, no explanation.",
+    "expected": "Stop",
+    "Flash": {
+      "answer": "Snooze",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Snooze",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Mylo finished ahead of Sami. Sami finished ahead of Ugo. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Mylo",
+    "Flash": {
+      "answer": "Sami",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Sami",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Mylo finished ahead of Sami. Sami finished ahead of Ugo. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Ugo",
+    "Flash": {
+      "answer": "Sami",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Sami",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Mylo 10 show moved from Monday to Tuesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Tuesday",
+    "Flash": {
+      "answer": "Moon",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Mylo 10 show moved from Tuesday to Monday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Monday",
+    "Flash": {
+      "answer": "Moon",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Ugo 10 flag is amber or green. It is not amber. What color is it?\nAnswer only, no explanation.",
+    "expected": "green",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Ugo 10 flag is amber or green. It is not green. What color is it?\nAnswer only, no explanation.",
+    "expected": "amber",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Mylo9s can sing. Sami is a Mylo9. Can Sami sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Mylo9s can sing. Sami is a Mylo9. Can Sami sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 10 buttons: Open, Block, Copy. Which button should I tap to open this item?\nAnswer only, no explanation.",
+    "expected": "Open",
+    "Flash": {
+      "answer": "Block",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 10 buttons: Open, Block, Copy. Which button should I tap to block this item?\nAnswer only, no explanation.",
+    "expected": "Block",
+    "Flash": {
+      "answer": "Block",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Petra finished ahead of Aru. Aru finished ahead of Fran. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Petra",
+    "Flash": {
+      "answer": "Father",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Pru",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Petra finished ahead of Aru. Aru finished ahead of Fran. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Fran",
+    "Flash": {
+      "answer": "Pru",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Pru",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Petra 11 show moved from Monday to Sunday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Sunday",
+    "Flash": {
+      "answer": "the new day",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Moon",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Petra 11 show moved from Sunday to Monday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Monday",
+    "Flash": {
+      "answer": "the new day",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the new day",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Fran 11 flag is green or orange. It is not green. What color is it?\nAnswer only, no explanation.",
+    "expected": "orange",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Fran 11 flag is green or orange. It is not orange. What color is it?\nAnswer only, no explanation.",
+    "expected": "green",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Petra10s can sing. Aru is a Petra10. Can Aru sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Petra10s can sing. Aru is a Petra10. Can Aru sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 11 buttons: Delete, Block, Start. Which button should I tap to delete this item?\nAnswer only, no explanation.",
+    "expected": "Delete",
+    "Flash": {
+      "answer": "Delete",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Delete",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 11 buttons: Delete, Block, Start. Which button should I tap to block this item?\nAnswer only, no explanation.",
+    "expected": "Block",
+    "Flash": {
+      "answer": "Block",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Block",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Ivo finished ahead of Petra. Petra finished ahead of Tavi. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Ivo",
+    "Flash": {
+      "answer": "Tavi",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Tavi",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Ivo finished ahead of Petra. Petra finished ahead of Tavi. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Tavi",
+    "Flash": {
+      "answer": "Tavi",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Tavi",
+      "correct": true
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Ivo 12 show moved from Saturday to Thursday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Thursday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Ivo 12 show moved from Thursday to Saturday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": true
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Tavi 12 flag is silver or gold. It is not silver. What color is it?\nAnswer only, no explanation.",
+    "expected": "gold",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Tavi 12 flag is silver or gold. It is not gold. What color is it?\nAnswer only, no explanation.",
+    "expected": "silver",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Ivo11s can sing. Petra is a Ivo11. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Ivo11s can sing. Petra is a Ivo11. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 12 buttons: Share, Open, Start. Which button should I tap to share this item?\nAnswer only, no explanation.",
+    "expected": "Share",
+    "Flash": {
+      "answer": "Share",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Share",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 12 buttons: Share, Open, Start. Which button should I tap to open this item?\nAnswer only, no explanation.",
+    "expected": "Open",
+    "Flash": {
+      "answer": "Open",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Open",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Juno finished ahead of Petra. Petra finished ahead of Vela. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Juno",
+    "Flash": {
+      "answer": "Juno",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Juno",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Juno finished ahead of Petra. Petra finished ahead of Vela. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Vela",
+    "Flash": {
+      "answer": "Juno",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Juno",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Juno 13 show moved from Friday to Sunday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Sunday",
+    "Flash": {
+      "answer": "the",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the next day",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Juno 13 show moved from Sunday to Friday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Friday",
+    "Flash": {
+      "answer": "the next day",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the Sunday",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Vela 13 flag is black or blue. It is not black. What color is it?\nAnswer only, no explanation.",
+    "expected": "blue",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Vela 13 flag is black or blue. It is not blue. What color is it?\nAnswer only, no explanation.",
+    "expected": "black",
+    "Flash": {
+      "answer": "black",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Juno12s can sing. Petra is a Juno12. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Juno12s can sing. Petra is a Juno12. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 13 buttons: Unmute, Open, Paste. Which button should I tap to unmute this item?\nAnswer only, no explanation.",
+    "expected": "Unmute",
+    "Flash": {
+      "answer": "Unmute",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Unmute",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 13 buttons: Unmute, Open, Paste. Which button should I tap to open this item?\nAnswer only, no explanation.",
+    "expected": "Open",
+    "Flash": {
+      "answer": "Unmute",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Unmute",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Vela finished ahead of Evi. Evi finished ahead of Nilo. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Vela",
+    "Flash": {
+      "answer": "Vela",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Vela",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Vela finished ahead of Evi. Evi finished ahead of Nilo. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Nilo",
+    "Flash": {
+      "answer": "Vela",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Vela",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Vela 14 show moved from Sunday to Saturday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Saturday",
+    "Flash": {
+      "answer": "the new day",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the new day",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Vela 14 show moved from Saturday to Sunday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Sunday",
+    "Flash": {
+      "answer": "Saturday",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Saturday",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Nilo 14 flag is pink or orange. It is not pink. What color is it?\nAnswer only, no explanation.",
+    "expected": "orange",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Nilo 14 flag is pink or orange. It is not orange. What color is it?\nAnswer only, no explanation.",
+    "expected": "pink",
+    "Flash": {
+      "answer": "entailment",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "entailment",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Vela13s can sing. Evi is a Vela13. Can Evi sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Vela13s can sing. Evi is a Vela13. Can Evi sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 14 buttons: Stop, Copy, Snooze. Which button should I tap to stop this item?\nAnswer only, no explanation.",
+    "expected": "Stop",
+    "Flash": {
+      "answer": "Stop",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Stop",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 14 buttons: Stop, Copy, Snooze. Which button should I tap to copy this item?\nAnswer only, no explanation.",
+    "expected": "Copy",
+    "Flash": {
+      "answer": "Delete",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Delete",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Beni finished ahead of Axel. Axel finished ahead of Petra. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Beni",
+    "Flash": {
+      "answer": "Beni",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Beni",
+      "correct": true
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Beni finished ahead of Axel. Axel finished ahead of Petra. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Petra",
+    "Flash": {
+      "answer": "Beni",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Beni",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Beni 15 show moved from Friday to Wednesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Wednesday",
+    "Flash": {
+      "answer": "the sun",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the day",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Beni 15 show moved from Wednesday to Friday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Friday",
+    "Flash": {
+      "answer": "the sun",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "the sun",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Petra 15 flag is gold or yellow. It is not gold. What color is it?\nAnswer only, no explanation.",
+    "expected": "yellow",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Petra 15 flag is gold or yellow. It is not yellow. What color is it?\nAnswer only, no explanation.",
+    "expected": "gold",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Beni14s can sing. Axel is a Beni14. Can Axel sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Beni14s can sing. Axel is a Beni14. Can Axel sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 15 buttons: Dismiss, Delete, Mute. Which button should I tap to dismiss this item?\nAnswer only, no explanation.",
+    "expected": "Dismiss",
+    "Flash": {
+      "answer": "Dismiss",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Dismiss",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 15 buttons: Dismiss, Delete, Mute. Which button should I tap to delete this item?\nAnswer only, no explanation.",
+    "expected": "Delete",
+    "Flash": {
+      "answer": "Dismiss",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Dismiss",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nilo finished ahead of Petra. Petra finished ahead of Mira. Who finished first?\nAnswer only, no explanation.",
+    "expected": "Nilo",
+    "Flash": {
+      "answer": "Milo",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Milo",
+      "correct": false
+    }
+  },
+  {
+    "group": "order",
+    "prompt": "Nilo finished ahead of Petra. Petra finished ahead of Mira. Who finished last?\nAnswer only, no explanation.",
+    "expected": "Mira",
+    "Flash": {
+      "answer": "Milo",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Milo",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nilo 16 show moved from Wednesday to Monday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Monday",
+    "Flash": {
+      "answer": "Milo 16",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Milo 16",
+      "correct": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Nilo 16 show moved from Monday to Wednesday. What is the new day?\nAnswer only, no explanation.",
+    "expected": "Wednesday",
+    "Flash": {
+      "answer": "Milo 16",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Milo 16",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Mira 16 flag is blue or gold. It is not blue. What color is it?\nAnswer only, no explanation.",
+    "expected": "gold",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "exclude",
+    "prompt": "The Mira 16 flag is blue or gold. It is not gold. What color is it?\nAnswer only, no explanation.",
+    "expected": "blue",
+    "Flash": {
+      "answer": "black",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "black",
+      "correct": false
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "All Nilo15s can sing. Petra is a Nilo15. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Flash": {
+      "answer": "yes",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "yes",
+      "correct": true
+    }
+  },
+  {
+    "group": "yesno",
+    "prompt": "No Nilo15s can sing. Petra is a Nilo15. Can Petra sing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Flash": {
+      "answer": "no",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "no",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 16 buttons: Copy, Redo, Mute. Which button should I tap to copy this item?\nAnswer only, no explanation.",
+    "expected": "Copy",
+    "Flash": {
+      "answer": "Copy",
+      "correct": true
+    },
+    "Pro": {
+      "answer": "Copy",
+      "correct": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen 16 buttons: Copy, Redo, Mute. Which button should I tap to redo this item?\nAnswer only, no explanation.",
+    "expected": "Redo",
+    "Flash": {
+      "answer": "Delete",
+      "correct": false
+    },
+    "Pro": {
+      "answer": "Redo",
+      "correct": true
+    }
+  }
+]

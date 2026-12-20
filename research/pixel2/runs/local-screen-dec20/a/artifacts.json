@@ -1,0 +1,110 @@
+[
+  {
+    "name": "checkpoints.json",
+    "bytes": 371,
+    "sha256": "9f06b1ba5a8f60edcf0ced11b5f66eb8533e10687bc0b1efe1f9a478ecaba3fb",
+    "path": "checkpoints.json"
+  },
+  {
+    "name": "config.json",
+    "bytes": 327,
+    "sha256": "f55ef32eda5853b4822f376aafb2fa7ba7a21c37d02f3df3b86df86164a94b01",
+    "path": "config.json"
+  },
+  {
+    "name": "data-manifest.json",
+    "bytes": 325,
+    "sha256": "7e92b254a8043bafdfabb965a641a6cdbcb069e26bf8a213bb5e4346a53555e7",
+    "path": "data-manifest.json"
+  },
+  {
+    "name": "decision.md",
+    "bytes": 135,
+    "sha256": "8b189b86d2a86a7c51e29f57c295a2344db83d592aff78f2b3427e5af8348f7b",
+    "path": "decision.md"
+  },
+  {
+    "name": "environment.json",
+    "bytes": 207,
+    "sha256": "6849363954b877f800a88f05a8b47b9df94d5927b3c66c723e92766ace13d9e8",
+    "path": "environment.json"
+  },
+  {
+    "name": "c-flash.jsonl",
+    "bytes": 21652,
+    "sha256": "a6eb0a26df99b069d4cbf68cc4927974196a8296e5efc9e42eb8e0580f19bd21",
+    "path": "evaluation/c-flash.jsonl"
+  },
+  {
+    "name": "c-pro.jsonl",
+    "bytes": 21464,
+    "sha256": "90125f693225f6153cd71e9c969720a32d4e0d802ef89a7f4690b53f37a75403",
+    "path": "evaluation/c-pro.jsonl"
+  },
+  {
+    "name": "d-flash.jsonl",
+    "bytes": 21001,
+    "sha256": "533b48e0aa62ff1d2dffd7a5684f2ebae13960c6aaa64b1de94456f276e6c857",
+    "path": "evaluation/d-flash.jsonl"
+  },
+  {
+    "name": "d-pro.jsonl",
+    "bytes": 21160,
+    "sha256": "ff7594cb3a5c3bda44095a4548ea7aefd79c26c3eb6113f8ef7aa8733fae563f",
+    "path": "evaluation/d-pro.jsonl"
+  },
+  {
+    "name": "first-flash.jsonl",
+    "bytes": 22180,
+    "sha256": "1280dbfe6a3aff70461f144ea62ad48af8b6685ebd133efbfdbdf6ef78b4a35c",
+    "path": "evaluation/first-flash.jsonl"
+  },
+  {
+    "name": "first-pro.jsonl",
+    "bytes": 22153,
+    "sha256": "7fea26ad36ce6251f99658e7ca8ed873d9259ba4dfbe88afb0e43dcb33e88dad",
+    "path": "evaluation/first-pro.jsonl"
+  },
+  {
+    "name": "summary.json",
+    "bytes": 339,
+    "sha256": "bc7881a13f0ce75ac4e70f4a2ce86003fbd6fc954544da66f25eee7c033e27ac",
+    "path": "evaluation/summary.json"
+  },
+  {
+    "name": "execution.log.txt",
+    "bytes": 6865,
+    "sha256": "06fcb10ec7ed03111f7f0598fc88b078846f8d11eae4fff2b70a31f05ace7dc0",
+    "path": "execution.log.txt"
+  },
+  {
+    "name": "metrics.json",
+    "bytes": 2272,
+    "sha256": "f3aaeeb32cb418836933f381a71f74c8438f7bcab2600ca3be80e2ca78560741",
+    "path": "metrics.json"
+  },
+  {
+    "name": "model-manifest.json",
+    "bytes": 195,
+    "sha256": "199947891ac0efe7a57950ca0ab06ae03696c1db0748676ea856baa7e92fcd9e",
+    "path": "model-manifest.json"
+  },
+  {
+    "name": "README.md",
+    "bytes": 392,
+    "sha256": "d7f6152f9e09feda4ffb691ff9d3d3d6889c04153860827e0f42107daf1d7366",
+    "path": "README.md"
+  },
+  {
+    "name": "REPRODUCE.md",
+    "bytes": 56,
+    "sha256": "f1ae4729390ac1903dbe3fac5d1a4ad1b9d682f749b33392b34b102fcc57b61f",
+    "path": "REPRODUCE.md"
+  },
+  {
+    "name": "run.json",
+    "bytes": 519,
+    "sha256": "c10218d641d688c8f0e29329a9ef4e8810993bcf4034e0233b1c5bcff76104fd",
+    "path": "run.json"
+  }
+]
