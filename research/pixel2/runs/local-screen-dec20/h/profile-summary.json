@@ -1,0 +1,70 @@
+{
+  "activities": [
+    "ProfilerActivity.CPU",
+    "ProfilerActivity.CUDA"
+  ],
+  "gpu_events": 16380,
+  "cuda_us": 383395.70399999793,
+  "top_cpu": [
+    {
+      "op": "aten::convolution_backward",
+      "calls": 32,
+      "self_us": 886956.4999999991
+    },
+    {
+      "op": "aten::cudnn_convolution",
+      "calls": 32,
+      "self_us": 215751.80000000042
+    },
+    {
+      "op": "cudaLaunchKernel",
+      "calls": 15576,
+      "self_us": 157787.59999999293
+    },
+    {
+      "op": "cudaDeviceSynchronize",
+      "calls": 2,
+      "self_us": 42808.60000000009
+    },
+    {
+      "op": "aten::mm",
+      "calls": 908,
+      "self_us": 29350.500000003973
+    },
+    {
+      "op": "aten::copy_",
+      "calls": 2292,
+      "self_us": 16624.599999997045
+    },
+    {
+      "op": "aten::mul",
+      "calls": 910,
+      "self_us": 11730.400000003818
+    },
+    {
+      "op": "aten::bmm",
+      "calls": 384,
+      "self_us": 9568.399999996866
+    },
+    {
+      "op": "aten::_to_copy",
+      "calls": 1740,
+      "self_us": 9500.699999998982
+    },
+    {
+      "op": "Runtime Triggered Module Loading",
+      "calls": 2,
+      "self_us": 9286.2
+    },
+    {
+      "op": "cuLaunchKernel",
+      "calls": 548,
+      "self_us": 9283.799999999592
+    },
+    {
+      "op": "aten::empty_strided",
+      "calls": 1790,
+      "self_us": 8333.299999996994
+    }
+  ]
+}

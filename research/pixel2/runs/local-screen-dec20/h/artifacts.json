@@ -1,0 +1,206 @@
+[
+  {
+    "name": "answers-H.json",
+    "bytes": 265713,
+    "sha256": "6afbddd3d4c2d32f1cff5034468abd1c4aa75fe743fe1a26dad70039cecd64ec",
+    "path": "answers-H.json"
+  },
+  {
+    "name": "checkpoints.json",
+    "bytes": 750,
+    "sha256": "9b92e00c2c509c381ff1a23a931265da1384b55e4a5b29ed07b2e99bc1ddb309",
+    "path": "checkpoints.json"
+  },
+  {
+    "name": "config.json",
+    "bytes": 592,
+    "sha256": "6f66cb86049074646fa30bf244eff091089ab12a23ffaf2ca0b6d81678014657",
+    "path": "config.json"
+  },
+  {
+    "name": "data-manifest.json",
+    "bytes": 1033,
+    "sha256": "ab44ad07b0636a42f56e3ec3a15fce81dfa3019500df05be93271edd688e5c94",
+    "path": "data-manifest.json"
+  },
+  {
+    "name": "decision.md",
+    "bytes": 2699,
+    "sha256": "5c2601e2fb3cff3a3fecf39bf5ba23bd133f25df63210c2ef3d0c2ecceeed05a",
+    "path": "decision.md"
+  },
+  {
+    "name": "domains.json",
+    "bytes": 2679,
+    "sha256": "70e03d834a838bf89170ef7bbffb414c87f3c0451aa53956cbf0d756c745c8bb",
+    "path": "domains.json"
+  },
+  {
+    "name": "environment.json",
+    "bytes": 197,
+    "sha256": "ab143abf657279ada1957b21db2042c157dec7987f4147a21155d558293ff0e5",
+    "path": "environment.json"
+  },
+  {
+    "name": "h-flash.jsonl",
+    "bytes": 20321,
+    "sha256": "16daadcc08d90cdf0d33300cb4e6e3342af0bab0ebcb0a56b969b156cb934b77",
+    "path": "evaluation/h-flash.jsonl"
+  },
+  {
+    "name": "h-pro.jsonl",
+    "bytes": 20411,
+    "sha256": "34e794d6c08705987914d04363e9a3dfa06920776cd9b650a22a68f99b2d857a",
+    "path": "evaluation/h-pro.jsonl"
+  },
+  {
+    "name": "summary.json",
+    "bytes": 353,
+    "sha256": "fdabfc57afdbad59c9804fba285e283de0b87d4564444338d63a3b6fb9250cc6",
+    "path": "evaluation/summary.json"
+  },
+  {
+    "name": "execution.log.txt",
+    "bytes": 3281,
+    "sha256": "c26f7cbab3e719d06c7f10653476ac964d6fc46071814aae651eb1c37df45b6e",
+    "path": "execution.log.txt"
+  },
+  {
+    "name": "h-lessons.json",
+    "bytes": 300098,
+    "sha256": "a45b4cd442ecba1924f828bc981f305d5af9dbfaa865b9b4a468340fe12ee14f",
+    "path": "h-lessons.json"
+  },
+  {
+    "name": "h-order.json",
+    "bytes": 26575,
+    "sha256": "0c685eab02bc8c991fab0398744aadc87c6b680b0d3ca606948cafc06c6d07d4",
+    "path": "h-order.json"
+  },
+  {
+    "name": "h-schedule.json",
+    "bytes": 49779,
+    "sha256": "152c0de720bfe98b8501d0fd145b09c1081ad3ebbe7cd55c0d06daa69620e6ba",
+    "path": "h-schedule.json"
+  },
+  {
+    "name": "host.jsonl",
+    "bytes": 14040,
+    "sha256": "bcf0d430fa3ef6858f14f4570aecab731c450f37c77888e562eb7a576fc7ad59",
+    "path": "host.jsonl"
+  },
+  {
+    "name": "metrics.json",
+    "bytes": 3109,
+    "sha256": "bf1a8c1b4670ee822b510ad88e57216c1166677adbee3454db0d05304d0bad5c",
+    "path": "metrics.json"
+  },
+  {
+    "name": "model-manifest.json",
+    "bytes": 303,
+    "sha256": "a4d9ade886be44705524209d8b4cec4c696e9c8f7fd15d3d6ce88f6cf251f2dc",
+    "path": "model-manifest.json"
+  },
+  {
+    "name": "profile-summary.json",
+    "bytes": 1360,
+    "sha256": "581f607567a35819535c93a00ad072675e614960c7d68fe27dd6069669458942",
+    "path": "profile-summary.json"
+  },
+  {
+    "name": "profile.log.txt",
+    "bytes": 3229,
+    "sha256": "d46764167ff7405ef46181c27cdd54e2691d03ece942153a7cf3a4f0ef7f13ed",
+    "path": "profile.log.txt"
+  },
+  {
+    "name": "progress.json",
+    "bytes": 4861,
+    "sha256": "4202a00bffc2d3f7b3c6bf3c08e986e0012a75e9150626390c965c896f592706",
+    "path": "progress.json"
+  },
+  {
+    "name": "protocol.md",
+    "bytes": 3596,
+    "sha256": "e658e58a62af7e4e85085182859c3d3cce1fe75b9cb0fc06cb201d0ec8c0f5ad",
+    "path": "protocol.md"
+  },
+  {
+    "name": "README.md",
+    "bytes": 2906,
+    "sha256": "ce2b8d6e164cc25dd575874841b2d3d5714a03a01977bdec4115b7c8d22dcb32",
+    "path": "README.md"
+  },
+  {
+    "name": "report.log.txt",
+    "bytes": 3005,
+    "sha256": "1a5aeefdb9cf811e914ca7ca813487a05eb6cf4e43547a5f711dea5f48af4b58",
+    "path": "report.log.txt"
+  },
+  {
+    "name": "REPRODUCE.md",
+    "bytes": 3376,
+    "sha256": "f24d8c43555749408807935c4f2aaa687edc88dff198331e971149d57a988b9f",
+    "path": "REPRODUCE.md"
+  },
+  {
+    "name": "run.json",
+    "bytes": 651,
+    "sha256": "5a9bed8d826e610051f7e57b1bf021fdc824fdb286500a3a909dae5f32cf8995",
+    "path": "run.json"
+  },
+  {
+    "name": "runtime-H.json",
+    "bytes": 4161,
+    "sha256": "c8234da92b7d4eb4da7b0095aac721a286f3cf6051dbca0eda975760ac9be86e",
+    "path": "runtime-H.json"
+  },
+  {
+    "name": "score.log.txt",
+    "bytes": 1919,
+    "sha256": "6dfbf03543b37f5c0fba3dc0b23695473a5f0c76faa47585e6f07d3c5b5c9d68",
+    "path": "score.log.txt"
+  },
+  {
+    "name": "scores-H.json",
+    "bytes": 11705,
+    "sha256": "5ac64ef17be4c6f6c065bcb275a22c32a14600849ccd128b9ab72bc4fd67b8c1",
+    "path": "scores-H.json"
+  },
+  {
+    "name": "stages.json",
+    "bytes": 52011,
+    "sha256": "f165db810355f0aa300b4bbe9e8d3dbe4509a89d76a33ef37c17d1dca4754cca",
+    "path": "stages.json"
+  },
+  {
+    "name": "teach.log.txt",
+    "bytes": 1540,
+    "sha256": "f59670396c886b7b130cf98df9fb71d18a8f0fb4451f8a1b7ac7c391b0c9eda4",
+    "path": "teach.log.txt"
+  },
+  {
+    "name": "teacher-H.json",
+    "bytes": 3526,
+    "sha256": "92a76851b07737e46c17b252eae3560cfd4f0f9851bde21804e8e8972958298c",
+    "path": "teacher-H.json"
+  },
+  {
+    "name": "telemetry.jsonl",
+    "bytes": 28136,
+    "sha256": "01024fedbd35449cc84052a007f7e172806f3c4ae6ea20af9cf79e70ffec9c97",
+    "path": "telemetry.jsonl"
+  },
+  {
+    "name": "test-H.json",
+    "bytes": 26948,
+    "sha256": "27001d87e856575d94a74e6c31070ee6e03d8f4158b8bdd667f1fd5ce00a3b3f",
+    "path": "test-H.json"
+  },
+  {
+    "name": "throughput-H.json",
+    "bytes": 1297,
+    "sha256": "055f6ae4c409590863fafe381b36c2013161e3bd86d5af17129ee4a3c67f77aa",
+    "path": "throughput-H.json"
+  }
+]

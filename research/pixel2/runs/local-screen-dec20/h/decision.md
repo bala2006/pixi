@@ -1,0 +1,13 @@
+# H decision • do not promote
+
+Both modes missed the frozen action, logic and path requirements. H reached 9/80 in each mode. G Flash led this panel with 18/80. E Pro led Pro with 15/80. Do not infer that these rankings carry over to different panels.
+
+H Flash and Pro got 1/16 and 0/16 strict Android actions. Five and four outputs were empty respectively, and five and four hit the cap. Both returned empty text for opening Basil Reader. No model completed a two-step episode with raw generation. H completed none with permitted-option ranking either. No physical Android interactions occurred.
+
+Flash solved four of six paired polarity tasks versus one for G. H Pro solved one. Both H modes reconstructed all 12 equation left sides but got zero numeric results. For example, both generated 18 - 3 = 12 and 3 - 18 = -10. Both gave Gala for the oldest and youngest questions about Suki, Nala and Bo. Neither solved any held-out paths. Accuracy on familiar H training prompts rose to 16/40 Flash and 14/40 Pro. This is an acquisition diagnostic only.
+
+H completed 570 updates with no skips or OOM retries. The 300-update model snapshot cost 1.67 seconds. The 700-update milestone was never reached. H saw all 300 distinct paired prompts, repeated 158, and trained on 120 paths each at lengths two, three and four plus 27 five-step paths. Only 1,455 exposures fell in E's seven Android domains. The full schedule would have given more repetitions. The teacher matched 16/475 complete path answers with the selected demonstration. The prior mismatch remains substantial. The cache gate also leaves no soft signal on a new single-token answer once the first token and terminators are masked.
+
+H's recorded clock median was 780 MHz, with AC connected and Balanced mode throughout the 193 GPU samples. Free system RAM fell as low as 0.36 GiB after CPU sampling began. The brief post-training trace recorded 16,380 GPU events, with convolution backward and launch overhead worth profiling under comparable conditions. These observations do not identify a single cause for the timing gap. Training telemetry supplies process time and system utilization, not an OS scheduling trace. H changed multiple variables and trained fewer updates than the others. No equal-update answer comparison was possible with the retained E/F/G final checkpoints.
+
+Keep E for action-format reference and G Flash as the overall reference on this panel. Before scaling, isolate the global newline loss change against E on matched batches and matched updates. Measure empty answers, JSON validity, first-token stop probability and numeric value accuracy separately. Preserve raw control validation and independent test splits.

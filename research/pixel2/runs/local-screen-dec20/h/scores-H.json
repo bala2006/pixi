@@ -1,0 +1,787 @@
+{
+  "scores": {
+    "E Flash": {
+      "total": 14,
+      "android": 12,
+      "general": 2,
+      "main": {
+        "action": [
+          10,
+          16
+        ],
+        "screen": [
+          2,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          1,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          1,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          0,
+          12
+        ],
+        "binary": [
+          6,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          0,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 0,
+        "equation": 0
+      },
+      "expression": 0,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          1,
+          8
+        ],
+        "age": [
+          0,
+          8
+        ],
+        "binary": [
+          4,
+          8
+        ],
+        "equation": [
+          0,
+          8
+        ],
+        "screen": [
+          3,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 1
+      },
+      "invalid": 11,
+      "constrained": 9,
+      "capped": 3
+    },
+    "E Pro": {
+      "total": 15,
+      "android": 13,
+      "general": 2,
+      "main": {
+        "action": [
+          10,
+          16
+        ],
+        "screen": [
+          3,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          1,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          1,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          0,
+          12
+        ],
+        "binary": [
+          6,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          0,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 0,
+        "equation": 0
+      },
+      "expression": 0,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          1,
+          8
+        ],
+        "age": [
+          0,
+          8
+        ],
+        "binary": [
+          4,
+          8
+        ],
+        "equation": [
+          0,
+          8
+        ],
+        "screen": [
+          3,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 1
+      },
+      "invalid": 11,
+      "constrained": 8,
+      "capped": 2
+    },
+    "F Flash": {
+      "total": 11,
+      "android": 10,
+      "general": 1,
+      "main": {
+        "action": [
+          6,
+          16
+        ],
+        "screen": [
+          4,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          1,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          0,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          0,
+          12
+        ],
+        "binary": [
+          6,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          0,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 0,
+        "equation": 0
+      },
+      "expression": 1,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          1,
+          8
+        ],
+        "age": [
+          0,
+          8
+        ],
+        "binary": [
+          4,
+          8
+        ],
+        "equation": [
+          0,
+          8
+        ],
+        "screen": [
+          2,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 1
+      },
+      "invalid": 10,
+      "constrained": 10,
+      "capped": 1
+    },
+    "F Pro": {
+      "total": 14,
+      "android": 12,
+      "general": 2,
+      "main": {
+        "action": [
+          5,
+          16
+        ],
+        "screen": [
+          7,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          1,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          1,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          1,
+          12
+        ],
+        "binary": [
+          6,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          1,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 0,
+        "equation": 0
+      },
+      "expression": 0,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          1,
+          8
+        ],
+        "age": [
+          0,
+          8
+        ],
+        "binary": [
+          4,
+          8
+        ],
+        "equation": [
+          0,
+          8
+        ],
+        "screen": [
+          2,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 1
+      },
+      "invalid": 8,
+      "constrained": 11,
+      "capped": 3
+    },
+    "G Flash": {
+      "total": 18,
+      "android": 15,
+      "general": 3,
+      "main": {
+        "action": [
+          9,
+          16
+        ],
+        "screen": [
+          6,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          2,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          1,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          1,
+          12
+        ],
+        "binary": [
+          6,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          0,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 1,
+        "equation": 0
+      },
+      "expression": 0,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          1,
+          8
+        ],
+        "age": [
+          1,
+          8
+        ],
+        "binary": [
+          6,
+          8
+        ],
+        "equation": [
+          0,
+          8
+        ],
+        "screen": [
+          3,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 1
+      },
+      "invalid": 8,
+      "constrained": 8,
+      "capped": 3
+    },
+    "G Pro": {
+      "total": 14,
+      "android": 12,
+      "general": 2,
+      "main": {
+        "action": [
+          8,
+          16
+        ],
+        "screen": [
+          4,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          1,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          1,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          2,
+          12
+        ],
+        "binary": [
+          7,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          0,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 1,
+        "equation": 0
+      },
+      "expression": 0,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          0,
+          8
+        ],
+        "age": [
+          0,
+          8
+        ],
+        "binary": [
+          4,
+          8
+        ],
+        "equation": [
+          0,
+          8
+        ],
+        "screen": [
+          3,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 1
+      },
+      "invalid": 11,
+      "constrained": 7,
+      "capped": 2
+    },
+    "H Flash": {
+      "total": 9,
+      "android": 6,
+      "general": 3,
+      "main": {
+        "action": [
+          1,
+          16
+        ],
+        "screen": [
+          5,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          2,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          1,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          0,
+          12
+        ],
+        "binary": [
+          10,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          0,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 4,
+        "equation": 0
+      },
+      "expression": 12,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          0,
+          8
+        ],
+        "age": [
+          2,
+          8
+        ],
+        "binary": [
+          8,
+          8
+        ],
+        "equation": [
+          1,
+          8
+        ],
+        "screen": [
+          5,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 0
+      },
+      "invalid": 8,
+      "constrained": 7,
+      "capped": 12
+    },
+    "H Pro": {
+      "total": 9,
+      "android": 6,
+      "general": 3,
+      "main": {
+        "action": [
+          0,
+          16
+        ],
+        "screen": [
+          6,
+          16
+        ],
+        "plan": [
+          0,
+          8
+        ],
+        "reading": [
+          0,
+          8
+        ],
+        "math": [
+          0,
+          8
+        ],
+        "logic": [
+          2,
+          8
+        ],
+        "code": [
+          0,
+          8
+        ],
+        "instruction": [
+          1,
+          8
+        ]
+      },
+      "transfer": {
+        "age": [
+          0,
+          12
+        ],
+        "binary": [
+          7,
+          12
+        ],
+        "equation": [
+          0,
+          12
+        ],
+        "familiar_path": [
+          0,
+          8
+        ]
+      },
+      "both": {
+        "age": 0,
+        "binary": 1,
+        "equation": 0
+      },
+      "expression": 12,
+      "numeric": 0,
+      "acquisition": {
+        "plan": [
+          0,
+          8
+        ],
+        "age": [
+          0,
+          8
+        ],
+        "binary": [
+          8,
+          8
+        ],
+        "equation": [
+          1,
+          8
+        ],
+        "screen": [
+          5,
+          8
+        ]
+      },
+      "sim": {
+        "answer": 0,
+        "constrained": 0
+      },
+      "invalid": 7,
+      "constrained": 8,
+      "capped": 10
+    }
+  },
+  "gates": {
+    " Flash": {
+      "action": false,
+      "logic": false,
+      "plan": false
+    },
+    " Pro": {
+      "action": false,
+      "logic": true,
+      "plan": false
+    }
+  },
+  "accepted": false,
+  "changes": {
+    "E Flash": {
+      "gains": 5,
+      "losses": 10
+    },
+    "F Flash": {
+      "gains": 4,
+      "losses": 6
+    },
+    "G Flash": {
+      "gains": 1,
+      "losses": 10
+    },
+    "E Pro": {
+      "gains": 4,
+      "losses": 10
+    },
+    "F Pro": {
+      "gains": 3,
+      "losses": 8
+    },
+    "G Pro": {
+      "gains": 3,
+      "losses": 8
+    }
+  }
+}

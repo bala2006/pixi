@@ -112,7 +112,7 @@ def main():
   live('Evaluation','Verifying '+arm)
   p=folder/f'pixi-experiment-{arm}.pt'
   assert digest(p)==J(folder/f'metrics-{arm}.json')['checkpoint_sha256']
-  obj=torch.load(p,map_location='cpu',weights_only=True);m.load_state_dict(obj['model'],strict=True);del obj
+  obj=torch.load(p,map_location='cpu',weights_only=True,mmap=True);m.load_state_dict(obj['model'],strict=True);del obj
   print('verified',arm,flush=True)
   for pro in [False,True]:
    key=arm+(' Pro' if pro else ' Flash')

@@ -1,0 +1,44 @@
+{
+  "sha256": "2d2fa78c31da50cee66ac9253acc00f7f7c8f516d4fb98429d775c1f31100c48",
+  "order_sha256": "0c685eab02bc8c991fab0398744aadc87c6b680b0d3ca606948cafc06c6d07d4",
+  "examples": 4560,
+  "supervised_tokens": 69988,
+  "mix": {
+    "long_press": 123,
+    "instruction": 366,
+    "screen": 479,
+    "path": 387,
+    "code": 148,
+    "navigation": 122,
+    "chat": 123,
+    "qa": 744,
+    "scroll": 101,
+    "click": 124,
+    "open_app": 119,
+    "copy": 423,
+    "calc": 249,
+    "safety": 123,
+    "science": 122,
+    "short": 198,
+    "equation": 151,
+    "binary": 153,
+    "age": 154,
+    "math": 121,
+    "story": 30
+  },
+  "unique_prompts": 4402,
+  "test_sha256": "27001d87e856575d94a74e6c31070ee6e03d8f4158b8bdd667f1fd5ce00a3b3f",
+  "sources": "experiments/pixel2/local-screen-dec20/sources.md",
+  "exposures": {
+    "reasoning_occurrences": 458,
+    "distinct_reasoning": 300,
+    "reasoning_repeated": 158,
+    "path_lengths": {
+      "2": 120,
+      "3": 120,
+      "4": 120,
+      "5": 27
+    },
+    "android": 1455
+  }
+}

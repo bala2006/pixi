@@ -1,0 +1,10 @@
+{'missing_keys': [], 'unexpected_keys': [], 'mismatched_keys': [], 'error_msgs': []}
+teacher False 0 120
+teacher True 0 120
+pilot defaultdict(<class 'collections.Counter'>, {'path': Counter({'content': 131, 'eligible_content': 77, 'n': 24, 'first': 0, 'full_with_stop': 0}), 'age': Counter({'content': 42, 'n': 24, 'eligible_content': 23, 'first': 11, 'full_with_stop': 11}), 'equation': Counter({'content': 168, 'eligible_content': 143, 'n': 24, 'first': 4, 'full_with_stop': 4}), 'binary': Counter({'n': 24, 'content': 24, 'first': 0, 'full_with_stop': 0, 'eligible_content': 0}), 'screen': Counter({'content': 32, 'n': 24, 'eligible_content': 20, 'first': 15, 'full_with_stop': 14})}) defaultdict(<class 'collections.Counter'>, {'age': Counter({'content': 42, 'n': 24, 'eligible_content': 17, 'first': 6, 'full_with_stop': 4}), 'binary': Counter({'n': 24, 'content': 24, 'first': 10, 'full_with_stop': 10, 'eligible_content': 10}), 'path': Counter({'content': 131, 'eligible_content': 84, 'n': 24, 'first': 2, 'full_with_stop': 2}), 'equation': Counter({'content': 168, 'eligible_content': 148, 'n': 24, 'first': 4, 'full_with_stop': 4}), 'screen': Counter({'content': 32, 'n': 24, 'eligible_content': 24, 'first': 17, 'full_with_stop': 17})}) {'equation': True, 'binary': True, 'age': False, 'path': True, 'screen': True}
+teacher False 0 100
+teacher True 0 1275
+teacher True 320 1275
+teacher True 640 1275
+teacher True 960 1275
+verified unique continuations Counter({'screen': 490, 'binary': 50, 'age': 45, 'equation': 16, 'path': 16})

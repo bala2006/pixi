@@ -1,0 +1,10 @@
+{
+  "model": "nested Pixel2",
+  "depth": 12,
+  "width": 512,
+  "flash": "top 1 of 10",
+  "pro": "top 2 of 15",
+  "teacher": "LiquidAI/LFM2.5-350M",
+  "teacher_revision": "9921cd4d82c0e3986887aa4b376f9446729ef8a3",
+  "teacher_sha256": "1c9c77a4471a7f590f85240f74ed1fc26df7fbde88c3006724e2f93ca993ea4e"
+}

@@ -1,0 +1,22 @@
+{
+  "batch": 8,
+  "lr": 1e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "precision": "FP16 AMP",
+  "clip": 1,
+  "seed": 42,
+  "flash": 0.45,
+  "pro": 0.55,
+  "aux": 0.01,
+  "method": "E engine with controlled pairs, path progression, screen rotations, teacher demonstration pilot and hard first/stop targets on changed rows. See protocol.md.",
+  "source": "experiments/pixel2/local-screen-dec20",
+  "microbatches": {
+    "4": 208,
+    "8": 347,
+    "2": 476
+  },
+  "selection_seed": 812,
+  "protocol_commit": "6d98ed4d0cd8629efa7accb6d2cfdc2ecf6f6ecc",
+  "teacher_pilot_seed": 901
+}

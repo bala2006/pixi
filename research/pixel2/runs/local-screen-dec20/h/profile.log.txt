@@ -1,0 +1,26 @@
+padding check False 2.384185791015625e-07 1.1175870895385742e-08
+padding check True 3.5762786865234375e-07 -1.4901161193847656e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+long_press {'indices': [6107, 3491], 'loss': 0.797688901424408, 'norm': 10.8404541015625}
+instruction {'indices': [2886, 6183], 'loss': 3.597268581390381, 'norm': 18.825298309326172}
+screen {'indices': [4750, 5527], 'loss': 0.45011666417121887, 'norm': 43.69002914428711}
+path {'indices': [5317, 3133], 'loss': 1.9802680015563965, 'norm': 59.63222122192383}
+code {'indices': [1478, 681], 'loss': 4.209280967712402, 'norm': 17.081031799316406}
+navigation {'indices': [5591, 4084], 'loss': 1.7123193740844727, 'norm': 12.42386245727539}
+chat {'indices': [390, 827], 'loss': 3.69041109085083, 'norm': 11.40176010131836}
+qa {'indices': [3073, 4505], 'loss': 1.2560309171676636, 'norm': 20.617155075073242}
+scroll {'indices': [6361, 2946], 'loss': 0.8841661214828491, 'norm': 13.982461929321289}
+click {'indices': [3722, 2758], 'loss': 0.8551714420318604, 'norm': 12.145553588867188}
+open_app {'indices': [1536, 1657], 'loss': 1.100150465965271, 'norm': 14.985713958740234}
+copy {'indices': [3080, 541], 'loss': 0.4926573634147644, 'norm': 33.3104362487793}
+calc {'indices': [3917, 3925], 'loss': 2.659475088119507, 'norm': 43.06955337524414}
+safety {'indices': [758, 3555], 'loss': 0.2216026484966278, 'norm': 19.549806594848633}
+science {'indices': [1986, 5300], 'loss': 2.075340509414673, 'norm': 19.656391143798828}
+short {'indices': [3520, 4887], 'loss': 0.32298803329467773, 'norm': 24.431011199951172}
+equation {'indices': [3858, 692], 'loss': 0.6036814451217651, 'norm': 15.16381549835205}
+binary {'indices': [4828, 3259], 'loss': 0.020257756114006042, 'norm': 1.119491457939148}
+age {'indices': [5507, 721], 'loss': 1.1148916482925415, 'norm': 66.9798583984375}
+math {'indices': [971, 1416], 'loss': 3.0634307861328125, 'norm': 12.952064514160156}
+story {'indices': [1300, 691], 'loss': 1.4848262071609497, 'norm': 8.8391695022583}
+supported [<ProfilerActivity.CPU: 0>, <ProfilerActivity.CUDA: 2>]
+{'activities': ['ProfilerActivity.CPU', 'ProfilerActivity.CUDA'], 'gpu_events': 16380, 'cuda_us': 383395.70399999793, 'top_cpu': [{'op': 'aten::convolution_backward', 'calls': 32, 'self_us': 886956.4999999991}, {'op': 'aten::cudnn_convolution', 'calls': 32, 'self_us': 215751.80000000042}, {'op': 'cudaLaunchKernel', 'calls': 15576, 'self_us': 157787.59999999293}, {'op': 'cudaDeviceSynchronize', 'calls': 2, 'self_us': 42808.60000000009}, {'op': 'aten::mm', 'calls': 908, 'self_us': 29350.500000003973}, {'op': 'aten::copy_', 'calls': 2292, 'self_us': 16624.599999997045}, {'op': 'aten::mul', 'calls': 910, 'self_us': 11730.400000003818}, {'op': 'aten::bmm', 'calls': 384, 'self_us': 9568.399999996866}, {'op': 'aten::_to_copy', 'calls': 1740, 'self_us': 9500.699999998982}, {'op': 'Runtime Triggered Module Loading', 'calls': 2, 'self_us': 9286.2}, {'op': 'cuLaunchKernel', 'calls': 548, 'self_us': 9283.799999999592}, {'op': 'aten::empty_strided', 'calls': 1790, 'self_us': 8333.299999996994}]}
