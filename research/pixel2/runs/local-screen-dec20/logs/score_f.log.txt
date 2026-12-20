@@ -1,0 +1,22 @@
+E verified
+E Pro 0 11
+E Pro 16 2
+E Pro 32 0
+E Pro 40 3
+E Pro 60 2
+E Flash 0 9
+E Flash 16 3
+E Flash 32 0
+E Flash 40 2
+E Flash 60 2
+F verified
+F Pro 0 4
+F Pro 16 4
+F Pro 32 0
+F Pro 40 3
+F Pro 60 1
+F Flash 0 3
+F Flash 16 4
+F Flash 32 0
+F Flash 40 4
+F Flash 60 3

@@ -1,0 +1,19 @@
+{
+  "batch": 8,
+  "lr": 1e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "precision": "FP16 AMP",
+  "clip": 1,
+  "seed": 42,
+  "flash": 0.45,
+  "pro": 0.55,
+  "aux": 0.01,
+  "method": "Grouped expert buffers, CUDA graph loss, GPU input store, adaptive sampling, additional verified synthetic lessons. See series record.",
+  "source": "experiments/pixel2/local-screen-dec20",
+  "microbatches": {
+    "8": 941,
+    "4": 176,
+    "2": 448
+  }
+}

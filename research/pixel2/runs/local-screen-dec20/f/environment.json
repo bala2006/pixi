@@ -1,0 +1,10 @@
+{
+  "os": "Windows",
+  "device": "RTX 4050 Laptop GPU",
+  "memory_MiB": 6141,
+  "python": "3.12",
+  "torch": "2.8.0+cu128",
+  "world_size": 1,
+  "driver_at_setup": "581.86",
+  "exact_lock": null
+}

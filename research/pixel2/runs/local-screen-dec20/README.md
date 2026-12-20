@@ -16,3 +16,34 @@ Six independent 600-second screens branch from private step 12,544. Flash and Pr
 ## Reading the files
 
 Raw answer JSON has one record per prompt with reference, candidate text, exact score and cap flag. The first panel uses generated-answers.json, followed by answers-C, D and E. Greedy outputs use exact parsed JSON objects for actions, ordered labels for paths and normalized short answers with case retained for code and instruction tasks. Correct actions require matching arguments. Data sources and executable snapshots are [here](../../../../experiments/pixel2/local-screen-dec20). No production promotion or eight-hour continuation is implied.
+
+## F closeout
+
+Keep E as the baseline. F failed the [acceptance criteria](f/scores-F.json). Neither model is ready for autonomous control. No eight-hour run was started. The [F record](f/README.md) includes a verified checkpoint manifest, progress samples, domain losses and row order. The checkpoint remains private.
+
+| Timed measurement | E | F |
+|---|---:|---:|
+| Final step | 13723 | 13685 |
+| Seconds | 600.313 | 601.516 |
+| Updates | 1179 | 1141 |
+| Examples / unique | 9432 / 6360 | 9128 / 9128 |
+| Supervised tokens | 154489 | 86515 |
+| Supervised tokens/s | 257.35 | 143.83 |
+| Examples/s | 15.71 | 15.17 |
+| Peak allocated / reserved GiB | 3.727 / 4.164 | 3.626 / 4.045 |
+| Padding | 3.31% | 3.61% |
+| First token eligible for KD | 22.53% | 40.34% |
+
+Both runs had zero skipped updates and zero OOM retries. F saved 2.7% peak allocated memory. Supervised throughput fell 44.1%, largely because target length fell from 16.38 to 9.48 tokens per example. Examples/s fell 3.4%. [Training comparison](f/throughput-F.json) covers one run each. Hold data order constant in a future routing benchmark and retain E's action coverage before changing other objectives.
+
+| Model | Total /80 | Actions /16 | Screen /16 | Plan /8 | General /40 |
+|---|---:|---:|---:|---:|---:|
+| E Flash | 16 | 9 | 3 | 0 | 4 |
+| F Flash | 14 | 3 | 4 | 0 | 7 |
+| E Pro | 18 | 11 | 2 | 0 | 5 |
+| F Pro | 12 | 4 | 4 | 0 | 4 |
+| Teacher | 24 | 0 | 9 | 0 | 15 |
+
+[Matched answers](f/answers-F.json) and [teacher outputs](f/teacher-F.json) use the [same panel](f/test-F.json). freeze_f.py checked prior panels and local data. overlap_f.py confirmed zero normalized prompt matches in either training pool. Pretraining exposure is unknown. Flash gained seven answers and lost nine. Pro gained three and lost nine. Both changed the slowest runner from Lira to Mina correctly, but changed the Python b count from 2 to bamboo. On item 5 both changed a correct click into open_app for Taste. Higher teacher eligibility did not establish better transfer. The teacher missed every strict action and plan.
+
+The separate [constrained choice test](f/candidate-F.json) rotated three choices for each of 16 tasks. E Flash, E Pro, F Flash and F Pro scored 16, 15, 14 and 15 out of 48 respectively. No model kept the same semantic choice across all rotations on any item. These repeated prompts are dependent. Correctness near one third offers no reliable evidence of screen understanding.

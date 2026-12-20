@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "E Pro": {
+      "total": 18,
+      "android": 13,
+      "decision_plan": 2,
+      "general": 5,
+      "actions": 11,
+      "screen": 2,
+      "plan": 0,
+      "right_action_type": 15,
+      "click_prefix": 4,
+      "reading": 1,
+      "math": 0,
+      "logic": 2,
+      "code": 1,
+      "instruction": 1,
+      "truncated": 3
+    },
+    "E Flash": {
+      "total": 16,
+      "android": 12,
+      "decision_plan": 3,
+      "general": 4,
+      "actions": 9,
+      "screen": 3,
+      "plan": 0,
+      "right_action_type": 14,
+      "click_prefix": 4,
+      "reading": 0,
+      "math": 0,
+      "logic": 2,
+      "code": 1,
+      "instruction": 1,
+      "truncated": 3
+    },
+    "F Pro": {
+      "total": 12,
+      "android": 8,
+      "decision_plan": 4,
+      "general": 4,
+      "actions": 4,
+      "screen": 4,
+      "plan": 0,
+      "right_action_type": 8,
+      "click_prefix": 3,
+      "reading": 0,
+      "math": 0,
+      "logic": 3,
+      "code": 0,
+      "instruction": 1,
+      "truncated": 4
+    },
+    "F Flash": {
+      "total": 14,
+      "android": 7,
+      "decision_plan": 4,
+      "general": 7,
+      "actions": 3,
+      "screen": 4,
+      "plan": 0,
+      "right_action_type": 5,
+      "click_prefix": 3,
+      "reading": 1,
+      "math": 0,
+      "logic": 5,
+      "code": 0,
+      "instruction": 1,
+      "truncated": 3
+    }
+  },
+  "criteria": "In each mode, exceed the best prior total and combined screen + plan score, and match or exceed the best prior general score.",
+  "gates": {
+    "Pro": {
+      "total": false,
+      "decision_plan": true,
+      "general": false
+    },
+    "Flash": {
+      "total": false,
+      "decision_plan": true,
+      "general": true
+    }
+  },
+  "accepted": false
+}

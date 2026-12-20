@@ -1,0 +1,38 @@
+{
+  "E": {
+    "checkpoint": 13723,
+    "seconds": 600.3130000000001,
+    "updates": 1179,
+    "examples": 9432,
+    "unique": 6360,
+    "tokens": 154489,
+    "tokens_per_second": 257.34741709741417,
+    "examples_per_second": 15.711803675749149,
+    "seconds_per_update": 0.5091713316369806,
+    "answer_tokens_per_example": 16.379240882103478,
+    "allocated_GiB": 3.727206230163574,
+    "reserved_GiB": 4.1640625,
+    "padding_pct": 3.3068489752658192,
+    "oom": 0,
+    "skips": 0,
+    "first_teacher_pct": 22.529686174724343
+  },
+  "F": {
+    "checkpoint": 13685,
+    "seconds": 601.5159999999996,
+    "updates": 1141,
+    "examples": 9128,
+    "unique": 9128,
+    "tokens": 86515,
+    "tokens_per_second": 143.828260594897,
+    "examples_per_second": 15.174991188929315,
+    "seconds_per_update": 0.5271831726555649,
+    "answer_tokens_per_example": 9.477979842243647,
+    "allocated_GiB": 3.625790596008301,
+    "reserved_GiB": 4.044921875,
+    "padding_pct": 3.6125865562198545,
+    "oom": 0,
+    "skips": 0,
+    "first_teacher_pct": 40.33742331288344
+  }
+}

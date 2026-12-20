@@ -1,0 +1,146 @@
+[
+  {
+    "name": "answers-F.json",
+    "bytes": 50674,
+    "sha256": "e1ddbbe0d67bbd558687fc03f59915026842286bf50703d6cf1a3522c5ee64e4",
+    "path": "answers-F.json"
+  },
+  {
+    "name": "candidate-F.json",
+    "bytes": 25037,
+    "sha256": "dcac8e065d981851cdcec24883b4bd97f03fa9851392358b2fe0a9aeed15d849",
+    "path": "candidate-F.json"
+  },
+  {
+    "name": "checkpoints.json",
+    "bytes": 361,
+    "sha256": "7fc0c6d09f477d631a06a8a9d1363b4074dcbbba238822f75c66230107997b97",
+    "path": "checkpoints.json"
+  },
+  {
+    "name": "config.json",
+    "bytes": 450,
+    "sha256": "90f3391f2789f7400145121f14ce88de51d8dea373adc6df7ea2ab68152f6534",
+    "path": "config.json"
+  },
+  {
+    "name": "data-manifest.json",
+    "bytes": 894,
+    "sha256": "0307254ea5959f71b461114787bf61ef32af4f4d4fec2d2d706c0a6aba1b97f4",
+    "path": "data-manifest.json"
+  },
+  {
+    "name": "decision.md",
+    "bytes": 227,
+    "sha256": "95d7f2f83dcd3f1433b3fc26ea2845fcb08db5aeb09df40dbbf9eecae2134daf",
+    "path": "decision.md"
+  },
+  {
+    "name": "environment.json",
+    "bytes": 197,
+    "sha256": "ab143abf657279ada1957b21db2042c157dec7987f4147a21155d558293ff0e5",
+    "path": "environment.json"
+  },
+  {
+    "name": "f-flash.jsonl",
+    "bytes": 19273,
+    "sha256": "36cdc0ee835c24c3e733422418312f53f34b9facea2f046c31a7ca6449c75154",
+    "path": "evaluation/f-flash.jsonl"
+  },
+  {
+    "name": "f-pro.jsonl",
+    "bytes": 19234,
+    "sha256": "50fbf5e9f97f823c54d2f13de6f429a47f55a58afacfc0d008f3af533387e52d",
+    "path": "evaluation/f-pro.jsonl"
+  },
+  {
+    "name": "summary.json",
+    "bytes": 253,
+    "sha256": "911efcd6b20624b68f3e8c62ab7e81e60feb7a09dadc328a89f1941250dc04ec",
+    "path": "evaluation/summary.json"
+  },
+  {
+    "name": "execution.log.txt",
+    "bytes": 3373,
+    "sha256": "e9cbe004cbb80667d814bf0f9faa894b392d706db1013ad21d2173b14f9093bd",
+    "path": "execution.log.txt"
+  },
+  {
+    "name": "f-order.json",
+    "bytes": 58235,
+    "sha256": "24ffaa61d68fdd50828052e1f7b4a3fe819fb0aad36031ba5f8806bd42ef7fba",
+    "path": "f-order.json"
+  },
+  {
+    "name": "metrics.json",
+    "bytes": 3209,
+    "sha256": "16896135f4f0b4c5d6c657a1000011053d295b75f305fed41540d88267944322",
+    "path": "metrics.json"
+  },
+  {
+    "name": "model-manifest.json",
+    "bytes": 303,
+    "sha256": "a4d9ade886be44705524209d8b4cec4c696e9c8f7fd15d3d6ce88f6cf251f2dc",
+    "path": "model-manifest.json"
+  },
+  {
+    "name": "progress.json",
+    "bytes": 6405,
+    "sha256": "28d6240132480c276b56cd22a25de74550b98a11febfc2e88b751bf4d9e53747",
+    "path": "progress.json"
+  },
+  {
+    "name": "README.md",
+    "bytes": 481,
+    "sha256": "4d6cd8707f8b1ce057ee33d2d7a0efd6869a6a900362c6ad2584be8ed747fa17",
+    "path": "README.md"
+  },
+  {
+    "name": "REPRODUCE.md",
+    "bytes": 55,
+    "sha256": "91880fc9786ea6946ef0332109ae928b1765609a78a770f8565a2b266bfca912",
+    "path": "REPRODUCE.md"
+  },
+  {
+    "name": "run.json",
+    "bytes": 649,
+    "sha256": "33dcca219fec4fee021da2427d79292d478c487b7ede594b4871671e55b0a659",
+    "path": "run.json"
+  },
+  {
+    "name": "scores-F.json",
+    "bytes": 1739,
+    "sha256": "f1a9cc4c369c354cebaf2b622e329926a0e997543aadd21dc416c55579ef0705",
+    "path": "scores-F.json"
+  },
+  {
+    "name": "skills.json",
+    "bytes": 864,
+    "sha256": "efb74db97f5952ee4e0c1f76e9d303a1d0156734af273691e7e6209afacd00b6",
+    "path": "skills.json"
+  },
+  {
+    "name": "teacher-coverage.json",
+    "bytes": 659,
+    "sha256": "dcf459dec803c89ae5cc50802c00a931da0291c2a83a104fe394b66e446b013a",
+    "path": "teacher-coverage.json"
+  },
+  {
+    "name": "teacher-F.json",
+    "bytes": 25267,
+    "sha256": "ed6fdabb46ee18179dc4a606fad9f56993580e2d151fe29c83b92426612579af",
+    "path": "teacher-F.json"
+  },
+  {
+    "name": "test-F.json",
+    "bytes": 14370,
+    "sha256": "e4d272ce4d1fba7f05d1144ca4814d4281425d36b3d7f9ca1187be5db8ee3eaf",
+    "path": "test-F.json"
+  },
+  {
+    "name": "throughput-F.json",
+    "bytes": 1065,
+    "sha256": "cd68627771e25ef141a987402c086bd93e8475b220292dc85a93a3c0b55480ce",
+    "path": "throughput-F.json"
+  }
+]

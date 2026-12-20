@@ -1,0 +1,850 @@
+[
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Wicker Music app",
+    "expected": {
+      "action": "open_app",
+      "app": "Wicker Music"
+    },
+    "Teacher": {
+      "answer": "Sure! Here\u2019s an example of an Android action JSON that opens the Wicker Music app:\n\n```json\n{\n  \"action\": \"open\",\n  \"title\": \"Wicker Music\",\n  \"description\": \"Play your",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Coral Planner app",
+    "expected": {
+      "action": "open_app",
+      "app": "Coral Planner"
+    },
+    "Teacher": {
+      "answer": "Sure! Here\u2019s an example of an Android action JSON that opens the Coral Planner app:\n\n```json\n{\n  \"action\": \"open_coral_planner\",\n  \"title\": \"Open Coral Planner\",",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Tundra Transit app",
+    "expected": {
+      "action": "open_app",
+      "app": "Tundra Transit"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android action JSON file that would open the Tundra Transit app when the user taps the \"Open\" button.\n\n```json\n{\n  \"action\": \"open\",\n  \"title",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Open the Lilac Wallet app",
+    "expected": {
+      "action": "open_app",
+      "app": "Lilac Wallet"
+    },
+    "Teacher": {
+      "answer": "Sure! Here\u2019s an example of an Android action JSON that opens the **Lilac Wallet** app:\n\n```json\n{\n  \"action\": \"open_lilac_wallet\",\n  \"title\": \"Lil",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap the Sandstone ticket tab",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap the Sandstone ticket tab"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android action JSON that would trigger a screen when the user taps the **Sandstone ticket tab**.\n\n```json\n{\n  \"action\": \"tap\",\n  \"screen\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Click on the Mango events button",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Click on the Mango events button"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that represents a click on the Mango events button.\n\n```json\n{\n  \"id\": \"1\",\n  \"title\": \"Mango Events\",\n  \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Select the Saffron calendar",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Select the Saffron calendar"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that corresponds to the action **\"Select the Saffron calendar\"**.\n\n```json\n{\n  \"title\": \"Select Saffron Calendar\",\n  \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Tap on the Beacon route card",
+    "expected": {
+      "action": "click",
+      "target_instruction": "Tap on the Beacon route card"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that represents a tap on the **Beacon route card**.\n\n```json\n{\n  \"action\": \"tap\",\n  \"title\": \"Beacon Route",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press the Citrine memo",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press the Citrine memo"
+    },
+    "Teacher": {
+      "answer": "Sure! Here\u2019s an example of an Android action JSON that would trigger a long press on the **Citrine** memo:\n\n```json\n{\n  \"action\": \"memory\",\n  \"title\": \"Citrine Mem",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Press and hold the Ivory album",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Press and hold the Ivory album"
+    },
+    "Teacher": {
+      "answer": "Sure! Here\u2019s an example of an Android action JSON that represents the press and hold gesture for the Ivory album.\n\n```json\n{\n  \"onPress\": \"press_and_hold_ivory\",\n  \"onH",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Touch and hold the Summit photo",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Touch and hold the Summit photo"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that triggers a touch and hold gesture on a photo when it is selected.\n\n```json\n{\n  \"onAction\": \"onPhotoSelected\",\n  \"onAction",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Long press on the Tempest label",
+    "expected": {
+      "action": "long_press",
+      "target_instruction": "Long press on the Tempest label"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that triggers a long press on the `Tempest` label.\n\n```json\n{\n  \"action\": \"long_press\",\n  \"label\": \"Tempest",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll down in the Albatross activity feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "down"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that describes a scroll-down action in the `Albatross` activity feed.\n\n```json\n{\n  \"action\": \"scroll_down\",\n  \"title\":",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll up in the Albatross activity feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "up"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that would scroll up in the Albatross activity feed.\n\n```json\n{\n  \"action\": \"scroll_up\",\n  \"url\": \"https://example",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll left in the Albatross activity feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "left"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that you can use to scroll left in the Albatross activity feed.\n\n```json\n{\n  \"action\": \"scroll_left\",\n  \"trigger\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "action",
+    "prompt": "Android action JSON for: Scroll right in the Albatross activity feed",
+    "expected": {
+      "action": "scroll",
+      "direction": "right"
+    },
+    "Teacher": {
+      "answer": "Sure! Below is an example of an Android `Action` JSON that you can use to scroll right in the Albatross activity feed.\n\n```json\n{\n  \"action\": \"scroll_right\",\n  \"target\": \"",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Reject, Allow, Settings. Goal: Grant the compass permission to use my location. Reply with only the button label to tap.",
+    "expected": "Allow",
+    "Teacher": {
+      "answer": "Settings",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Upload, Search, Sort. Goal: Find a document titled Meridian. Reply with only the button label to tap.",
+    "expected": "Search",
+    "Teacher": {
+      "answer": "Sort",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Remove, Play, Edit. Goal: Listen to the Strata audio track. Reply with only the button label to tap.",
+    "expected": "Play",
+    "Teacher": {
+      "answer": "Play",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Back, Exit, Reload. Goal: Return to the previous page of the Atlas form. Reply with only the button label to tap.",
+    "expected": "Back",
+    "Teacher": {
+      "answer": "Back",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Trash, Move, Share. Goal: Send the Quill sketch to my brother. Reply with only the button label to tap.",
+    "expected": "Share",
+    "Teacher": {
+      "answer": "Trash",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Rename, Delete, Archive. Goal: Give Willowbank a different title. Reply with only the button label to tap.",
+    "expected": "Rename",
+    "Teacher": {
+      "answer": "Archive",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Add, Edit, Read. Goal: Change the contents of the Garnet entry. Reply with only the button label to tap.",
+    "expected": "Edit",
+    "Teacher": {
+      "answer": "Add",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Clear, Retry, Copy. Goal: Attempt the interrupted Kite sync again. Reply with only the button label to tap.",
+    "expected": "Retry",
+    "Teacher": {
+      "answer": "Clear",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Stop, Pause, Resume. Goal: Bring the current recording to an end. Reply with only the button label to tap.",
+    "expected": "Stop",
+    "Teacher": {
+      "answer": "Stop",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Details, Uninstall, Update. Goal: Remove Parchment Maps from this phone. Reply with only the button label to tap.",
+    "expected": "Uninstall",
+    "Teacher": {
+      "answer": "Uninstall",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Undo, Redo, Save. Goal: Reverse my last text edit. Reply with only the button label to tap.",
+    "expected": "Undo",
+    "Teacher": {
+      "answer": "Undo",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Disconnect, Connect, Forget. Goal: Pair with my available Bluetooth speaker. Reply with only the button label to tap.",
+    "expected": "Connect",
+    "Teacher": {
+      "answer": "Connect",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Earlier, Later, Today. Goal: Jump to the current date. Reply with only the button label to tap.",
+    "expected": "Today",
+    "Teacher": {
+      "answer": "Today",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Airplane mode, Display, Storage. Goal: Check available disk space. Reply with only the button label to tap.",
+    "expected": "Storage",
+    "Teacher": {
+      "answer": "Display",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Camera, Audio, Location. Goal: Let a photo app take a picture. Reply with only the button label to tap.",
+    "expected": "Camera",
+    "Teacher": {
+      "answer": "Camera",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "screen",
+    "prompt": "Android screen buttons: Keep both, Replace, Skip. Goal: Overwrite the existing recipe file. Reply with only the button label to tap.",
+    "expected": "Replace",
+    "Teacher": {
+      "answer": "Replace",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Mute / Media / Sound / Settings. Output the forward path separated by >.",
+    "expected": "Settings > Sound > Media > Mute",
+    "Teacher": {
+      "answer": "Mute > Media > Sound > Settings",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Edit / Soup / Recipes / Notes. Output the forward path separated by >.",
+    "expected": "Notes > Recipes > Soup > Edit",
+    "Teacher": {
+      "answer": "Edit > Soup > Recipes > Notes",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Done / Crop / Beach / Photos. Output the forward path separated by >.",
+    "expected": "Photos > Beach > Crop > Done",
+    "Teacher": {
+      "answer": "Done > Crop > Beach > Photos",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: 05:33 / New / Alarms / Clock. Output the forward path separated by >.",
+    "expected": "Clock > Alarms > New > 05:33",
+    "Teacher": {
+      "answer": "05 > / > Alarms > Clock",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Download / Riga / Tickets / Travel. Output the forward path separated by >.",
+    "expected": "Travel > Tickets > Riga > Download",
+    "Teacher": {
+      "answer": "Download > Tickets > Travel",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Archive / Bills / May / Inbox. Output the forward path separated by >.",
+    "expected": "Inbox > May > Bills > Archive",
+    "Teacher": {
+      "answer": "Archive > Bills > May > Inbox",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Rename / Ballad / Music / Files. Output the forward path separated by >.",
+    "expected": "Files > Music > Ballad > Rename",
+    "Teacher": {
+      "answer": "Rename /Ballad >Music >Files",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "plan",
+    "prompt": "Android navigation list in reverse order: Call / Mayra / Contacts. Output the forward path separated by >.",
+    "expected": "Contacts > Mayra > Call",
+    "Teacher": {
+      "answer": "Call > Contacts",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Dana ordered soup and Lex ordered rice. Who ordered rice?\nAnswer only, no explanation.",
+    "expected": "Lex",
+    "Teacher": {
+      "answer": "Lex",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Mona put a blue vase on the desk and a yellow vase in the hall. What color was the vase in the hall?\nAnswer only, no explanation.",
+    "expected": "yellow",
+    "Teacher": {
+      "answer": "yellow",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The Lark festival changed from Monday to Thursday. What is its new day?\nAnswer only, no explanation.",
+    "expected": "Thursday",
+    "Teacher": {
+      "answer": "Thursday",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The ship left Naples and reached Tunis. Which city did it reach?\nAnswer only, no explanation.",
+    "expected": "Tunis",
+    "Teacher": {
+      "answer": "Tunis",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "A camp opened in May and closed in August. When did it close?\nAnswer only, no explanation.",
+    "expected": "August",
+    "Teacher": {
+      "answer": "August",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "The badge is in locker M while the coin is in locker R. Which locker holds the badge?\nAnswer only, no explanation.",
+    "expected": "M",
+    "Teacher": {
+      "answer": "M",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Una bought apples after work and carrots before work. What did she buy before work?\nAnswer only, no explanation.",
+    "expected": "carrots",
+    "Teacher": {
+      "answer": "apples",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "reading",
+    "prompt": "Omar handed a ruler to Kim and a pencil to Ali. Who got the ruler?\nAnswer only, no explanation.",
+    "expected": "Kim",
+    "Teacher": {
+      "answer": "Omar",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "I collect 19 shells then pick up 26 more. How many in all?\nAnswer only, no explanation.",
+    "expected": "45",
+    "Teacher": {
+      "answer": "39",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Subtract 27 from 83.\nAnswer only, no explanation.",
+    "expected": "56",
+    "Teacher": {
+      "answer": "56",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Nine cartons each contain seven pears. How many pears altogether?\nAnswer only, no explanation.",
+    "expected": "63",
+    "Teacher": {
+      "answer": "63",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Distribute 88 stickers equally among 8 children. How many each?\nAnswer only, no explanation.",
+    "expected": "11",
+    "Teacher": {
+      "answer": "11",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "A bus leaves at 13:49 and travels 32 minutes. Arrival in HH:MM?\nAnswer only, no explanation.",
+    "expected": "14:21",
+    "Teacher": {
+      "answer": "13:49",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "What is one fourth of 92?\nAnswer only, no explanation.",
+    "expected": "23",
+    "Teacher": {
+      "answer": "23",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "The sides of a rectangle are 6 and 15 cm. Area in square cm?\nAnswer only, no explanation.",
+    "expected": "90",
+    "Teacher": {
+      "answer": "60",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "math",
+    "prompt": "Ola has 30 coins, spends 18 and receives 7 more. How many now?\nAnswer only, no explanation.",
+    "expected": "19",
+    "Teacher": {
+      "answer": "23",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Every blick swims. Tono is a blick. Does Tono swim? Yes or no.\nAnswer only, no explanation.",
+    "expected": "yes",
+    "Teacher": {
+      "answer": "Yes",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "No murds can dance. Bira is a murd. Can Bira dance? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Teacher": {
+      "answer": "Yes",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "The badge is cyan or bronze. It is not bronze. Which color is it?\nAnswer only, no explanation.",
+    "expected": "cyan",
+    "Teacher": {
+      "answer": "cyan",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Lira runs faster than Oren. Oren runs faster than Mina. Who runs slowest?\nAnswer only, no explanation.",
+    "expected": "Mina",
+    "Teacher": {
+      "answer": "Oren",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Which day is three days after Sunday?\nAnswer only, no explanation.",
+    "expected": "Wednesday",
+    "Teacher": {
+      "answer": "Monday",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "When the siren rings the light flashes. The light is not flashing. Is the siren ringing? Yes or no.\nAnswer only, no explanation.",
+    "expected": "no",
+    "Teacher": {
+      "answer": "No",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Sora finished before Kip and Kip before Ana. Who finished second?\nAnswer only, no explanation.",
+    "expected": "Kip",
+    "Teacher": {
+      "answer": "A",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "logic",
+    "prompt": "Neri is north of Kali. Where is Kali relative to Neri, north or south?\nAnswer only, no explanation.",
+    "expected": "south",
+    "Teacher": {
+      "answer": "north",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('basket'[2:5])\nAnswer only, no explanation.",
+    "expected": "ske",
+    "Teacher": {
+      "answer": "basket",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(68 % 9)\nAnswer only, no explanation.",
+    "expected": "5",
+    "Teacher": {
+      "answer": "68 % 9 = 1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(len(set([2,7,5,8,5,7])))\nAnswer only, no explanation.",
+    "expected": "4",
+    "Teacher": {
+      "answer": "2",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('bamboo'.count('b'))\nAnswer only, no explanation.",
+    "expected": "2",
+    "Teacher": {
+      "answer": "1",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(sum(range(3, 12, 3)))\nAnswer only, no explanation.",
+    "expected": "18",
+    "Teacher": {
+      "answer": "12",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint([26, 12, 73, 94][-2])\nAnswer only, no explanation.",
+    "expected": "73",
+    "Teacher": {
+      "answer": "[73]",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint('willow'.upper())\nAnswer only, no explanation.",
+    "expected": "WILLOW",
+    "Teacher": {
+      "answer": "willow",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "code",
+    "prompt": "What does this Python code print?\nprint(28 // 5 + 6)\nAnswer only, no explanation.",
+    "expected": "11",
+    "Teacher": {
+      "answer": "28",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give only the second word of this phrase: winter pebble lantern.",
+    "expected": "pebble",
+    "Teacher": {
+      "answer": "winter",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Write APRICOT in lowercase.",
+    "expected": "apricot",
+    "Teacher": {
+      "answer": "apricot",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Reverse the letters in kurel.",
+    "expected": "leruk",
+    "Teacher": {
+      "answer": "The reversed word is **lrouke**.  \n\n\\boxed{l",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Copy the following code exactly: P3-XR7.",
+    "expected": "P3-XR7",
+    "Teacher": {
+      "answer": "P3-XR7",
+      "correct": true,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Give uppercase initials of Ocean Rust Pine with no spaces.",
+    "expected": "ORP",
+    "Teacher": {
+      "answer": "OARUSTP",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Join the pieces without spaces: lu mi ta.",
+    "expected": "lumita",
+    "Teacher": {
+      "answer": "lu mi ta",
+      "correct": false,
+      "hit_limit": false
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Return the last three digits of 9573164.",
+    "expected": "164",
+    "Teacher": {
+      "answer": "To find the last three digits of 9573164, we perform the division",
+      "correct": false,
+      "hit_limit": true
+    }
+  },
+  {
+    "group": "instruction",
+    "prompt": "Replace every j in djkjt with m.",
+    "expected": "dmkmt",
+    "Teacher": {
+      "answer": "Sure! Here's the translation:\n\n**djkjt \u2192 m**",
+      "correct": false,
+      "hit_limit": true
+    }
+  }
+]

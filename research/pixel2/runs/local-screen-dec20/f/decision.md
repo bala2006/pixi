@@ -1,0 +1,1 @@
+Grouped expert buffers, CUDA graph loss, GPU input store, adaptive sampling, additional verified synthetic lessons. See series record. Exploratory only. No production promotion. See ../README.md for comparison and limitations.

@@ -20,3 +20,15 @@ Owner-only input is Kaggle sekhar826/pixel-2-guarded-cont-12296-20261217 version
 ## Evidence gaps
 
 This is a retrospective exploratory archive. No pre-registered confirmatory claim. Each attempt links here. Missing event streams, exact UTC bounds when unknown, raw remote logs, exact patch histories and nonredistributable artifacts have not been reconstructed. Historical logs are sanitized excerpts of available original files, including a shared A/B stream. Original hashes identify private data and checkpoints, not standalone reproduction guarantees. No physical Android device was driven.
+
+## F1 and F2 implementation
+
+Both changes share a single timed run. No component-level speed or learning effect can be isolated from this comparison.
+
+**F1** groups ranked experts into three capacity bands for batched matrix multiplies. For N tokens with k selections per token, the expert at zero-based rank r receives at most floor(Nk/(r+1)) selections. Buffers round up, retain some padding and incur sorting and weight reordering costs. Six routing probes against D retained assignments with maximum loss difference about 0.00034 and minimum first-layer router gradient cosine above 0.99999. These probes do not predict speed relative to E.
+
+Inputs, labels and teacher tables reside on GPU. Windows of 96 examples are length sorted and shuffled in batches of eight. A 384-token target selects microbatches of 1, 2, 4 or 8. Activation checkpointing applies above 256 supervised positions. A custom autograd operation replays CUDA graphs for 64 and 128 positions with FP32 loss and logit derivative. Four padded numerical checks guard the loss. This covers the loss only and uses multiple kernels. Full-model graph capture and a single fused CUDA kernel remain untested.
+
+**F2** extends E's curated pool to 18,783 examples, including generated arithmetic, extraction, Python, intent, Android choices and short plans. The teacher cache uses BOS, 16 probabilities and a residual mass. Its weight is 20% only when its top token matches the reference with probability at least 0.5. Initial and selected action tokens receive double weight and the last token receives one quarter before per-example normalization. Teacher agreement biases ordering. Smoothed microbatch loss assigned to each represented group adjusts domain sampling alongside static priorities. This proxy is noisy. All targets are offline. The teacher and constrained button-choice tests are separate diagnostics.
+
+Run teacher_f.py, candidates_f.py and compare_f.py after report_f.py. Keep train_f.log, score_f.log, teach_f.log, bench_f.log, teacher_f.log and candidates_f.log in work for local packaging. The comparison verifies parent identity, token counts, order and training hashes, score totals and HTML row count. The private supplement contains training data and must remain local. The public archive records the row indices and hashes. Training start comes from the dashboard clock. The timer ends after the last full update. The monitor uses carriage returns and limits line width to avoid wrapping. Set live_f.live("Complete", "Evaluation finished") after all checks.
