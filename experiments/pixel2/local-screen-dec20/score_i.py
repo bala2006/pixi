@@ -107,15 +107,17 @@ def main():
  for t in result['states']:t['group']='screen'
  assert all(controls(t)==t['options'] and t['expected'] in t['options'] for t in result['states'])
  blocks=[('main',0,16,48),('main',16,32,16),('main',32,40,32),('main',40,60,16),('main',60,80,16),('transfer',0,18,16),('transfer',18,36,16),('transfer',36,44,32),('states',0,16,16),('acquisition',0,8,32),('acquisition',8,24,16),('acquisition',24,40,16)]
- for arm in list('EFGHI')+(['I570'] if (out/'step-570.pt').exists() else []):
+ extra=['I570'] if (out/'step-570.pt').exists() else (['H300','I300'] if (out/'step-300.pt').exists() else [])
+ for arm in list('EFGHI')+extra:
   folder=out.parent if arm=='E' else out.parent/('Experiment-'+arm)
   live('Evaluation','Verifying '+arm)
   p=folder/f'pixi-experiment-{arm}.pt'
-  if arm=='I570':
-   p=out/'step-570.pt'
-   assert digest(p)==J(out/'snapshot-hashes.json')[p.name]
+  if arm in extra:
+   p=out.parent/('Experiment-'+arm[0])/('step-'+arm[1:]+'.pt')
+   expected='12dae9aaa1f0ddfc082de1c9ed80206a10071bbdd6061c905f0114cefe593323' if arm=='H300' else J(out/'snapshot-hashes.json')[p.name]
+   assert digest(p)==expected
   else:assert digest(p)==J(folder/f'metrics-{arm}.json')['checkpoint_sha256']
-  obj=torch.load(p,map_location='cpu',weights_only=True,mmap=True);m.load_state_dict(obj if arm=='I570' else obj['model'],strict=True);del obj
+  obj=torch.load(p,map_location='cpu',weights_only=True,mmap=True);m.load_state_dict(obj if arm in extra else obj['model'],strict=True);del obj
   print('verified',arm,flush=True)
   for pro in [False,True]:
    key=arm+(' Pro' if pro else ' Flash')

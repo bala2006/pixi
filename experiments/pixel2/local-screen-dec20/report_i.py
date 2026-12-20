@@ -7,7 +7,7 @@ assert all({k:r[k] for k in t}==t for t,r in zip(P['main']+P['transfer'],R['main
 assert [len(R[g]) for g in ['main','transfer','states']]==[80,44,16]
 assert all(all(k in t for k in keys) for section in ['main','transfer','states','acquisition'] for t in R[section])
 s={}
-for k in keys+(['I570 Flash','I570 Pro'] if 'I570 Flash' in R['main'][0] else []):
+for k in keys+[k for k in R['episodes'] if k not in keys]:
  rows=R['main']; aux=R['transfer']; seen=R['acquisition']
  def hits(items):return sum(int(t[k]['correct']) for t in items)
  def group(items):return {g:[hits([t for t in items if t['group']==g]),sum(t['group']==g for t in items)] for g in dict.fromkeys(t['group'] for t in items)}

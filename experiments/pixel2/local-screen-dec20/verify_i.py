@@ -16,5 +16,5 @@ for k,m in s['scores'].items():
  for field in ('answer','constrained'):
   assert simulate(r['states'],k,field)==r['episodes'][k][field]
  print(k,'empty actions',sum(not t[k]['answer'] for t in r['main'][:16]))
-assert total==180*len(s['scores']) and len(s['scores']) in (10,12)
+assert total==180*len(s['scores']) and len(s['scores']) in (10,12,14)
 print('verified',total,'raw answers and',16*len(s['scores']),'simulator episodes')
