@@ -1,0 +1,22 @@
+{
+  "batch": 8,
+  "lr": 1e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "precision": "FP16 AMP",
+  "clip": 1,
+  "seed": 42,
+  "flash": 0.45,
+  "pro": 0.55,
+  "aux": 0.01,
+  "method": "E engine and uniform token weighting with H paired reasoning slots. See protocol.md.",
+  "source": "experiments/pixel2/local-screen-dec20",
+  "microbatches": {
+    "4": 198,
+    "8": 319,
+    "2": 440
+  },
+  "protocol_commit": "67c15825cee289897894512f2ba328f609326c78",
+  "paired_lesson_seed": 812,
+  "acquisition_seed": 803
+}

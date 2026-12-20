@@ -1,9 +1,12 @@
 {
   "correct_out_of_80": {
     "h-Flash": 9,
-    "h-Pro": 9
+    "h-Pro": 9,
+    "i-Flash": 10,
+    "i-Pro": 10
   },
   "decoding": "greedy; 48/32/16 token caps for action/plan/other; exact scoring in score scripts",
   "uncertainty": "Single run. Repeated task templates. Same questions across modes.",
-  "panel_h": "See H scorer for strict math signs, screen labels and separate auxiliary evaluations."
+  "panel_h": "See H scorer for strict math signs, screen labels and separate auxiliary evaluations.",
+  "panel_i": "See I scorer for strict math signs, screen labels and separate auxiliary evaluations."
 }

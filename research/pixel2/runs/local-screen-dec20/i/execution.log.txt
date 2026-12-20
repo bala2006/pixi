@@ -1,0 +1,20 @@
+preflight {'memory.free': 5636.0, 'memory.used': 286.0, 'utilization.gpu': 28.0, 'clocks.sm': 210.0, 'power.draw': 1.72, 'temperature.gpu': 47.0, 'ac': 1, 'ram_gib': 12.083442687988281, 'wall': 1797765218.3645797} []
+padding check False -4.76837158203125e-07 -7.450580596923828e-09
+padding check True -7.152557373046875e-07 -2.2351741790771484e-08
+checks Counter({'copy': 600, 'calc': 600, 'screen': 600, 'short': 600, 'path': 475, 'click': 200, 'long_press': 200, 'open_app': 195, 'scroll': 165}) excluded Counter({'scroll': 35, 'open_app': 5})
+Checking timing on 12 batches per pass
+Warm-up pass 1 took 35.00s
+Warm-up pass 2 took 8.55s
+Warm-up pass 3 took 5.92s
+Warm-up pass 4 took 6.65s
+Warm-up pass 5 took 8.63s
+Warm-up pass 6 took 8.91s
+Warm-up pass 7 took 8.80s
+starting timed run
+I 1 8 155 0.91 2.449
+I 100 800 12682 202.25 3.732
+I 200 1600 24472 302.24 3.733
+I 300 2400 37331 399.06 3.733
+I 400 3200 49923 489.02 3.733
+I 500 4000 62049 578.0 3.733
+verified I {'arm': 'I', 'step': 13072, 'parent_sha256': 'dec7f817eb66c83ab0f4040c7a536858eca23873f02561fdad86840404832277', 'train_sha256': 'bb0d6a5487f12b9a8d07f33bc0f5d5e97306a565151a3e76c24b56a9ebc82e9d', 'order_sha256': '8eb365b36565dc5dfe63417a63380df3169d2bc14f09d63171fc491b67a5f97f', 'cache_format': 'E-bos-v1+H-pairs', 'padding_mask': True, 'first_kd': 867, 'kd_tokens': 32238, 'kd_weight': 0.2, 'teacher': 'LiquidAI/LFM2.5-350M', 'mix': {'long_press': 113, 'instruction': 338, 'screen': 440, 'path': 362, 'code': 135, 'navigation': 113, 'chat': 112, 'qa': 693, 'scroll': 93, 'click': 113, 'open_app': 110, 'copy': 390, 'calc': 233, 'safety': 113, 'science': 113, 'short': 182, 'equation': 143, 'binary': 144, 'age': 145, 'math': 112, 'story': 27}, 'updates': 528, 'examples': 4224, 'unique': 4224, 'unique_prompts': 4092, 'seconds': 600.125, 'supervised_tokens': 65277, 'skips': 0, 'peak_bytes': 4007846912, 'reserved': 4448059392, 'before': {'actions_flash': 4.6817813491821285, 'actions_pro': 4.630018329620361, 'chat_flash': 3.8336312103271486, 'chat_pro': 3.8095388412475586, 'code_flash': 3.58688570022583, 'code_pro': 3.5607516765594482, 'instruction_flash': 4.156948890686035, 'instruction_pro': 4.133142776489258, 'math_flash': 3.834603214263916, 'math_pro': 3.842606658935547, 'navigation_flash': 3.419059181213379, 'navigation_pro': 3.391466007232666, 'qa_flash': 1.6880642986297607, 'qa_pro': 1.622005295753479, 'reasoning_flash': 4.501388168334961, 'reasoning_pro': 4.576370162963867, 'safety_flash': 3.2948160552978516, 'safety_pro': 3.340874042510986, 'science_flash': 2.1280351305007934, 'science_pro': 2.095014657974243, 'story_flash': 1.9833185958862305, 'story_pro': 1.9283021450042725}, 'baseline_source': 'D same parent', 'oom_retries': 0, 'actual': 233161, 'padded_total': 244596, 'padding_fraction': 0.04675056010727896, 'microbatches': {4: 198, 8: 319, 2: 440}, 'checkpoint_sha256': '80b52da5cbedfe523fcd241d97150e4639d1339f5fe56822838f8d5abd6a2cc3', 'after': {'actions_flash': 0.638818883895874, 'actions_pro': 0.5917417335510254, 'chat_flash': 3.7422157764434814, 'chat_pro': 3.7148022270202636, 'code_flash': 2.945517072677612, 'code_pro': 2.9045017433166502, 'instruction_flash': 3.8958411407470703, 'instruction_pro': 3.8699019241333006, 'math_flash': 3.2022285652160645, 'math_pro': 3.1911311626434324, 'navigation_flash': 2.6559356307983397, 'navigation_pro': 2.609153137207031, 'qa_flash': 1.650022087097168, 'qa_pro': 1.6256228637695314, 'reasoning_flash': 4.054566020965576, 'reasoning_pro': 4.058656005859375, 'safety_flash': 0.26942345857620237, 'safety_pro': 0.26039639234542844, 'science_flash': 1.6574983501434326, 'science_pro': 1.633664722442627, 'story_flash': 1.8979128789901734, 'story_pro': 1.8393606948852539}}

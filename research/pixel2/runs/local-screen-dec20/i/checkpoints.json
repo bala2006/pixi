@@ -1,0 +1,22 @@
+[
+  {
+    "name": "pixi-experiment-I.pt",
+    "bytes": 1942403835,
+    "sha256": "80b52da5cbedfe523fcd241d97150e4639d1339f5fe56822838f8d5abd6a2cc3",
+    "step": 13072,
+    "parent": "dec7f817eb66c83ab0f4040c7a536858eca23873f02561fdad86840404832277",
+    "access": "local owner only",
+    "verification": "finite reload, reference evaluation and independent SHA-256",
+    "remote_copy": null
+  },
+  {
+    "name": "step-300.pt",
+    "bytes": 648937117,
+    "sha256": "8d76afb7704946e637ea5b16c820fbc91da9a957c0cdd311808c8fa152e8be39",
+    "step": 12844,
+    "parent": "dec7f817eb66c83ab0f4040c7a536858eca23873f02561fdad86840404832277",
+    "access": "local owner only",
+    "verification": "model-only snapshot, SHA-256",
+    "remote_copy": null
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "action_audit": {
+    "E Flash": {
+      "json_action_objects": 16,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 0
+    },
+    "E Pro": {
+      "json_action_objects": 16,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 0
+    },
+    "F Flash": {
+      "json_action_objects": 15,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 0
+    },
+    "F Pro": {
+      "json_action_objects": 13,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 2
+    },
+    "G Flash": {
+      "json_action_objects": 15,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 1
+    },
+    "G Pro": {
+      "json_action_objects": 16,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 0
+    },
+    "H Flash": {
+      "json_action_objects": 10,
+      "empty": 2,
+      "tab_stop": 2,
+      "early_stop": 0,
+      "capped": 3
+    },
+    "H Pro": {
+      "json_action_objects": 9,
+      "empty": 2,
+      "tab_stop": 2,
+      "early_stop": 0,
+      "capped": 5
+    },
+    "I Flash": {
+      "json_action_objects": 16,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 0
+    },
+    "I Pro": {
+      "json_action_objects": 13,
+      "empty": 0,
+      "tab_stop": 0,
+      "early_stop": 0,
+      "capped": 3
+    },
+    "H300 Flash": {
+      "json_action_objects": 0,
+      "empty": 1,
+      "tab_stop": 1,
+      "early_stop": 0,
+      "capped": 7
+    },
+    "H300 Pro": {
+      "json_action_objects": 0,
+      "empty": 3,
+      "tab_stop": 3,
+      "early_stop": 0,
+      "capped": 5
+    },
+    "I300 Flash": {
+      "json_action_objects": 0,
+      "empty": 13,
+      "tab_stop": 13,
+      "early_stop": 0,
+      "capped": 0
+    },
+    "I300 Pro": {
+      "json_action_objects": 0,
+      "empty": 11,
+      "tab_stop": 11,
+      "early_stop": 0,
+      "capped": 0
+    }
+  },
+  "replay_changes": []
+}

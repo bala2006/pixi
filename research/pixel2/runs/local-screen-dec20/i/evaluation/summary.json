@@ -1,0 +1,10 @@
+{
+  "correct_out_of_80": {
+    "i-Flash": 13,
+    "i-Pro": 13
+  },
+  "decoding": "greedy; 48/32/16 token caps for action/plan/other; exact scoring in score scripts",
+  "uncertainty": "Single run. Repeated task templates. Same questions across modes.",
+  "panel_h": "See H scorer for strict math signs, screen labels and separate auxiliary evaluations.",
+  "panel_i": "See I scorer for strict math signs, screen labels and separate auxiliary evaluations."
+}

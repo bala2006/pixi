@@ -1,0 +1,15 @@
+E Flash empty actions 0
+E Pro empty actions 0
+F Flash empty actions 0
+F Pro empty actions 0
+G Flash empty actions 0
+G Pro empty actions 0
+H Flash empty actions 2
+H Pro empty actions 2
+I Flash empty actions 0
+I Pro empty actions 0
+H300 Flash empty actions 1
+H300 Pro empty actions 3
+I300 Flash empty actions 13
+I300 Pro empty actions 11
+verified 2520 raw answers and 224 simulator episodes

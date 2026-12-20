@@ -2,11 +2,13 @@
 
 ## Scope and interpretation
 
-Eight independent 600-second screens branch from private step 12,544. Flash and Pro share one checkpoint. Flash selects one of ten experts and Pro selects two of fifteen. The 12-layer model mixes convolutions and attention. Effective batch is eight. The clock includes optimizer updates and excludes data preparation, offline teacher cache, initialization, checkpoint export and evaluation. Reused task formats make these diagnostic results unsuitable as general intelligence estimates. Rows across panels differ. Compare models on the same panel only. Read [reproduction notes](REPRODUCE.md) for limitations.
+Nine independent 600-second screens branch from private step 12,544. Flash and Pro share one checkpoint. Flash selects one of ten experts and Pro selects two of fifteen. The 12-layer model mixes convolutions and attention. Effective batch is eight. The clock includes optimizer updates and excludes data preparation, offline teacher cache, initialization, checkpoint export and evaluation. Reused task formats make these diagnostic results unsuitable as general intelligence estimates. Rows across panels differ. Compare models on the same panel only. Read [reproduction notes](REPRODUCE.md) for limitations.
 
 [G results and all 480 answers](g/README.md) use a new panel. G improved both Android totals over E but missed the general score requirement against F. See the [decision](g/decision.md).
 
 [Experiment H](h/README.md) compares E, F, G and H on a new frozen panel and offline Android episodes. [Decision](h/decision.md) records a failed screen.
+
+[Experiment I](i/README.md) uses E weighting with H reasoning pairs. Its [decision](i/decision.md) covers matched evaluations and the 300-update comparison.
 
 ## Attempt sequence
 

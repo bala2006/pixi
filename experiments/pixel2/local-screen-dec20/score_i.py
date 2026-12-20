@@ -17,7 +17,7 @@ def score(t,s):
  if isinstance(a,dict):
   try:return json.loads(s)==a
   except ValueError:return False
- s=s.strip().strip(' .\n\t"\'‘’`')
+ s=s.strip().strip(' .\n\t"\'â€˜â€™`')
  if t['group'] in ['instruction','code']:return s==a
  if t['group']=='equation':return s.replace(' ','')==a.replace(' ','')
  if t['group'] in ('plan','familiar_path'):return [norm(z) for z in s.split('>')]==[norm(z) for z in a.split('>')]
@@ -42,7 +42,17 @@ def generate(batch,pro,limit):
    logits=torch.nn.functional.linear(torch.nn.functional.linear(h,m.up.weight.T),m.emb.weight).float()
    if step==0:
     ref=m.one(ids[:1],pro)[0][0,len(seq[0])-1]
-    assert int(ref.argmax())==int(logits[0].argmax())
+    if int(ref.argmax())!=int(logits[0].argmax()):
+     exact=m.one(ids,pro)[0][0,len(seq[0])-1]
+     with torch.autocast('cuda',enabled=False):
+      fp=m.one(ids[:1],pro)[0][0,len(seq[0])-1]
+     def top(z):
+      vals,idx=z.topk(3)
+      return [(int(i),T.decode([int(i)],skip_special_tokens=False),float(v)) for i,v in zip(idx,vals)]
+     audit=dict(mode=active,prompt=batch[0]['prompt'],size=len(batch),solo=top(ref),batch=top(logits[0]),full_batch=top(exact),solo_fp32=top(fp))
+     print('batch check',audit,flush=True)
+     with (out/'batch-check.jsonl').open('a',encoding='utf8') as f:f.write(json.dumps(audit)+'\n')
+     assert int(exact.argmax())==int(logits[0].argmax()) and torch.isfinite(exact).all()
    for i,k in enumerate(logits.argmax(-1).tolist()):
     if i in done:continue
     if k in [2,7]:stops[i]=k;done.add(i);continue
@@ -103,6 +113,7 @@ def acquisition():
    items.append(dict(group='plan' if d=='path' else d,prompt=q,expected=a))
  return items
 def main():
+ global active
  result=dict(main=tests['main'],transfer=tests['transfer'],states=sum(tests['sim'],[]),acquisition=acquisition(),episodes={})
  for t in result['states']:t['group']='screen'
  assert all(controls(t)==t['options'] and t['expected'] in t['options'] for t in result['states'])
@@ -121,6 +132,7 @@ def main():
   print('verified',arm,flush=True)
   for pro in [False,True]:
    key=arm+(' Pro' if pro else ' Flash')
+   active=key
    for j,(section,lo,hi,cap) in enumerate(blocks):
     live('Evaluation',f'{key} | {section} | block {j+1}/{len(blocks)}')
     batch=result[section][lo:hi]

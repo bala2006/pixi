@@ -1,0 +1,116 @@
+verified E
+E Flash main 0 9
+E Flash main 16 3
+E Flash main 32 0
+E Flash main 40 1
+E Flash main 60 2
+E Flash transfer 0 4
+E Flash transfer 18 3
+E Flash transfer 36 0
+E Flash states 0 0
+E Flash acquisition 0 3
+E Flash acquisition 8 5
+E Flash acquisition 24 8
+E Pro main 0 9
+E Pro main 16 2
+E Pro main 32 0
+E Pro main 40 1
+E Pro main 60 2
+E Pro transfer 0 3
+E Pro transfer 18 3
+E Pro transfer 36 0
+E Pro states 0 0
+E Pro acquisition 0 3
+E Pro acquisition 8 5
+E Pro acquisition 24 8
+verified F
+F Flash main 0 6
+F Flash main 16 7
+F Flash main 32 0
+F Flash main 40 2
+F Flash main 60 2
+F Flash transfer 0 3
+F Flash transfer 18 3
+F Flash transfer 36 0
+F Flash states 0 0
+F Flash acquisition 0 3
+F Flash acquisition 8 7
+F Flash acquisition 24 6
+F Pro main 0 5
+F Pro main 16 6
+F Pro main 32 0
+F Pro main 40 1
+F Pro main 60 2
+F Pro transfer 0 3
+F Pro transfer 18 3
+F Pro transfer 36 0
+F Pro states 0 0
+F Pro acquisition 0 2
+F Pro acquisition 8 7
+F Pro acquisition 24 6
+verified G
+G Flash main 0 11
+G Flash main 16 2
+G Flash main 32 0
+G Flash main 40 2
+G Flash main 60 1
+G Flash transfer 0 4
+G Flash transfer 18 4
+G Flash transfer 36 0
+G Flash states 0 1
+G Flash acquisition 0 2
+G Flash acquisition 8 7
+G Flash acquisition 24 6
+G Pro main 0 9
+G Pro main 16 2
+G Pro main 32 0
+G Pro main 40 2
+G Pro main 60 1
+G Pro transfer 0 4
+G Pro transfer 18 3
+G Pro transfer 36 0
+G Pro states 0 1
+G Pro acquisition 0 2
+G Pro acquisition 8 7
+G Pro acquisition 24 6
+verified H
+H Flash main 0 2
+H Flash main 16 4
+H Flash main 32 0
+H Flash main 40 2
+H Flash main 60 2
+H Flash transfer 0 8
+H Flash transfer 18 6
+H Flash transfer 36 0
+H Flash states 0 2
+H Flash acquisition 0 0
+H Flash acquisition 8 9
+H Flash acquisition 24 5
+H Pro main 0 2
+H Pro main 16 4
+H Pro main 32 0
+H Pro main 40 2
+H Pro main 60 2
+H Pro transfer 0 8
+H Pro transfer 18 6
+H Pro transfer 36 0
+H Pro states 0 2
+H Pro acquisition 0 0
+H Pro acquisition 8 9
+H Pro acquisition 24 5
+verified I
+I Flash main 0 4
+Traceback (most recent call last):
+  File "<work>\score_i.py", line 136, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<work>\score_i.py", line 127, in main
+    for t,(s,hit,ids,stop) in zip(batch,generate(batch,pro,cap)):
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\cuda\Lib\site-packages\torch\utils\_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<work>\score_i.py", line 45, in generate
+    assert int(ref.argmax())==int(logits[0].argmax())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
