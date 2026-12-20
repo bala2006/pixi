@@ -1,0 +1,13 @@
+# Experiment I protocol
+
+One 600-second laptop screen from step 12,544. E engine, AdamW, FP16, effective batch eight, seed 42, original E slot ordering and uniform per-example target weights. Each example contributes equally and every position, including stop and newline, has weight 1/length inside its example. Use E cached teacher targets on unchanged rows and H verified targets on H paired replacements. Apply the existing 20% top-one agreement gate at probability 0.5. The training hash is bb0d6a5487f12b9a8d07f33bc0f5d5e97306a565151a3e76c24b56a9ebc82e9d.
+
+Of the 6,360 accepted slots, replace exactly H's 600 paired reasoning slots (300 distinct queries scheduled twice) and retain all E screens, paths and Android actions. The slot list indexes the [H lesson table](../h/h-lessons.json). Each reasoning pair changes the requested relation, polarity or operation. No H screen or path substitutions. This tests the combined recipe. H differs in Android examples and weights. E differs in paired lessons and warm-up conditions.
+
+Run the GPU readiness check and the same-process gradient-only warm-up before resetting the training clock. Require three consecutive passes within 15% of the fastest of those three. No warm-up steps or gradients carry over. Retain intermediate model snapshots at 300, 570 and 700 updates if reached. Snapshot time counts toward the budget. Verification, scoring and setup are excluded. Compare the 570-update snapshot separately to H final if reached. Keep every binary and private training pool local.
+
+## Assessment
+
+Hash 70c93ab55daa7c5adf11ec9d94a27ff7c6fab12f690dee82f0003f35870c5617. All 140 unique prompts were checked against local train/dev, E–I pools, earlier panels, paired probes and post-G diagnostics. The templates and domains are familiar. Exposure during pretraining is unknown. Main panel of 80 covers 16 action JSON, 16 controls, eight paths and 40 general tasks. The 44 transfer items include 18 paired tasks scored for both correct and eight additional paths using H vocabulary. The 16 simulator states form eight two-step episodes. A separate set of 40 seen I examples measures acquisition only.
+
+Use identical reference inference, greedy decoding, 48/32/16 token caps for action/path/other tasks. Log raw tokens and termination separately from stripped output. A constrained policy ranks only available labels by summed conditional log probability through stop. Score raw answers and constrained choices separately. Reject unlisted actions and terminate on any wrong step. No real device operations. Follow H's screen rule in each mode. Match or exceed the strongest prior action score, and strictly exceed prior logic and path scores. Keep exploratory results separate from production.

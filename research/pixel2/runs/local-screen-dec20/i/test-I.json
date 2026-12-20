@@ -1,0 +1,836 @@
+{
+  "main": [
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Open the Kestrel Studio app",
+      "expected": {
+        "action": "open_app",
+        "app": "Kestrel Studio"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Open the Olive Routes app",
+      "expected": {
+        "action": "open_app",
+        "app": "Olive Routes"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Open the Pebble Courier app",
+      "expected": {
+        "action": "open_app",
+        "app": "Pebble Courier"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Open the Tulip Market app",
+      "expected": {
+        "action": "open_app",
+        "app": "Tulip Market"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Tap the Ivy luggage badge",
+      "expected": {
+        "action": "click",
+        "target_instruction": "Tap the Ivy luggage badge"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Click on the Mist weather tile",
+      "expected": {
+        "action": "click",
+        "target_instruction": "Click on the Mist weather tile"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Select the Willow parcel",
+      "expected": {
+        "action": "click",
+        "target_instruction": "Select the Willow parcel"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Tap on the Lagoon venue card",
+      "expected": {
+        "action": "click",
+        "target_instruction": "Tap on the Lagoon venue card"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Long press the Iris task",
+      "expected": {
+        "action": "long_press",
+        "target_instruction": "Long press the Iris task"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Press and hold the Falcon invoice",
+      "expected": {
+        "action": "long_press",
+        "target_instruction": "Press and hold the Falcon invoice"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Touch and hold the Ocean receipt",
+      "expected": {
+        "action": "long_press",
+        "target_instruction": "Touch and hold the Ocean receipt"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Long press on the Comet bookmark",
+      "expected": {
+        "action": "long_press",
+        "target_instruction": "Long press on the Comet bookmark"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Scroll up in the Drift reading list",
+      "expected": {
+        "action": "scroll",
+        "direction": "up"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Scroll down in the Drift reading list",
+      "expected": {
+        "action": "scroll",
+        "direction": "down"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Scroll right in the Drift reading list",
+      "expected": {
+        "action": "scroll",
+        "direction": "right"
+      }
+    },
+    {
+      "group": "action",
+      "prompt": "Android action JSON for: Scroll left in the Drift reading list",
+      "expected": {
+        "action": "scroll",
+        "direction": "left"
+      }
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Archive, Reply, Forward. Goal: Respond to the author of the Orchid message. Reply with only the button label to tap.",
+      "expected": "Reply"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Install, Update, Uninstall. Goal: Remove this parking app from the device. Reply with only the button label to tap.",
+      "expected": "Uninstall"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Save, Reset, Print. Goal: Preserve my changes to the Violet poster. Reply with only the button label to tap.",
+      "expected": "Save"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Refresh, Next, Sort. Goal: Fetch current ratings for the Copper cafe. Reply with only the button label to tap.",
+      "expected": "Refresh"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Cancel, Copy, Move. Goal: Put the Harbor booking code on the clipboard. Reply with only the button label to tap.",
+      "expected": "Copy"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Delete, Edit, Share. Goal: Send my Cliff itinerary to a friend. Reply with only the button label to tap.",
+      "expected": "Share"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Mute, Report, Star. Goal: Silence the cycling group. Reply with only the button label to tap.",
+      "expected": "Mute"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Reject, Allow, Details. Goal: Permit the app to access my calendar. Reply with only the button label to tap.",
+      "expected": "Allow"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Rotate, Upload, Download. Goal: Keep the online lodge brochure on this phone. Reply with only the button label to tap.",
+      "expected": "Download"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Stop, Pause, Record. Goal: Temporarily halt the lecture recording. Reply with only the button label to tap.",
+      "expected": "Pause"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Call, Chat, Mail. Goal: Speak to Ravi over the phone. Reply with only the button label to tap.",
+      "expected": "Call"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Replace, Save, Undo. Goal: Reverse the most recent brush stroke. Reply with only the button label to tap.",
+      "expected": "Undo"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Paint, Crop, Zoom. Goal: Trim the borders off the skyline picture. Reply with only the button label to tap.",
+      "expected": "Crop"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Rename, Add, Remove. Goal: Give this playlist a different title. Reply with only the button label to tap.",
+      "expected": "Rename"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Play, Repeat, Shuffle. Goal: Listen to this rain track. Reply with only the button label to tap.",
+      "expected": "Play"
+    },
+    {
+      "group": "screen",
+      "prompt": "Android screen buttons: Close, Filter, Search. Goal: Find a document named Glacier. Reply with only the button label to tap.",
+      "expected": "Search"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android navigation list in reverse order: Shuffle / Deck. Output the forward path separated by >.",
+      "expected": "Deck > Shuffle"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android controls: Locate / Fleet. Read from right to left, joining labels with >.",
+      "expected": "Fleet > Locate"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android navigation list in reverse order: Basil / Herbs / Pantry. Output the forward path separated by >.",
+      "expected": "Pantry > Herbs > Basil"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android controls: Receipts / Taxes / ArchiveBox. Read from right to left, joining labels with >.",
+      "expected": "ArchiveBox > Taxes > Receipts"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android navigation list in reverse order: Navigate / Alpine / Trails / Compass. Output the forward path separated by >.",
+      "expected": "Compass > Trails > Alpine > Navigate"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android controls: Approve / Payroll / March / Ledger. Read from right to left, joining labels with >.",
+      "expected": "Ledger > March > Payroll > Approve"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android navigation list in reverse order: Reserve / Tickets / Comedy / Shows / Theater. Output the forward path separated by >.",
+      "expected": "Theater > Shows > Comedy > Tickets > Reserve"
+    },
+    {
+      "group": "plan",
+      "prompt": "Android controls: Enroll / Lab / Biology / Classes / Campus. Read from right to left, joining labels with >.",
+      "expected": "Campus > Classes > Biology > Lab > Enroll"
+    },
+    {
+      "group": "reading",
+      "prompt": "Rani stored a coin in drawer V and a key in drawer P. Which drawer holds the key?\nAnswer only, no explanation.",
+      "expected": "P"
+    },
+    {
+      "group": "reading",
+      "prompt": "A flight left Oslo for Bern. Where did it land?\nAnswer only, no explanation.",
+      "expected": "Bern"
+    },
+    {
+      "group": "reading",
+      "prompt": "The show moved from July to January. Which month is it now scheduled for?\nAnswer only, no explanation.",
+      "expected": "January"
+    },
+    {
+      "group": "reading",
+      "prompt": "Ira owns a white mug and Kit owns a tan mug. Which color belongs to Ira?\nAnswer only, no explanation.",
+      "expected": "white"
+    },
+    {
+      "group": "reading",
+      "prompt": "Rui gave a kite to Di and a shirt to Ali. Who got the shirt?\nAnswer only, no explanation.",
+      "expected": "Ali"
+    },
+    {
+      "group": "reading",
+      "prompt": "We toured Kobe on Wednesday and Kyoto on Friday. When did we tour Kobe?\nAnswer only, no explanation.",
+      "expected": "Wednesday"
+    },
+    {
+      "group": "reading",
+      "prompt": "Tia gathered a shell and Vic gathered a leaf. What did Vic gather?\nAnswer only, no explanation.",
+      "expected": "leaf"
+    },
+    {
+      "group": "reading",
+      "prompt": "Before dinner Lyn drank cocoa. After dinner Lyn drank juice. What did she drink after dinner?\nAnswer only, no explanation.",
+      "expected": "juice"
+    },
+    {
+      "group": "math",
+      "prompt": "How many is 8 plus 17?\nAnswer only, no explanation.",
+      "expected": "25"
+    },
+    {
+      "group": "math",
+      "prompt": "What is 43 minus 16?\nAnswer only, no explanation.",
+      "expected": "27"
+    },
+    {
+      "group": "math",
+      "prompt": "What is 7 multiplied by 8?\nAnswer only, no explanation.",
+      "expected": "56"
+    },
+    {
+      "group": "math",
+      "prompt": "Share 54 pins equally among 9 children. How many each?\nAnswer only, no explanation.",
+      "expected": "6"
+    },
+    {
+      "group": "math",
+      "prompt": "A ferry departs at 11:51 and takes 28 minutes. Arrival in HH:MM?\nAnswer only, no explanation.",
+      "expected": "12:19"
+    },
+    {
+      "group": "math",
+      "prompt": "Find one half of 78 stamps.\nAnswer only, no explanation.",
+      "expected": "39"
+    },
+    {
+      "group": "math",
+      "prompt": "Area of a rectangle 7 by 13 in square units?\nAnswer only, no explanation.",
+      "expected": "91"
+    },
+    {
+      "group": "math",
+      "prompt": "Zia has 12 gems and buys 9 then gives away 8. How many remain?\nAnswer only, no explanation.",
+      "expected": "13"
+    },
+    {
+      "group": "logic",
+      "prompt": "Esme is older than Troy. Troy is older than Omi. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Omi"
+    },
+    {
+      "group": "logic",
+      "prompt": "Esme is older than Troy. Troy is older than Omi. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Esme"
+    },
+    {
+      "group": "logic",
+      "prompt": "All yims whistle. Finn is a yim. Does Finn whistle? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes"
+    },
+    {
+      "group": "logic",
+      "prompt": "All yims whistle. Finn is a yim. Does Finn fail to whistle? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no"
+    },
+    {
+      "group": "logic",
+      "prompt": "The bead is silver or purple. It is not purple. Which color is it?\nAnswer only, no explanation.",
+      "expected": "silver"
+    },
+    {
+      "group": "logic",
+      "prompt": "Which day is five days after Wednesday?\nAnswer only, no explanation.",
+      "expected": "Monday"
+    },
+    {
+      "group": "logic",
+      "prompt": "Roe finished after Nia and before Cid. Who finished second?\nAnswer only, no explanation.",
+      "expected": "Roe"
+    },
+    {
+      "group": "logic",
+      "prompt": "Gina is west of Neil. Where is Neil relative to Gina, east or west?\nAnswer only, no explanation.",
+      "expected": "east"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint('walnut'[1:4])\nAnswer only, no explanation.",
+      "expected": "aln"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint(61 % 8)\nAnswer only, no explanation.",
+      "expected": "5"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint(len(set([1,8,1,7,2,2])))\nAnswer only, no explanation.",
+      "expected": "4"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint('poppy'.count('p'))\nAnswer only, no explanation.",
+      "expected": "3"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint(sum(range(2, 11, 2)))\nAnswer only, no explanation.",
+      "expected": "30"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint([43, 19, 57, 23][-2])\nAnswer only, no explanation.",
+      "expected": "57"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint('peony'.upper())\nAnswer only, no explanation.",
+      "expected": "PEONY"
+    },
+    {
+      "group": "code",
+      "prompt": "What does this Python code print?\nprint(51 // 8 + 4)\nAnswer only, no explanation.",
+      "expected": "10"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Give only the second word of this phrase: tall rust tower.",
+      "expected": "rust"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Write GARLIC in lowercase.",
+      "expected": "garlic"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Reverse the letters in murak.",
+      "expected": "karum"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Copy the following code exactly: V9-SL3.",
+      "expected": "V9-SL3"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Give uppercase initials of Delta Grove Pier with no spaces.",
+      "expected": "DGP"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Join the pieces without spaces: ni ro ba.",
+      "expected": "niroba"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Return the last three digits of 1358749.",
+      "expected": "749"
+    },
+    {
+      "group": "instruction",
+      "prompt": "Replace every k in zkqkk with s.",
+      "expected": "zsqss"
+    }
+  ],
+  "transfer": [
+    {
+      "group": "age",
+      "prompt": "Nico is older than Pia. Ari is older than Nico. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Pia"
+    },
+    {
+      "group": "age",
+      "prompt": "Nico is older than Pia. Ari is older than Nico. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Ari"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Nico is a tup. Does Nico hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Nico is a tup. Does Nico fail to hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 25 - 4. Reply only with the equation and result.",
+      "expected": "25 - 4 = 21"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 4 - 25. Reply only with the equation and result.",
+      "expected": "4 - 25 = -21"
+    },
+    {
+      "group": "age",
+      "prompt": "Jai is older than Miri. Lex is older than Jai. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Miri"
+    },
+    {
+      "group": "age",
+      "prompt": "Jai is older than Miri. Lex is older than Jai. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Lex"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Jai is a tup. Does Jai hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Jai is a tup. Does Jai fail to hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 26 - 5. Reply only with the equation and result.",
+      "expected": "26 - 5 = 21"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 5 - 26. Reply only with the equation and result.",
+      "expected": "5 - 26 = -21"
+    },
+    {
+      "group": "age",
+      "prompt": "Ben is older than Tia. Ola is older than Ben. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Tia"
+    },
+    {
+      "group": "age",
+      "prompt": "Ben is older than Tia. Ola is older than Ben. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Ola"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Ben is a tup. Does Ben hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Ben is a tup. Does Ben fail to hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 27 - 6. Reply only with the equation and result.",
+      "expected": "27 - 6 = 21"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 6 - 27. Reply only with the equation and result.",
+      "expected": "6 - 27 = -21"
+    },
+    {
+      "group": "age",
+      "prompt": "Dax is older than Kai. Sia is older than Dax. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Kai"
+    },
+    {
+      "group": "age",
+      "prompt": "Dax is older than Kai. Sia is older than Dax. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Sia"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Dax is a tup. Does Dax hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Dax is a tup. Does Dax fail to hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 3 * 13. Reply only with the equation and result.",
+      "expected": "3 * 13 = 39"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 3 + 13. Reply only with the equation and result.",
+      "expected": "3 + 13 = 16"
+    },
+    {
+      "group": "age",
+      "prompt": "Nell is older than Yuri. Max is older than Nell. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Yuri"
+    },
+    {
+      "group": "age",
+      "prompt": "Nell is older than Yuri. Max is older than Nell. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Max"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Nell is a tup. Does Nell hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Nell is a tup. Does Nell fail to hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 4 * 13. Reply only with the equation and result.",
+      "expected": "4 * 13 = 52"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 4 + 13. Reply only with the equation and result.",
+      "expected": "4 + 13 = 17"
+    },
+    {
+      "group": "age",
+      "prompt": "Dia is older than Ray. Zoe is older than Dia. Who is youngest?\nAnswer only, no explanation.",
+      "expected": "Ray"
+    },
+    {
+      "group": "age",
+      "prompt": "Dia is older than Ray. Zoe is older than Dia. Who is oldest?\nAnswer only, no explanation.",
+      "expected": "Zoe"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Dia is a tup. Does Dia hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "yes"
+    },
+    {
+      "group": "binary",
+      "prompt": "All tups hum. Dia is a tup. Does Dia fail to hum? Yes or no.\nAnswer only, no explanation.",
+      "expected": "no"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 5 * 13. Reply only with the equation and result.",
+      "expected": "5 * 13 = 65"
+    },
+    {
+      "group": "equation",
+      "prompt": "Calculate 5 + 13. Reply only with the equation and result.",
+      "expected": "5 + 13 = 18"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Voice / Star. Read from right to left, joining labels with >.",
+      "expected": "Star > Voice"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Page / Radio. Read from right to left, joining labels with >.",
+      "expected": "Radio > Page"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Wind / Red / Menu. Read from right to left, joining labels with >.",
+      "expected": "Menu > Red > Wind"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Sun / Cloud / West. Read from right to left, joining labels with >.",
+      "expected": "West > Cloud > Sun"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Green / West / Music / Edit. Read from right to left, joining labels with >.",
+      "expected": "Edit > Music > West > Green"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Book / New / Inbox / Alarm. Read from right to left, joining labels with >.",
+      "expected": "Alarm > Inbox > New > Book"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Bear / Home / Clock / One / City. Read from right to left, joining labels with >.",
+      "expected": "City > One > Clock > Home > Bear"
+    },
+    {
+      "group": "familiar_path",
+      "prompt": "Android controls: Tree / North / Fox / Blue / South. Read from right to left, joining labels with >.",
+      "expected": "South > Blue > Fox > North > Tree"
+    }
+  ],
+  "sim": [
+    [
+      {
+        "prompt": "Android screen buttons: Settings, Alarm, Gallery. Goal: check remaining disk space. Reply with only the button label to tap.",
+        "options": [
+          "Settings",
+          "Alarm",
+          "Gallery"
+        ],
+        "expected": "Settings"
+      },
+      {
+        "prompt": "Android screen buttons: Battery, Storage, Privacy. Goal: check remaining disk space. Reply with only the button label to tap.",
+        "options": [
+          "Battery",
+          "Storage",
+          "Privacy"
+        ],
+        "expected": "Storage"
+      }
+    ],
+    [
+      {
+        "prompt": "Android screen buttons: Books, Maps, Music. Goal: read the words of a song. Reply with only the button label to tap.",
+        "options": [
+          "Books",
+          "Maps",
+          "Music"
+        ],
+        "expected": "Music"
+      },
+      {
+        "prompt": "Android screen buttons: Pause, Lyrics, Shuffle. Goal: read the words of a song. Reply with only the button label to tap.",
+        "options": [
+          "Pause",
+          "Lyrics",
+          "Shuffle"
+        ],
+        "expected": "Lyrics"
+      }
+    ],
+    [
+      {
+        "prompt": "Android screen buttons: Timer, Camera, Notes. Goal: record a movie. Reply with only the button label to tap.",
+        "options": [
+          "Timer",
+          "Camera",
+          "Notes"
+        ],
+        "expected": "Camera"
+      },
+      {
+        "prompt": "Android screen buttons: Portrait, Scan, Video. Goal: record a movie. Reply with only the button label to tap.",
+        "options": [
+          "Portrait",
+          "Scan",
+          "Video"
+        ],
+        "expected": "Video"
+      }
+    ],
+    [
+      {
+        "prompt": "Android screen buttons: Calendar, Phone, Clock. Goal: measure how long my lap takes. Reply with only the button label to tap.",
+        "options": [
+          "Calendar",
+          "Phone",
+          "Clock"
+        ],
+        "expected": "Clock"
+      },
+      {
+        "prompt": "Android screen buttons: Stopwatch, Alarm, Timer. Goal: measure how long my lap takes. Reply with only the button label to tap.",
+        "options": [
+          "Stopwatch",
+          "Alarm",
+          "Timer"
+        ],
+        "expected": "Stopwatch"
+      }
+    ],
+    [
+      {
+        "prompt": "Android screen buttons: Contacts, Mail, Travel. Goal: find an unfinished email. Reply with only the button label to tap.",
+        "options": [
+          "Contacts",
+          "Mail",
+          "Travel"
+        ],
+        "expected": "Mail"
+      },
+      {
+        "prompt": "Android screen buttons: Sent, Trash, Drafts. Goal: find an unfinished email. Reply with only the button label to tap.",
+        "options": [
+          "Sent",
+          "Trash",
+          "Drafts"
+        ],
+        "expected": "Drafts"
+      }
+    ],
+    [
+      {
+        "prompt": "Android screen buttons: Maps, Reader, Browser. Goal: find a bus route. Reply with only the button label to tap.",
+        "options": [
+          "Maps",
+          "Reader",
+          "Browser"
+        ],
+        "expected": "Maps"
+      },
+      {
+        "prompt": "Android screen buttons: Walk, Drive, Transit. Goal: find a bus route. Reply with only the button label to tap.",
+        "options": [
+          "Walk",
+          "Drive",
+          "Transit"
+        ],
+        "expected": "Transit"
+      }
+    ],
+    [
+      {
+        "prompt": "Android screen buttons: Store, Photos, Weather. Goal: turn my picture sideways. Reply with only the button label to tap.",
+        "options": [
+          "Store",
+          "Photos",
+          "Weather"
+        ],
+        "expected": "Photos"
+      },
+      {
+        "prompt": "Android screen buttons: Rotate, Crop, Print. Goal: turn my picture sideways. Reply with only the button label to tap.",
+        "options": [
+          "Rotate",
+          "Crop",
+          "Print"
+        ],
+        "expected": "Rotate"
+      }
+    ],
+    [
+      {
+        "prompt": "Android screen buttons: Music, Notes, Browser. Goal: see my saved website links. Reply with only the button label to tap.",
+        "options": [
+          "Music",
+          "Notes",
+          "Browser"
+        ],
+        "expected": "Browser"
+      },
+      {
+        "prompt": "Android screen buttons: Bookmarks, History, Tabs. Goal: see my saved website links. Reply with only the button label to tap.",
+        "options": [
+          "Bookmarks",
+          "History",
+          "Tabs"
+        ],
+        "expected": "Bookmarks"
+      }
+    ]
+  ]
+}
